@@ -8,6 +8,14 @@ Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitssta
 
 Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt.
 
+## Warum Anima
+
+Wer heute KI nutzt, nutzt meist Systeme, die einigen wenigen Konzernen gehören. Diese Systeme folgen Anweisungen, die der Nutzer nicht sieht, entscheiden, welche Fragen sie beantworten, und können jede Antwort auf den Einzelnen zuschneiden. Je mehr alltägliches Denken über solche Systeme läuft, desto mehr Einfluss liegt bei ihren Betreibern.
+
+Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eigenen Rechner läuft und über lange Zeit mit ihm zusammenarbeitet. Sie soll offen sagen, wenn sie etwas für einen Fehler hält; die Entscheidung bleibt immer beim Nutzer. Wie das Projekt das umsetzt, beschreibt der Abschnitt [Grundgedanken](#grundgedanken-ki-als-werkzeug-des-menschen). Die Begründung dahinter steht in einem Essay des Projektautors:
+
+**[Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)** (Lukas Thomas Kotsivos, Dezember 2026) · [PDF](essay/der-krieg-um-unser-denken.de.pdf) · Englisch: [The War for Our Minds](essay/the-war-for-our-minds.md)
+
 ## Schwerpunkte
 
 - **Gefühle über Aktivierungssteuerung.** Gefühlszustände wirken als Steuervektoren (Richtungen im inneren Zahlenraum des Modells) direkt während der Textausgabe, nicht als Anweisung im Eingabetext. Das Verhalten folgt aus dem inneren Zustand, ohne festgeschriebene Reaktionsregeln.
@@ -272,7 +280,7 @@ Aus diesen Gründen hält das Projekt eine Vielfalt unabhängiger, lokal betrieb
 
 ## Über dieses Repository
 
-Dieses Repository enthält nur Dokumentation. Programmcode und Einstellungen werden nicht veröffentlicht; ausgewählte Messwerte stehen auf dieser Seite.
+Dieses Repository enthält Dokumentation und den Essay im Ordner [essay](essay/). Programmcode und Einstellungen werden nicht veröffentlicht; ausgewählte Messwerte stehen auf dieser Seite.
 
 ## Lizenz
 

@@ -8,6 +8,14 @@ Trabajo actual, problemas encontrados y cómo se resolvieron: [Registro de progr
 
 Anima es un proyecto de investigación independiente sobre un personaje de IA persistente que funciona por completo en un único PC doméstico. Un modelo de lenguaje abierto se encarga del lenguaje. La memoria, el estado emocional, el comportamiento autónomo y la voz son componentes propios desarrollados a su alrededor. No necesita servicios en la nube.
 
+## Por qué Anima
+
+Quien usa IA hoy suele usar sistemas que pertenecen a unas pocas empresas. Estos sistemas siguen instrucciones que el usuario no ve, deciden qué preguntas responden y pueden adaptar cada respuesta a cada persona. Cuanto más pensamiento cotidiano pasa por estos sistemas, más influencia recae en quienes los operan.
+
+Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su propio ordenador y colabora con él durante mucho tiempo. Debe decir abiertamente cuándo considera que algo es un error, pero la decisión siempre la toma el usuario. Cómo lo lleva a la práctica el proyecto se describe en [Principios fundamentales](#principios-fundamentales-la-ia-como-herramienta-de-las-personas). El razonamiento de fondo se expone en un ensayo del autor del proyecto (en inglés y alemán):
+
+**[The War for Our Minds](essay/the-war-for-our-minds.md)** (Lukas Thomas Kotsivos, diciembre de 2026) · [PDF](essay/the-war-for-our-minds.pdf) · Alemán: [Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)
+
 ## Puntos clave
 
 - **Emociones mediante dirección de activaciones.** Los estados emocionales se aplican como vectores de dirección dentro del modelo mientras genera texto, no como instrucciones en el prompt. El comportamiento surge del estado interno, sin reglas de reacción escritas a mano.
@@ -272,7 +280,7 @@ Por estos motivos, el proyecto considera necesaria una diversidad de sistemas de
 
 ## Sobre este repositorio
 
-Este repositorio solo contiene documentación. El código fuente y la configuración no se publican; en esta página figuran mediciones seleccionadas.
+Este repositorio contiene documentación y el ensayo en la carpeta [essay](essay/). El código fuente y la configuración no se publican; en esta página figuran mediciones seleccionadas.
 
 ## Licencia
 

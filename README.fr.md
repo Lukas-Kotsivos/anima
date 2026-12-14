@@ -8,6 +8,14 @@ Travail en cours, problèmes rencontrés et leurs solutions : [Journal d'avancem
 
 Anima est un projet de recherche indépendant consacré à un personnage d'IA persistant qui fonctionne entièrement sur un seul PC grand public. Un modèle de langage ouvert prend en charge le langage. La mémoire, l'état émotionnel, le comportement autonome et la voix sont des composants distincts développés autour de lui. Aucun service cloud n'est nécessaire.
 
+## Pourquoi Anima
+
+Aujourd'hui, la plupart des personnes qui utilisent l'IA utilisent des systèmes appartenant à quelques entreprises. Ces systèmes suivent des instructions que l'utilisateur ne voit pas, décident à quelles questions ils répondent et peuvent adapter chaque réponse à chaque individu. Plus la pensée quotidienne passe par de tels systèmes, plus l'influence revient à ceux qui les exploitent.
+
+Anima explore l'alternative : une IA qui appartient à son utilisateur, fonctionne sur son propre ordinateur et travaille avec lui sur la durée. Elle doit dire ouvertement lorsqu'elle considère quelque chose comme une erreur, mais la décision reste toujours à l'utilisateur. La manière dont le projet met cela en œuvre est décrite dans [Principes fondamentaux](#principes-fondamentaux--lia-comme-outil-au-service-de-lhumain). Le raisonnement sous-jacent est exposé dans un essai de l'auteur du projet (en anglais et en allemand) :
+
+**[The War for Our Minds](essay/the-war-for-our-minds.md)** (Lukas Thomas Kotsivos, décembre 2026) · [PDF](essay/the-war-for-our-minds.pdf) · Allemand : [Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)
+
 ## Points clés
 
 - **Émotions par pilotage des activations.** Les états émotionnels sont appliqués sous forme de vecteurs de pilotage à l'intérieur du modèle pendant la génération du texte, et non comme des instructions dans le prompt. Le comportement découle de l'état interne, sans règles de réaction écrites à la main.
@@ -272,7 +280,7 @@ Pour ces raisons, le projet juge nécessaire une diversité de systèmes d'IA in
 
 ## À propos de ce dépôt
 
-Ce dépôt contient uniquement de la documentation. Le code source et la configuration ne sont pas publiés ; des mesures choisies figurent sur cette page.
+Ce dépôt contient de la documentation et l'essai dans le dossier [essay](essay/). Le code source et la configuration ne sont pas publiés ; des mesures choisies figurent sur cette page.
 
 ## Licence
 

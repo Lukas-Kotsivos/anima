@@ -8,6 +8,14 @@ Current work, problems found and how they were solved: [Progress log](PROGRESS.m
 
 Anima is an independent research project on a persistent AI character that runs entirely on a single consumer PC. An open language model handles language. Memory, emotional state, autonomous behaviour and voice are separate components built around it. No cloud services are required.
 
+## Why Anima
+
+Most people who use AI today use systems that belong to a few companies. These systems follow instructions the user cannot see, decide which questions they answer and can tailor every answer to the individual. The more everyday thinking runs through such systems, the more influence lies with whoever operates them.
+
+Anima explores the alternative: an AI that belongs to its user, runs on the user's own computer and works with them over a long period. It is meant to say openly when it considers something a mistake, while the decision always stays with the user. How the project puts this into practice is described under [Core principles](#core-principles-ai-as-a-tool-for-people). The reasoning behind it is set out in an essay by the project's author:
+
+**[The War for Our Minds](essay/the-war-for-our-minds.md)** (Lukas Thomas Kotsivos, December 2026) · [PDF](essay/the-war-for-our-minds.pdf) · German: [Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)
+
 ## Highlights
 
 - **Emotion through activation steering.** Emotional states are applied as steering vectors inside the model while it generates text, not as instructions in the prompt. Behaviour follows from the internal state, without hand-written reaction rules.
@@ -272,7 +280,7 @@ For these reasons, the project considers a diversity of independent, locally run
 
 ## About this repository
 
-This repository contains documentation only. Source code and configuration are not published; selected measurements are shown on this page.
+This repository contains documentation and the essay in the folder [essay](essay/). Source code and configuration are not published; selected measurements are shown on this page.
 
 ## License
 
