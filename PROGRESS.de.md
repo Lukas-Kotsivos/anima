@@ -16,6 +16,7 @@ Stand: 15. Dezember 2026
 | Messung der neuen Gefühlsrichtungen im bestehenden System (Drang, Bindung an den Nutzer, Müdigkeit) | vorbereitet |
 | Schlafmodus und Nachsehen vor dem ersten Wort: Test im echten Gespräch | gebaut, noch nicht getestet |
 | Sprachnachrichten mit echtem Mikrofon | ausstehend |
+| Träumen im Neuaufbau: Traumschlaf mit Platz für Sehen ([Plan](docs/roadmap.de.md)) | erforscht und geplant, nicht gebaut |
 
 ## Probleme und Lösungen
 

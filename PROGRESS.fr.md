@@ -16,6 +16,7 @@ Dernière mise à jour : 15 décembre 2026
 | Mesure des nouvelles directions émotionnelles dans le système existant (élan, attachement à l'utilisateur, fatigue) | préparée |
 | Mode sommeil et vérification avant le premier mot : test en conversation réelle | construit, pas encore testé |
 | Messages vocaux avec un vrai microphone | à venir |
+| Rêver dans la reconstruction : phase de sommeil paradoxal avec emplacement pour la vision ([plan](docs/roadmap.fr.md)) | étudié et prévu, pas construit |
 
 ## Problèmes et solutions
 

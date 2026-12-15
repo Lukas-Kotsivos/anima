@@ -18,6 +18,21 @@
 - Temperatur- und Leistungssensoren, automatischer Wechsel auf ein kleineres Modell bei Überlastung
 - Fassung für weitere PCs und Grafikkarten (siehe unten)
 
+**Geplant: Träumen im Neuaufbau**
+
+Am 15.12.2026 erforscht, noch nicht gebaut. Das Testfeld hat bisher nur das Wiederabspielen im Tiefschlaf; das bestehende System hat einen einfachen Traumschritt, der gefühlsstarke Erlebnisse neu bewertet und mit der Herkunft „Traum“ speichert, nie als Tatsache. Der Plan folgt den zwei Arten nächtlicher Verarbeitung im Gehirn: Der Tiefschlaf spielt ab und festigt, der REM-Schlaf (Traumschlaf) mischt neu, übt und nimmt Gefühlen die Schärfe.
+
+| Teil | Vorbild im Gehirn | Plan |
+| --- | --- | --- |
+| Schlafphasen-Schalter | Brücke (Pons) im Hirnstamm | 90-Minuten-Zyklen, Anteil des Traumschlafs steigt zum Morgen; Alarm-Botenstoff aus, logische Prüfung gedämpft, alle Handlungen gesperrt (keine Werkzeuge, keine Nachrichten) |
+| Traumwerk | Hippocampus und Großhirnrinde im REM-Schlaf | Bruchstücke neuer und älterer Erlebnisse werden zu einer Szene gemischt und laufen durch alle Teile; die Schärfe von Gefühlen sinkt, der Inhalt bleibt; seltene und schwierige Lagen werden geübt; gelernt wird nur in den kleinen Teilen und immer gemischt mit echten Erinnerungen; Träume werden nie als Tatsache gespeichert, die meisten werden vergessen |
+| Platz für Bilder | Sehrinde, im REM-Schlaf vom Hirnstamm angestoßen | ein Platz für Bild-Codes, tagsüber von der Kamera und nachts vom Traum gefüllt, auf demselben Weg; Erinnerungen behalten kurze Codes statt Kamerabildern |
+| Albtraum-Schutz | eigene Ergänzung | sinkt ein Gefühl über drei Nächte nicht, übt der Traum einen besseren Ausgang |
+
+Auswertung: zuerst im Schattenbetrieb (rechnet ohne Wirkung), dann Vergleich bei seltenen Lagen und beim Gefühlsnachhall am Morgen.
+
+Kleiner Vorversuch, keine Messung an Anima: Spielzeugnetz mit handgeschriebenen Ziffern (8×8 Bildpunkte), 20 Läufe, gleich viele Lernschritte je Nacht. Gemischte, teilweise verdeckte Traumbilder statt bloßem Wiederabspielen hoben die Erkennung einer seltenen Klasse von 53 % auf 62 bis 65 % und die von halb verdeckten Bildern von 46 % auf 58 %; die Gesamtgenauigkeit änderte sich kaum (83 % auf 84 %). Träume ohne beigemischte echte Erinnerungen senkten die Gesamtgenauigkeit.
+
 **Geplant: freies Sprechen wie ein Telefonat**
 
 Zuhören und Antworten ohne Knopfdruck, mit Erkennung von Sprechpausen und Redezügen, kurzen Zuhörlauten und Unterbrechungen. Der Code dafür existiert bereits, ist aber bis auf Weiteres abgeschaltet; zuerst werden Sprachnachrichten im Alltag erprobt.

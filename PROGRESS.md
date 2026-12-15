@@ -16,6 +16,7 @@ Last updated: 15 December 2026
 | Measurement of the new emotion directions in the existing system (drive, attachment to the user, tiredness) | prepared |
 | Sleep mode and looking things up before the first word: real conversation test | built, not yet tested |
 | Voice messages with a real microphone | pending |
+| Dreaming in the rebuild: REM-like phase with a slot for vision ([plan](docs/roadmap.md)) | researched and planned, not built |
 
 ## Problems and solutions
 

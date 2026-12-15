@@ -18,6 +18,21 @@
 - capteurs de température et de puissance, passage automatique à un modèle plus petit en cas de surcharge
 - version pour d'autres PC et cartes graphiques (voir ci-dessous)
 
+**Prévu : rêver dans la reconstruction**
+
+Étudié le 15 déc. 2026, pas encore construit. Le banc d'essai ne dispose pour l'instant que de la réactivation pendant le sommeil profond ; le système actuel a une étape de rêve simple qui réévalue les expériences à forte charge émotionnelle et les enregistre avec l'origine « rêve », jamais comme fait. Le plan suit les deux formes de traitement nocturne du cerveau : le sommeil profond rejoue et consolide, le sommeil paradoxal recombine, s'exerce et atténue les émotions.
+
+| Composant | Modèle dans le cerveau | Plan |
+| --- | --- | --- |
+| Commutateur des phases de sommeil | pont (pons) du tronc cérébral | cycles de 90 minutes, part de sommeil paradoxal croissante vers le matin ; signal d'alarme coupé, contrôle logique atténué, toutes les actions bloquées (pas d'outils, pas de messages) |
+| Générateur de rêves | hippocampe et cortex pendant le sommeil paradoxal | des fragments d'expériences récentes et anciennes sont recombinés en une scène qui traverse tous les composants ; l'intensité émotionnelle baisse, le contenu reste ; les situations rares et difficiles sont répétées ; seuls les petits composants apprennent, toujours en mélange avec des souvenirs réels ; les rêves ne sont jamais enregistrés comme faits, la plupart sont oubliés |
+| Emplacement pour les images | cortex visuel, stimulé depuis le tronc cérébral pendant le sommeil paradoxal | un emplacement pour des codes d'image, rempli le jour par la caméra et la nuit par le rêve, par la même voie ; les souvenirs gardent des codes courts au lieu d'images de caméra |
+| Protection contre les cauchemars | ajout propre | si une émotion ne diminue pas en trois nuits, le rêve répète une meilleure issue |
+
+Évaluation : d'abord en mode fantôme (calcule sans effet), puis comparaison sur les situations rares et sur la résonance émotionnelle du matin.
+
+Petit essai préliminaire, pas une mesure sur Anima : réseau jouet sur des chiffres manuscrits de 8×8 pixels, 20 exécutions, même nombre d'étapes d'apprentissage par nuit. Des images de rêve recombinées et partiellement masquées au lieu de la simple réactivation ont fait passer la reconnaissance d'une classe rare de 53 % à 62–65 % et celle d'images à moitié masquées de 46 % à 58 % ; la précision globale a peu changé (de 83 % à 84 %). Des rêves sans souvenirs réels mélangés ont réduit la précision globale.
+
 **Prévu : conversation libre comme un appel téléphonique**
 
 Écouter et répondre sans appuyer sur un bouton, avec détection des pauses et des tours de parole, de brefs sons d'écoute et des interruptions. Le code existe déjà mais reste désactivé pour l'instant ; les messages vocaux sont d'abord éprouvés au quotidien.

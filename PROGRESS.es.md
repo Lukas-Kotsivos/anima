@@ -16,6 +16,7 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 | Medición de las nuevas direcciones emocionales en el sistema existente (impulso, vínculo con el usuario, cansancio) | preparada |
 | Modo de sueño y consulta antes de la primera palabra: prueba en conversación real | construido, aún sin probar |
 | Mensajes de voz con un micrófono real | pendiente |
+| Soñar en la reconstrucción: fase REM con espacio para la visión ([plan](docs/roadmap.es.md)) | investigado y planificado, no construido |
 
 ## Problemas y soluciones
 

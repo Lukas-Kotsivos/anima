@@ -18,6 +18,21 @@
 - temperature and power sensors, automatic switch to a smaller model under overload
 - version for other PCs and graphics cards (see below)
 
+**Planned: dreaming in the rebuild**
+
+Researched on 15 Dec 2026, not yet built. The test bed currently has only replay in deep sleep; the current system has a simple dream step that re-evaluates emotional experiences and stores them with the source "dream", never as fact. The plan follows the two kinds of night-time processing in the brain: deep sleep replays and consolidates, REM sleep recombines, rehearses and takes the edge off emotions.
+
+| Component | Brain model | Plan |
+| --- | --- | --- |
+| Sleep-phase switch | pons in the brainstem | 90-minute cycles, share of REM-like sleep growing towards morning; alarm signalling off, logical checking damped, all actions blocked (no tools, no messages) |
+| Dream generator | hippocampus and cortex in REM sleep | fragments of recent and older experiences are recombined into a scene and passed through all components; emotional sharpness decreases while the content stays; rare and difficult situations are rehearsed; learning only in the small components and always mixed with real memories; dreams are never stored as facts, most are forgotten |
+| Visual slot | visual cortex, stimulated from the brainstem in REM sleep | one slot for image codes, filled by the camera during the day and by dreams at night along the same path; memories keep short codes instead of camera images |
+| Nightmare protection | own addition | if an emotion does not decrease over three nights, the dream rehearses a better outcome |
+
+Evaluation: first in shadow mode (computes without effect), then comparison on rare situations and on emotional after-effects in the morning.
+
+Small preliminary trial, not a measurement on Anima: a toy network on 8×8 handwritten digits, 20 runs, same number of learning steps per night. Recombined, partly occluded dream images instead of plain replay raised recognition of a rare class from 53 % to 62 to 65 % and of half-occluded images from 46 % to 58 %; overall accuracy changed little (83 % to 84 %). Dreams without real memories mixed in lowered overall accuracy.
+
 **Planned: free conversation like a phone call**
 
 Listening and answering without pressing a button, with detection of speech pauses and turn-taking, short listening sounds and interruptions. The code already exists but is switched off for now; voice messages are being tried in everyday use first.
