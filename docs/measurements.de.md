@@ -23,6 +23,20 @@
 
 Die Hauptursachen der früheren Wartezeiten waren der Reihe nach: Die Werkzeugliste wurde bei jeder Unterbrechung erneut an den Zettel der freien Zeit gehängt; das Rechenprogramm hatte zu wenig Platz, um frühere Gesprächsstände zu behalten; der feste Anfang wurde bei jeder Antwort neu gelesen; die Faktenkartei rechnete gespeicherte Einträge neu; Beispiele für Zuwendung wurden erst beim ersten Gebrauch gerechnet. Alle fünf sind behoben. Offen bleiben die erste Nachricht nach dem Start und die übrige Lesezeit, die sich mit einem gesicherten Stand nach jeder Antwort weiter kürzen ließe.
 
+**Testfeld: Sprechen (16. Dezember 2026, erste Messungen)**
+
+*Messweise.* Stimme: Qwen3-TTS in einer C++-Umsetzung (Vulkan) auf der Grafikkarte des Testsystems. Echtzeitfaktor = Rechenzeit geteilt durch die Länge des erzeugten Tons; erster Ton = Zeit vom Text eines Stücks bis zu seinen ersten Tonwerten. Gesamtbetrieb: zwei vorgegebene gesprochene Gespräche von je etwa 3 Minuten (künstlich erzeugte Stimmen), bei denen Sprachmodell, Hören und Stimme gleichzeitig liefen. Erste Messungen, noch nicht wiederholt.
+
+| Messgröße | Ergebnis |
+| --- | --- |
+| Stimme, kleines Modell (0,6B), Echtzeitfaktor | 0,11 (etwa 9-mal schneller als Echtzeit) |
+| Stimme, größeres Modell (1,7B), Echtzeitfaktor | 0,15 |
+| erster Ton eines Stücks | 0,04 s |
+| Stimme stattdessen auf dem Prozessor (4 Kerne), Echtzeitfaktor | 0,77 |
+| erstes Wort im Gesamtbetrieb (2 Proben) | 11 bis 23 s, noch nicht brauchbar |
+
+Ursache des langsamen ersten Worts, soweit gemessen: Mit Stimme, Sprachmodell und Hören zusammen waren Grafikspeicher und Arbeitsspeicher voll, und das System lagerte aus; das Sprachmodell las den Gesprächsanfang dann mit etwa 120 statt 400 Wortteilen pro Sekunde. Daran wird gearbeitet.
+
 **Testsystem**
 
 | Teil | Ausstattung |
@@ -89,6 +103,7 @@ xychart-beta
 | 12.12.2026 | Untersuchung des Modells; kleine Spezialmodelle: Englisch-Wächter und Lernkopf fürs Nachsehen | Englisch-Wächter 299 von 300 nach etwa 5 Wörtern, keine Fehlalarme in 306 echten Antworten |
 | 13. bis 14.12.2026 | Analyse des Gesamtsystems; Konzept mit zwei Hälften; Neuaufbau nach Gehirn-Vorbild im Testfeld | Versuch zwei Hälften 93 % statt 58 %; mehr als 190 automatische Tests (230 am 15.12.) |
 | 15.12.2026 | 17 vorgegebene Probeläufe im Testfeld; Antwortzeit, Sprache und Ehrlichkeit bei Aufträgen | erstes Wort meist 2,0 bis 3,3 s statt 6 bis 25 s; 230 automatische Tests |
+| 16.12.2026 | Testfeld spricht: Stimme Stück für Stück, angeschlossen an das Schwesterprojekt True Hearing | Stimme etwa 9-mal schneller als Echtzeit, erster Ton 0,04 s; erstes Wort im Gesamtbetrieb noch 11 bis 23 s |
 
 ## Modellwahl
 

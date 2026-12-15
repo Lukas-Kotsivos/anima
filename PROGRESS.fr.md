@@ -4,7 +4,7 @@
 
 Cette page indique ce qui est en cours, quels problèmes sont apparus pendant le développement et comment ils ont été résolus. Les entrées sont datées et, si possible, appuyées par des mesures. Statuts : *résolu*, *en cours*, *ouvert*.
 
-Dernière mise à jour : 15 décembre 2026
+Dernière mise à jour : 16 décembre 2026
 
 ## En cours
 
@@ -12,7 +12,7 @@ Dernière mise à jour : 15 décembre 2026
 | --- | --- |
 | Reconstruction sur le modèle du cerveau dans le banc d'essai ([description](docs/brain-rebuild.fr.md#reconstruction-sur-le-modèle-du-cerveau)) | tous les composants construits, 230 tests automatiques ; 17 essais scénarisés le 15 déc. (premier mot le plus souvent 2,0 à 3,3 s) ; essais en conversation réelle en cours |
 | Directions émotionnelles pour la version plus petite du modèle dans le banc d'essai | à venir |
-| Audition | écoute continue construite dans le projet frère [True Hearing](https://github.com/eltkeyyy/true-hearing) ; raccordement au banc d'essai à faire |
+| Audition et parole | raccordées dans le banc d'essai : signal de départ, qui parle, ton de la voix ([True Hearing](https://github.com/eltkeyyy/true-hearing)) ; voix environ 9 fois plus rapide que le temps réel ; premier mot en fonctionnement complet encore 11 à 23 s |
 | Mesure des nouvelles directions émotionnelles dans le système existant (élan, attachement à l'utilisateur, fatigue) | préparée |
 | Mode sommeil et vérification avant le premier mot : test en conversation réelle | construit, pas encore testé |
 | Messages vocaux avec un vrai microphone | à venir |
@@ -22,6 +22,7 @@ Dernière mise à jour : 15 décembre 2026
 
 | Date | Problème | Solution | Résultat | Statut |
 | --- | --- | --- | --- | --- |
+| 16 déc. 2026 | Le banc d'essai ne pouvait qu'écrire ; en fonctionnement complet avec voix et audition, le premier mot venait après 11 à 23 s | voix morceau par morceau (Qwen3-TTS, C++ sur la carte graphique), mots de remplissage, signal de départ et reconnaissance de sa propre voix via True Hearing ; réduction de l'usage mémoire en cours | voix environ 9 fois plus rapide que le temps réel, premier son 0,04 s ; premier mot en fonctionnement complet encore trop lent | en cours |
 | 15 déc. 2026 | Banc d'essai : premier mot seulement après 6 à 25 s, certains messages jusqu'à 39 s, dans une conversation scénarisée de 14 messages | La lecture s'arrête dès que l'utilisateur tape ; la liste des outils n'est plus ajoutée à nouveau à chaque interruption du temps libre ; le début fixe du contexte reste dans la mémoire du moteur d'inférence ; le message de l'utilisateur précède la note interne ; l'index des faits utilise les empreintes enregistrées ; les exemples d'affection sont calculés au démarrage | le plus souvent 2,0 à 3,3 s (essais 15 à 17) ; tous les composants cérébraux ensemble 0,13 à 0,4 s ; [graphique et méthode](docs/measurements.fr.md#mesures) | résolu |
 | 15 déc. 2026 | Banc d'essai : mots anglais isolés et parfois écritures étrangères dans des réponses en allemand | Les dérapages en anglais et les écritures étrangères ne peuvent plus être choisis dans la conversation ; l'anglais reste permis pour les tâches de travail | vitesse inchangée (environ 50 tokens/s) | résolu dans la conversation |
 | 15 déc. 2026 | Banc d'essai : ton brusque après avoir été tirée de son temps libre | L'agacement après une interruption dépend de son degré d'absorption et augmente sur 10 minutes au plus | ton aimable dans les essais suivants | résolu |

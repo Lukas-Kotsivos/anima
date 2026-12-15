@@ -31,14 +31,13 @@ Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su 
 
 ## Resultados actuales
 
-*Estado: 15 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
+*Estado: 16 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
 
 <p align="center"><img src="bilder/first-word-test-runs.es.png" alt="Tiempo hasta la primera palabra en 17 ejecuciones del banco de pruebas" width="100%"></p>
 
 - **Tiempo de respuesta en el banco de pruebas.** En 17 ejecuciones guionizadas de 14 mensajes cada una, el tiempo desde el envío de un mensaje hasta la primera palabra de la respuesta bajó de 6 a 25 s a, en general, 2,0 a 3,3 s. Todos los componentes cerebrales juntos necesitan 0,13 a 0,4 s; la mayor parte del tiempo restante es la lectura de la parte nueva de la conversación por el modelo de lenguaje. Método y desglose: [Mediciones](docs/measurements.es.md#mediciones).
-- **Honestidad con los encargos.** Si Anima promete consultar algo, esa promesa se convierte ahora en un encargo real, aunque ella misma no haya iniciado ninguno. Mientras el encargo está en curso no da valores inventados. Sin resultado lo intenta hasta tres veces y después dice que no lo ha averiguado.
-- **Idioma.** Las palabras sueltas en inglés y las escrituras extranjeras ya no pueden generarse en la conversación; la velocidad de generación no cambia. 230 pruebas automáticas comprueban el banco de pruebas.
-- **Audición.** El proyecto hermano [True Hearing](https://github.com/eltkeyyy/true-hearing) entiende ahora el habla mientras se habla; los resultados se publican allí. La conexión con el banco de pruebas sigue pendiente.
+- **Habla (primeras mediciones).** El banco de pruebas ya habla. La respuesta se sintetiza fragmento a fragmento con Qwen3-TTS (implementación en C++ en la tarjeta gráfica), con breves muletillas mientras el resto aún se planifica. La voz funciona unas 9 veces más rápido que el tiempo real; el primer sonido de un fragmento llega a los 0,04 s. Pendiente: en funcionamiento completo, con modelo de lenguaje, audición y voz a la vez, la primera palabra llegó solo tras 11 a 23 s en dos pruebas habladas guionizadas, porque la memoria gráfica y la memoria principal estaban llenas. Detalles: [Mediciones](docs/measurements.es.md#mediciones).
+- **Audición.** El proyecto hermano [True Hearing](https://github.com/eltkeyyy/true-hearing) está conectado al banco de pruebas. Indica a Anima cuándo le toca hablar (mediana 0,55 s después de que el hablante termina), quién habla y si una voz suena alegre o triste; una tos no cuenta como habla y la propia voz de Anima no cuenta como interrupción. Medido hasta ahora solo con grabaciones y una base de datos de habla; las cifras y el método se publican allí.
 
 ## Componentes
 

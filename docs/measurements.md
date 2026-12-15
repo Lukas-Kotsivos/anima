@@ -23,6 +23,20 @@
 
 The main causes of the earlier delays were, in order: the tool list was appended again to the free-time context on every interruption; the inference engine had too little room to keep earlier conversation states; the fixed start of the context was read again for every answer; the fact index recomputed stored entries; examples for affection were computed only on first use. All five are fixed. Still open: the first message after start, and the remaining reading time, which could be shortened further by keeping a saved state after every answer.
 
+**Test bed: speaking (16 December 2026, first measurements)**
+
+*Method.* Voice: Qwen3-TTS in a C++ implementation (Vulkan) on the graphics card of the test system. Real-time factor = compute time divided by the length of the audio produced; first sound = time from the text of a piece to its first audio samples. Full operation: two scripted spoken conversations of about 3 minutes each (synthetic voices), with language model, hearing and voice running at the same time. First measurements, not yet repeated.
+
+| Measure | Result |
+| --- | --- |
+| voice, small model (0.6B), real-time factor | 0.11 (about 9 times faster than real time) |
+| voice, larger model (1.7B), real-time factor | 0.15 |
+| first sound of a piece | 0.04 s |
+| voice on the processor instead (4 cores), real-time factor | 0.77 |
+| first word in full operation (2 trials) | 11 to 23 s, not yet acceptable |
+
+Cause of the slow first word, as far as measured: with voice, language model and hearing running together, graphics memory and main memory were full and the system swapped; the language model then read the start of the conversation at about 120 instead of 400 tokens/s. This is being worked on.
+
 **Test system**
 
 | Part | Specification |
@@ -89,6 +103,7 @@ xychart-beta
 | 12 Dec 2026 | analysis of the model; small specialist models: English guard and learned head for looking things up | English guard 299 of 300 after about 5 words, no false alarms in 306 real answers |
 | 13 to 14 Dec 2026 | analysis of the complete system; two-hemisphere concept; rebuild modelled on the brain in the test bed | two-hemisphere experiment 93 % instead of 58 %; more than 190 automated tests (230 on 15 Dec) |
 | 15 Dec 2026 | 17 scripted test runs of the test bed; response time, language and honesty with tasks | first word mostly 2.0 to 3.3 s instead of 6 to 25 s; 230 automated tests |
+| 16 Dec 2026 | test bed speaks: voice output piece by piece, connected to the sister project True Hearing | voice about 9 times faster than real time, first sound 0.04 s; first word in full operation still 11 to 23 s |
 
 ## Model policy
 

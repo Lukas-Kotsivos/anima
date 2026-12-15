@@ -31,14 +31,13 @@ Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eig
 
 ## Aktuelle Ergebnisse
 
-*Stand 15. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
+*Stand 16. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
 
 <p align="center"><img src="bilder/first-word-test-runs.de.png" alt="Zeit bis zum ersten Wort in 17 Probeläufen des Testfelds" width="100%"></p>
 
 - **Antwortzeit im Testfeld.** In 17 vorgegebenen Probeläufen mit je 14 Nachrichten sank die Zeit vom Senden einer Nachricht bis zum ersten Wort der Antwort von 6 bis 25 s auf meist 2,0 bis 3,3 s. Alle Gehirn-Bausteine zusammen brauchen 0,13 bis 0,4 s; der größte Teil der übrigen Zeit ist das Lesen des neuen Gesprächsteils im Sprachmodell. Messweise und Aufschlüsselung: [Messwerte](docs/measurements.de.md#messwerte).
-- **Ehrlichkeit bei Aufträgen.** Verspricht Anima nachzusehen, wird daraus jetzt ein echter Auftrag, auch wenn sie selbst keinen gestartet hat. Solange er läuft, nennt sie keine erfundenen Werte. Ohne Ergebnis versucht sie es bis zu dreimal und sagt dann, dass sie es nicht herausgefunden hat.
-- **Sprache.** Einzelne englische Wörter und fremde Schriften können im Gespräch nicht mehr erzeugt werden; das Schreibtempo bleibt gleich. 230 automatische Tests prüfen das Testfeld.
-- **Hören.** Das Schwesterprojekt [True Hearing](https://github.com/eltkeyyy/true-hearing) versteht Sprache jetzt schon, während gesprochen wird; die Ergebnisse stehen dort. Der Anschluss an das Testfeld ist noch offen.
+- **Sprechen (erste Messungen).** Das Testfeld spricht jetzt. Die Antwort wird Stück für Stück mit Qwen3-TTS vertont (C++-Umsetzung auf der Grafikkarte), mit kurzen Füllwörtern, solange der Rest noch geplant wird. Die Stimme rechnet etwa 9-mal schneller als Echtzeit; der erste Ton eines Stücks kommt nach 0,04 s. Noch offen: Im Gesamtbetrieb, wenn Sprachmodell, Hören und Stimme zusammen laufen, kam das erste Wort in zwei vorgegebenen gesprochenen Proben erst nach 11 bis 23 s, weil Grafikspeicher und Arbeitsspeicher voll waren. Einzelheiten: [Messwerte](docs/measurements.de.md#messwerte).
+- **Hören.** Das Schwesterprojekt [True Hearing](https://github.com/eltkeyyy/true-hearing) ist an das Testfeld angeschlossen. Es sagt Anima, wann sie dran ist (Median 0,55 s nach dem Sprechende), wer spricht und ob eine Stimme froh oder traurig klingt; Husten zählt nicht als Sprache, und Animas eigene Stimme zählt nicht als Dazwischenreden. Bisher nur mit Aufnahmen und einer Sprachdatenbank gemessen; Zahlen und Messweise stehen dort.
 
 ## Bausteine
 

@@ -31,14 +31,13 @@ Anima explore l'alternative : une IA qui appartient à son utilisateur, fonction
 
 ## Résultats actuels
 
-*État au 15 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal d'avancement](PROGRESS.fr.md).*
+*État au 16 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal d'avancement](PROGRESS.fr.md).*
 
 <p align="center"><img src="bilder/first-word-test-runs.fr.png" alt="Délai jusqu'au premier mot dans 17 essais du banc d'essai" width="100%"></p>
 
 - **Temps de réponse dans le banc d'essai.** Sur 17 essais scénarisés de 14 messages chacun, le délai entre l'envoi d'un message et le premier mot de la réponse est passé de 6 à 25 s à, le plus souvent, 2,0 à 3,3 s. Tous les composants cérébraux ensemble prennent 0,13 à 0,4 s ; l'essentiel du temps restant est la lecture de la nouvelle partie de la conversation par le modèle de langage. Méthode et détail : [Mesures](docs/measurements.fr.md#mesures).
-- **Honnêteté face aux tâches.** Si Anima promet de vérifier quelque chose, cette promesse devient maintenant une vraie tâche, même si elle n'en a pas lancé elle-même. Tant que la tâche est en cours, elle ne donne aucune valeur inventée. Sans résultat, elle essaie jusqu'à trois fois puis dit qu'elle n'a pas trouvé.
-- **Langue.** Les mots anglais isolés et les écritures étrangères ne peuvent plus être générés dans la conversation ; la vitesse de génération est inchangée. 230 tests automatiques vérifient le banc d'essai.
-- **Audition.** Le projet frère [True Hearing](https://github.com/eltkeyyy/true-hearing) comprend désormais la parole pendant qu'elle est prononcée ; les résultats y sont publiés. Le raccordement au banc d'essai reste à faire.
+- **Parole (premières mesures).** Le banc d'essai parle désormais. La réponse est vocalisée morceau par morceau avec Qwen3-TTS (implémentation C++ sur la carte graphique), avec de brefs mots de remplissage pendant que la suite est encore planifiée. La voix tourne environ 9 fois plus vite que le temps réel ; le premier son d'un morceau arrive après 0,04 s. Encore ouvert : en fonctionnement complet, avec modèle de langage, audition et voix en même temps, le premier mot n'est venu qu'après 11 à 23 s lors de deux essais parlés scénarisés, car la mémoire graphique et la mémoire vive étaient pleines. Détails : [Mesures](docs/measurements.fr.md#mesures).
+- **Audition.** Le projet frère [True Hearing](https://github.com/eltkeyyy/true-hearing) est raccordé au banc d'essai. Il indique à Anima quand c'est son tour (médiane 0,55 s après la fin de la parole), qui parle et si une voix semble joyeuse ou triste ; une toux ne compte pas comme parole et la propre voix d'Anima ne compte pas comme interruption. Mesuré jusqu'ici uniquement avec des enregistrements et une base de données vocale ; chiffres et méthode y sont publiés.
 
 ## Composants
 

@@ -23,6 +23,20 @@
 
 Les principales causes des attentes antérieures étaient, dans l'ordre : la liste des outils était ajoutée à nouveau au contexte du temps libre à chaque interruption ; le moteur d'inférence avait trop peu de place pour garder les états antérieurs de la conversation ; le début fixe du contexte était relu à chaque réponse ; l'index des faits recalculait les entrées enregistrées ; les exemples d'affection n'étaient calculés qu'à la première utilisation. Les cinq sont corrigées. Restent ouverts le premier message après le démarrage et le temps de lecture restant, qui pourrait encore être réduit en conservant un état après chaque réponse.
 
+**Banc d'essai : parole (16 décembre 2026, premières mesures)**
+
+*Méthode.* Voix : Qwen3-TTS dans une implémentation C++ (Vulkan) sur la carte graphique du système de test. Facteur temps réel = temps de calcul divisé par la durée du son produit ; premier son = délai entre le texte d'un morceau et ses premiers échantillons audio. Fonctionnement complet : deux conversations parlées scénarisées d'environ 3 minutes chacune (voix synthétiques), avec modèle de langage, audition et voix en même temps. Premières mesures, pas encore répétées.
+
+| Mesure | Résultat |
+| --- | --- |
+| voix, petit modèle (0,6B), facteur temps réel | 0,11 (environ 9 fois plus rapide que le temps réel) |
+| voix, modèle plus grand (1,7B), facteur temps réel | 0,15 |
+| premier son d'un morceau | 0,04 s |
+| voix sur le processeur à la place (4 cœurs), facteur temps réel | 0,77 |
+| premier mot en fonctionnement complet (2 essais) | 11 à 23 s, pas encore acceptable |
+
+Cause du premier mot lent, d'après les mesures : avec voix, modèle de langage et audition ensemble, la mémoire graphique et la mémoire vive étaient pleines et le système utilisait le fichier d'échange ; le modèle de langage lisait alors le début de la conversation à environ 120 au lieu de 400 tokens/s. Travail en cours.
+
 **Système de test**
 
 | Élément | Caractéristiques |
@@ -89,6 +103,7 @@ xychart-beta
 | 12.12.2026 | analyse du modèle ; petits modèles spécialisés : gardien de l'anglais et tête apprise pour vérifier | gardien de l'anglais 299 sur 300 après environ 5 mots, aucune fausse alerte sur 306 réponses réelles |
 | 13 au 14.12.2026 | analyse du système complet ; concept à deux hémisphères ; reconstruction sur le modèle du cerveau dans le banc d'essai | expérience à deux hémisphères 93 % au lieu de 58 % ; plus de 190 tests automatiques (230 le 15 déc.) |
 | 15.12.2026 | 17 essais scénarisés dans le banc d'essai ; temps de réponse, langue et honnêteté face aux tâches | premier mot le plus souvent 2,0 à 3,3 s au lieu de 6 à 25 s ; 230 tests automatiques |
+| 16.12.2026 | le banc d'essai parle : voix morceau par morceau, raccordée au projet frère True Hearing | voix environ 9 fois plus rapide que le temps réel, premier son 0,04 s ; premier mot en fonctionnement complet encore 11 à 23 s |
 
 ## Choix du modèle
 

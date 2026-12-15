@@ -4,7 +4,7 @@
 
 Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante el desarrollo y cómo se resolvieron. Las entradas llevan fecha y, cuando es posible, mediciones. Estados: *resuelto*, *en curso*, *abierto*.
 
-Última actualización: 15 de diciembre de 2026
+Última actualización: 16 de diciembre de 2026
 
 ## En curso
 
@@ -12,7 +12,7 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 | --- | --- |
 | Reconstrucción según el modelo del cerebro en el banco de pruebas ([descripción](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro)) | todos los componentes construidos, 230 pruebas automáticas; 17 ejecuciones guionizadas el 15 dic (primera palabra en general 2,0 a 3,3 s); pruebas en conversación real en curso |
 | Direcciones emocionales para la versión más pequeña del modelo en el banco de pruebas | pendiente |
-| Audición | escucha continua construida en el proyecto hermano [True Hearing](https://github.com/eltkeyyy/true-hearing); conexión con el banco de pruebas pendiente |
+| Audición y habla | conectadas en el banco de pruebas: señal de inicio, quién habla, tono de voz ([True Hearing](https://github.com/eltkeyyy/true-hearing)); voz unas 9 veces más rápido que el tiempo real; primera palabra en funcionamiento completo aún 11 a 23 s |
 | Medición de las nuevas direcciones emocionales en el sistema existente (impulso, vínculo con el usuario, cansancio) | preparada |
 | Modo de sueño y consulta antes de la primera palabra: prueba en conversación real | construido, aún sin probar |
 | Mensajes de voz con un micrófono real | pendiente |
@@ -22,6 +22,7 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 
 | Fecha | Problema | Solución | Resultado | Estado |
 | --- | --- | --- | --- | --- |
+| 16 dic 2026 | El banco de pruebas solo podía escribir; en funcionamiento completo con voz y audición la primera palabra llegaba tras 11 a 23 s | voz fragmento a fragmento (Qwen3-TTS, C++ en la tarjeta gráfica), muletillas, señal de inicio y detección de la propia voz desde True Hearing; se está reduciendo el uso de memoria | voz unas 9 veces más rápido que el tiempo real, primer sonido 0,04 s; primera palabra en funcionamiento completo aún demasiado lenta | en curso |
 | 15 dic 2026 | Banco de pruebas: primera palabra solo tras 6 a 25 s, mensajes sueltos hasta 39 s, en una conversación guionizada de 14 mensajes | La lectura se detiene en cuanto el usuario escribe; la lista de herramientas ya no se añade de nuevo en cada interrupción del tiempo libre; el inicio fijo del contexto se conserva en la memoria del motor de inferencia; el mensaje del usuario va antes de la nota interna; el índice de hechos usa huellas guardadas; los ejemplos de afecto se calculan al arrancar | en general 2,0 a 3,3 s (ejecuciones 15 a 17); todos los componentes cerebrales juntos 0,13 a 0,4 s; [gráfico y método](docs/measurements.es.md#mediciones) | resuelto |
 | 15 dic 2026 | Banco de pruebas: palabras sueltas en inglés y a veces escrituras extranjeras en respuestas en alemán | Los deslices en inglés y las escrituras extranjeras ya no pueden elegirse en la conversación; en las tareas de trabajo el inglés sigue permitido | velocidad sin cambios (unos 50 tokens/s) | resuelto en la conversación |
 | 15 dic 2026 | Banco de pruebas: tono brusco tras sacarla de su tiempo libre | El enfado tras una interrupción depende de lo concentrada que estaba, y crece durante hasta 10 minutos | tono amable en las ejecuciones siguientes | resuelto |

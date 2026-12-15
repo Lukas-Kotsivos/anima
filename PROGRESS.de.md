@@ -4,7 +4,7 @@
 
 Diese Seite zeigt, woran gerade gearbeitet wird, auf welche Probleme die Entwicklung gestoßen ist und wie sie gelöst wurden. Einträge sind datiert und, wo möglich, mit Messwerten belegt. Status: *gelöst*, *in Arbeit*, *offen*.
 
-Stand: 15. Dezember 2026
+Stand: 16. Dezember 2026
 
 ## Gerade in Arbeit
 
@@ -12,7 +12,7 @@ Stand: 15. Dezember 2026
 | --- | --- |
 | Neuaufbau nach Gehirn-Vorbild im Testfeld ([Beschreibung](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)) | alle Bausteine gebaut, 230 automatische Tests; 17 vorgegebene Probeläufe am 15.12. (erstes Wort meist 2,0 bis 3,3 s); Erprobung im echten Gespräch läuft |
 | Gefühlsrichtungen für die kleinere Modellfassung im Testfeld | ausstehend |
-| Hören | fortlaufendes Hören im Schwesterprojekt [True Hearing](https://github.com/eltkeyyy/true-hearing) gebaut; Anschluss an das Testfeld offen |
+| Hören und Sprechen | im Testfeld angeschlossen: Startsignal, wer spricht, Tonfall ([True Hearing](https://github.com/eltkeyyy/true-hearing)); Stimme etwa 9-mal schneller als Echtzeit; erstes Wort im Gesamtbetrieb noch 11 bis 23 s |
 | Messung der neuen Gefühlsrichtungen im bestehenden System (Drang, Bindung an den Nutzer, Müdigkeit) | vorbereitet |
 | Schlafmodus und Nachsehen vor dem ersten Wort: Test im echten Gespräch | gebaut, noch nicht getestet |
 | Sprachnachrichten mit echtem Mikrofon | ausstehend |
@@ -22,6 +22,7 @@ Stand: 15. Dezember 2026
 
 | Datum | Problem | Lösung | Ergebnis | Status |
 | --- | --- | --- | --- | --- |
+| 16.12.2026 | Das Testfeld konnte nur schreiben; im Gesamtbetrieb mit Stimme und Hören kam das erste Wort nach 11 bis 23 s | Stimme Stück für Stück (Qwen3-TTS, C++ auf der Grafikkarte), Füllwörter, Startsignal und Erkennen der eigenen Stimme aus True Hearing; Speicherbedarf wird gesenkt | Stimme etwa 9-mal schneller als Echtzeit, erster Ton 0,04 s; erstes Wort im Gesamtbetrieb noch zu langsam | in Arbeit |
 | 15.12.2026 | Testfeld: erstes Wort erst nach 6 bis 25 s, einzelne Nachrichten bis 39 s, in einem vorgegebenen Gespräch mit 14 Nachrichten | Lesen bricht ab, sobald der Nutzer tippt; die Werkzeugliste wird nicht mehr bei jeder Unterbrechung der freien Zeit erneut angehängt; der feste Anfang bleibt im Speicher des Rechenprogramms; die Nachricht des Nutzers steht vor der internen Notiz; die Faktenkartei nutzt gespeicherte Fingerabdrücke; Zuwendungs-Beispiele werden beim Start gerechnet | meist 2,0 bis 3,3 s (Lauf 15 bis 17); alle Gehirn-Bausteine zusammen 0,13 bis 0,4 s; [Grafik und Messweise](docs/measurements.de.md#messwerte) | gelöst |
 | 15.12.2026 | Testfeld: einzelne englische Wörter und gelegentlich fremde Schriften in deutschen Antworten | Englische Ausrutscher und fremde Schriften können im Gespräch nicht mehr gewählt werden; bei Arbeitsaufträgen bleibt Englisch erlaubt | Tempo unverändert (etwa 50 Wortteile/s) | gelöst im Gespräch |
 | 15.12.2026 | Testfeld: grober Ton, nachdem sie aus der freien Zeit geholt wurde | Genervtsein nach einer Unterbrechung hängt davon ab, wie tief sie drin war, ansteigend über bis zu 10 Minuten | freundlicher Ton in den folgenden Läufen | gelöst |

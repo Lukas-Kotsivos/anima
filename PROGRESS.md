@@ -4,7 +4,7 @@
 
 This page lists what is being worked on right now, which problems came up during development and how they were solved. Entries are dated and, where possible, backed by measurements. Status labels: *solved*, *in progress*, *open*.
 
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
 ## Currently in progress
 
@@ -12,7 +12,7 @@ Last updated: 15 December 2026
 | --- | --- |
 | Rebuild modelled on the brain in the test bed ([description](docs/brain-rebuild.md#rebuild-modelled-on-the-brain)) | all components built, 230 automated tests; 17 scripted test runs on 15 Dec (first word mostly 2.0 to 3.3 s); trials in real conversation under way |
 | Emotion directions for the smaller model version in the test bed | pending |
-| Hearing | continuous listening built in the sister project [True Hearing](https://github.com/eltkeyyy/true-hearing); connection to the test bed open |
+| Hearing and speaking | connected in the test bed: start signal, who is speaking, tone of voice ([True Hearing](https://github.com/eltkeyyy/true-hearing)); voice about 9 times faster than real time; first word in full operation still 11 to 23 s |
 | Measurement of the new emotion directions in the existing system (drive, attachment to the user, tiredness) | prepared |
 | Sleep mode and looking things up before the first word: real conversation test | built, not yet tested |
 | Voice messages with a real microphone | pending |
@@ -22,6 +22,7 @@ Last updated: 15 December 2026
 
 | Date | Problem | Solution | Result | Status |
 | --- | --- | --- | --- | --- |
+| 16 Dec 2026 | The test bed could only write; in full operation with voice and hearing the first word came after 11 to 23 s | voice output piece by piece (Qwen3-TTS, C++ on the graphics card), filler words, start signal and own-voice detection from True Hearing; memory use is being reduced | voice about 9 times faster than real time, first sound 0.04 s; first word in full operation still too slow | in progress |
 | 15 Dec 2026 | Test bed: first word only after 6 to 25 s, single messages up to 39 s, in a scripted conversation of 14 messages | Reading stops as soon as the user types; the tool list is no longer appended again on every interruption of free time; the fixed start of the context stays in the inference engine's memory; the user's message comes before the internal note; the fact index uses stored fingerprints; affection examples computed at start | mostly 2.0 to 3.3 s (runs 15 to 17); all brain components together 0.13 to 0.4 s; [figure and method](docs/measurements.md#measurements) | solved |
 | 15 Dec 2026 | Test bed: single English words and occasional foreign scripts in German answers | English slips and foreign scripts can no longer be chosen in conversation; English stays allowed for work tasks | speed unchanged (about 50 tokens/s) | solved for conversation |
 | 15 Dec 2026 | Test bed: rough tone after being called out of free time | Annoyance after an interruption depends on how deeply she was absorbed, rising over up to 10 minutes | friendly tone in the following runs | solved |

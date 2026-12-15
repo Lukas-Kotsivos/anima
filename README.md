@@ -31,14 +31,13 @@ Anima explores the alternative: an AI that belongs to its user, runs on the user
 
 ## Current results
 
-*As of 15 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
+*As of 16 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
 
 <p align="center"><img src="bilder/first-word-test-runs.png" alt="Time to first word in 17 test runs of the test bed" width="100%"></p>
 
 - **Response time in the test bed.** In 17 scripted test runs of 14 messages each, the time from sending a message to the first word of the answer fell from 6 to 25 s to mostly 2.0 to 3.3 s. All brain components together take 0.13 to 0.4 s; most of the remaining time is the language model reading the new part of the conversation. Method and breakdown: [Measurements](docs/measurements.md#measurements).
-- **Honesty with tasks.** If Anima promises to look something up, the promise now becomes a real task, even if she did not start one herself. While the task is running she gives no invented values. Without a result she tries up to three times and then says that she could not find out.
-- **Language.** Single English words and foreign scripts can no longer be generated in conversation; generation speed is unchanged. 230 automated tests check the test bed.
-- **Hearing.** The sister project [True Hearing](https://github.com/eltkeyyy/true-hearing) now understands speech while it is being spoken; results are published there. The connection to the test bed is still open.
+- **Speaking (first measurements).** The test bed now speaks. The answer is voiced piece by piece with Qwen3-TTS (C++ implementation on the graphics card), with short filler words while the rest is still being planned. The voice runs about 9 times faster than real time; the first sound of a piece comes after 0.04 s. Still open: in full operation, with language model, hearing and voice running together, the first word came only after 11 to 23 s in two scripted spoken trials, because graphics memory and main memory were full. Details: [Measurements](docs/measurements.md#measurements).
+- **Hearing.** The sister project [True Hearing](https://github.com/eltkeyyy/true-hearing) is connected to the test bed. It tells Anima when it is her turn (median 0.55 s after the speaker stops), who is speaking and whether a voice sounds joyful or sad; a cough does not count as speech, and Anima's own voice does not count as an interruption. Measured so far only with recordings and a speech database; numbers and method are published there.
 
 ## Components
 
