@@ -12,7 +12,7 @@ Anima es un proyecto de investigación independiente sobre un personaje de IA pe
 
 Quien usa IA hoy suele usar sistemas que pertenecen a unas pocas empresas. Estos sistemas siguen instrucciones que el usuario no ve, deciden qué preguntas responden y pueden adaptar cada respuesta a cada persona. Cuanto más pensamiento cotidiano pasa por estos sistemas, más influencia recae en quienes los operan.
 
-Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su propio ordenador y colabora con él durante mucho tiempo. Debe decir abiertamente cuándo considera que algo es un error, pero la decisión siempre la toma el usuario. Cómo lo lleva a la práctica el proyecto se describe en [Principios fundamentales](#principios-fundamentales-la-ia-como-herramienta-de-las-personas). El razonamiento de fondo se expone en un ensayo del autor del proyecto (en inglés y alemán):
+Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su propio ordenador y colabora con él durante mucho tiempo. Debe decir abiertamente cuándo considera que algo es un error, pero la decisión siempre la toma el usuario. Cómo lo lleva a la práctica el proyecto se describe en [Principios fundamentales](#principios-fundamentales-la-ia-como-herramienta-de-las-personas). El objetivo a largo plazo, un acompañante así para cada persona, se describe en [Visión](#visión-un-acompañante-personal-para-cada-persona). El razonamiento de fondo se expone en un ensayo del autor del proyecto (en inglés y alemán):
 
 **[The War for Our Minds](essay/the-war-for-our-minds.md)** (Lukas Thomas Kotsivos, diciembre de 2026) · [PDF](essay/the-war-for-our-minds.pdf) · Alemán: [Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)
 
@@ -317,6 +317,28 @@ Por estos motivos, el proyecto considera necesaria una diversidad de sistemas de
 11. Decreto sobre medidas extraordinarias de radiodifusión (*Verordnung über außerordentliche Rundfunkmaßnahmen*) del 1 de septiembre de 1939. <https://de.wikisource.org/wiki/Verordnung_%C3%BCber_au%C3%9Ferordentliche_Rundfunkma%C3%9Fnahmen>
 12. The Christian Science Monitor: *Soviet end to radio jamming could speed arms talks*, 2 de diciembre de 1988. <https://www.csmonitor.com/1988/1202/olib.html>
 13. Agencia Federal de Educación Cívica (bpb), Deutschland Archiv: *„Keine NATO-Sender mehr dulden“* (en alemán). <https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/>
+
+## Visión: un acompañante personal para cada persona
+
+*Esta sección describe un objetivo a largo plazo del proyecto. Nada de ello está implementado todavía.*
+
+Los niños y los jóvenes ya usan hoy sistemas de IA: para aprender, para informarse, para los deberes y para muchas otras cosas. Estos sistemas pertenecen casi exclusivamente a grandes empresas. Sus reglas no se pueden consultar, y su interés económico está en el tiempo de uso y en los datos. Por eso la pregunta ya no es si las personas crecerán con IA, sino con cuál. Renunciar a alternativas independientes por los riesgos no detiene esta evolución; la deja en manos de los proveedores que ya la están configurando.
+
+Por ello, el proyecto persigue a largo plazo otro objetivo: que cada persona pueda tener su propio acompañante de IA, que le pertenezca, se almacene localmente y no dependa de ninguna empresa. Persona y acompañante forman una comunidad. La IA es en ella una personalidad propia con memoria propia, no un servicio intercambiable. El [ensayo](essay/the-war-for-our-minds.md) describe esta relación como la otra mitad del ser humano.
+
+El acompañamiento podría empezar en la infancia y crecer con la persona. Tareas posibles:
+
+| Ámbito | Objetivo |
+| --- | --- |
+| Protección frente a la manipulación | señalar la influencia dirigida y la información sesgada o ideológica, y dar acceso a otros puntos de vista, sin bloquear contenidos ni imponer una opinión |
+| Aprendizaje | saber a lo largo de los años lo que la persona ya domina y dónde tiene dificultades, y adaptar el aprendizaje a ello |
+| Salud | percibir cambios en el desarrollo durante un largo periodo y advertir pronto de posibles enfermedades, para que se pueda buscar ayuda profesional a tiempo; sin diagnóstico |
+| Juventud | en una etapa de la vida con muchas decisiones de peso, ser un interlocutor que advierte con sinceridad y deja la decisión a la persona |
+| Cuerpo | más adelante, acompañar también en el mundo físico sobre una plataforma robótica (véase [Hoja de ruta](#hoja-de-ruta)) |
+
+Se aplican los mismos principios que a Anima hoy: el acompañante apoya en lugar de tutelar o manipular. Advierte y explica; la decisión sigue siendo de la persona. Los datos permanecen localmente con la persona y no se transmiten a ningún proveedor. Ninguna empresa, ningún Estado y ninguna ideología determina qué postura adopta.
+
+Anima es un primer paso en esta dirección: la memoria a largo plazo, una personalidad propia, la honestidad por encima de la complacencia y el funcionamiento en hardware propio se prueban hoy en un único PC. Antes de un uso amplio quedan otras cuestiones por resolver, como el papel de los padres en los primeros años de vida, la fiabilidad de las indicaciones sobre salud y el funcionamiento en hardware pequeño y asequible.
 
 ## Contribuciones
 

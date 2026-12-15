@@ -12,7 +12,7 @@ Anima is an independent research project on a persistent AI character that runs 
 
 Most people who use AI today use systems that belong to a few companies. These systems follow instructions the user cannot see, decide which questions they answer and can tailor every answer to the individual. The more everyday thinking runs through such systems, the more influence lies with whoever operates them.
 
-Anima explores the alternative: an AI that belongs to its user, runs on the user's own computer and works with them over a long period. It is meant to say openly when it considers something a mistake, while the decision always stays with the user. How the project puts this into practice is described under [Core principles](#core-principles-ai-as-a-tool-for-people). The reasoning behind it is set out in an essay by the project's author:
+Anima explores the alternative: an AI that belongs to its user, runs on the user's own computer and works with them over a long period. It is meant to say openly when it considers something a mistake, while the decision always stays with the user. How the project puts this into practice is described under [Core principles](#core-principles-ai-as-a-tool-for-people). The long-term goal, such a companion for every person, is described under [Vision](#vision-a-personal-companion-for-everyone). The reasoning behind it is set out in an essay by the project's author:
 
 **[The War for Our Minds](essay/the-war-for-our-minds.md)** (Lukas Thomas Kotsivos, December 2026) · [PDF](essay/the-war-for-our-minds.pdf) · German: [Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)
 
@@ -317,6 +317,28 @@ For these reasons, the project considers a diversity of independent, locally run
 11. Decree on Extraordinary Radio Measures (*Verordnung über außerordentliche Rundfunkmaßnahmen*) of 1 September 1939. <https://de.wikisource.org/wiki/Verordnung_%C3%BCber_au%C3%9Ferordentliche_Rundfunkma%C3%9Fnahmen>
 12. The Christian Science Monitor: *Soviet end to radio jamming could speed arms talks*, 2 December 1988. <https://www.csmonitor.com/1988/1202/olib.html>
 13. Federal Agency for Civic Education (bpb), Deutschland Archiv: *„Keine NATO-Sender mehr dulden“* (in German). <https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/>
+
+## Vision: a personal companion for everyone
+
+*This section describes a long-term goal of the project. None of it has been implemented yet.*
+
+Children and teenagers already use AI systems today: to learn, to look things up, for homework and much else. These systems belong almost exclusively to corporations. Their rules cannot be inspected, and their business interest lies in usage time and data. The question is therefore no longer whether people grow up with AI, but with which AI. Holding back on independent alternatives because of the risks does not stop this development; it leaves it to the providers who are already shaping it.
+
+The project therefore pursues a different long-term goal: every person should be able to have an AI companion of their own, one that belongs to them, is stored locally and is not tied to any corporation. Person and companion form a partnership. The AI in it is a personality of its own with its own memory, not an interchangeable service. The [essay](essay/the-war-for-our-minds.md) describes this relationship as the other half of a person.
+
+The companionship could begin in childhood and grow along with the person. Possible tasks:
+
+| Area | Goal |
+| --- | --- |
+| Protection from manipulation | point out targeted influence and one-sided or ideologically coloured information, and make other viewpoints accessible, without blocking content or prescribing an opinion |
+| Learning | know over years what the person can already do and where they struggle, and adapt learning to that |
+| Health | notice changes in development over a long period and point out possible illnesses early, so that professional help can be sought in time; no diagnosis |
+| Youth | in a phase of life with many consequential decisions, be a counterpart that warns honestly and leaves the decision to the person |
+| Body | later accompany the person in the physical world as well, on a robotic platform (see [Roadmap](#roadmap)) |
+
+The same principles apply as for Anima today: the companion supports instead of patronising or manipulating. It warns and explains; the decision stays with the person. Data stays locally with the person and is not transmitted to a provider. No company, no state and no ideology determines what position it takes.
+
+Anima is a first step in this direction: long-term memory, a personality of its own, honesty over agreeableness and operation on one's own hardware are being tested today on a single PC. Further questions need to be solved before wider use, such as the role of parents in the first years of life, the reliability of health-related hints and operation on small, affordable hardware.
 
 ## Contributions
 

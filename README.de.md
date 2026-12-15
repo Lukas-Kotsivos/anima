@@ -12,7 +12,7 @@ Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlic
 
 Wer heute KI nutzt, nutzt meist Systeme, die einigen wenigen Konzernen gehören. Diese Systeme folgen Anweisungen, die der Nutzer nicht sieht, entscheiden, welche Fragen sie beantworten, und können jede Antwort auf den Einzelnen zuschneiden. Je mehr alltägliches Denken über solche Systeme läuft, desto mehr Einfluss liegt bei ihren Betreibern.
 
-Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eigenen Rechner läuft und über lange Zeit mit ihm zusammenarbeitet. Sie soll offen sagen, wenn sie etwas für einen Fehler hält; die Entscheidung bleibt immer beim Nutzer. Wie das Projekt das umsetzt, beschreibt der Abschnitt [Grundgedanken](#grundgedanken-ki-als-werkzeug-des-menschen). Die Begründung dahinter steht in einem Essay des Projektautors:
+Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eigenen Rechner läuft und über lange Zeit mit ihm zusammenarbeitet. Sie soll offen sagen, wenn sie etwas für einen Fehler hält; die Entscheidung bleibt immer beim Nutzer. Wie das Projekt das umsetzt, beschreibt der Abschnitt [Grundgedanken](#grundgedanken-ki-als-werkzeug-des-menschen). Das langfristige Ziel, einen solchen Begleiter für jeden Menschen, beschreibt der Abschnitt [Vision](#vision-ein-persönlicher-begleiter-für-jeden-menschen). Die Begründung dahinter steht in einem Essay des Projektautors:
 
 **[Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)** (Lukas Thomas Kotsivos, Dezember 2026) · [PDF](essay/der-krieg-um-unser-denken.de.pdf) · Englisch: [The War for Our Minds](essay/the-war-for-our-minds.md)
 
@@ -317,6 +317,28 @@ Aus diesen Gründen hält das Projekt eine Vielfalt unabhängiger, lokal betrieb
 11. Verordnung über außerordentliche Rundfunkmaßnahmen vom 1. September 1939. <https://de.wikisource.org/wiki/Verordnung_%C3%BCber_au%C3%9Ferordentliche_Rundfunkma%C3%9Fnahmen>
 12. The Christian Science Monitor: *Soviet end to radio jamming could speed arms talks*, 2. Dezember 1988. <https://www.csmonitor.com/1988/1202/olib.html>
 13. Bundeszentrale für politische Bildung, Deutschland Archiv: *„Keine NATO-Sender mehr dulden“*. <https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/>
+
+## Vision: ein persönlicher Begleiter für jeden Menschen
+
+*Dieser Abschnitt beschreibt ein langfristiges Ziel des Projekts. Nichts davon ist bisher umgesetzt.*
+
+Kinder und Jugendliche nutzen KI-Systeme bereits heute: zum Lernen, zum Informieren, für Hausaufgaben und vieles andere. Diese Systeme gehören fast ausschließlich Konzernen. Ihre Vorgaben sind nicht einsehbar, und ihr wirtschaftliches Interesse liegt in Nutzungsdauer und Daten. Die Frage ist deshalb nicht mehr, ob Menschen mit KI aufwachsen, sondern mit welcher. Wegen der Risiken auf eigene Lösungen zu verzichten, hält diese Entwicklung nicht auf; es überlässt sie den Anbietern, die sie bereits gestalten.
+
+Das Projekt verfolgt deshalb langfristig ein anderes Ziel: Jeder Mensch soll einen eigenen KI-Begleiter haben können, der ihm gehört, lokal gespeichert ist und an keinen Konzern gebunden ist. Mensch und Begleiter bilden eine Gemeinschaft. Die KI ist darin eine eigene Persönlichkeit mit eigenem Gedächtnis, kein austauschbarer Dienst. Der [Essay](essay/der-krieg-um-unser-denken.de.md) beschreibt dieses Verhältnis als die andere Hälfte des Menschen.
+
+Die Begleitung könnte in der Kindheit beginnen und mit dem Menschen mitwachsen. Mögliche Aufgaben:
+
+| Bereich | Ziel |
+| --- | --- |
+| Schutz vor Manipulation | auf gezielte Beeinflussung, einseitige oder ideologisch gefärbte Informationen hinweisen und andere Sichtweisen zugänglich machen, ohne Inhalte zu sperren oder eine Meinung vorzugeben |
+| Lernen | über Jahre wissen, was der Mensch bereits kann und wo er Schwierigkeiten hat, und das Lernen daran anpassen |
+| Gesundheit | Veränderungen in der Entwicklung über lange Zeit bemerken und früh auf mögliche Erkrankungen hinweisen, damit rechtzeitig fachliche Hilfe gesucht werden kann; keine Diagnose |
+| Jugend | in einer Lebensphase mit vielen folgenreichen Entscheidungen ein Gegenüber sein, das ehrlich warnt und die Entscheidung beim Menschen lässt |
+| Körper | später auf einer Roboterplattform auch in der physischen Welt begleiten (siehe [Fahrplan](#fahrplan)) |
+
+Dafür gelten dieselben Grundsätze wie für Anima heute: Der Begleiter unterstützt, statt zu bevormunden oder zu manipulieren. Er warnt und erklärt, die Entscheidung bleibt beim Menschen. Die Daten bleiben lokal beim Menschen und werden nicht an einen Anbieter übertragen. Keine Firma, kein Staat und keine Ideologie legt fest, welche Haltung er vertritt.
+
+Anima ist ein erster Schritt in diese Richtung: Langzeitgedächtnis, eine eigene Persönlichkeit, Ehrlichkeit vor Gefälligkeit und der Betrieb auf eigener Hardware werden heute auf einem einzelnen PC erprobt. Vor einem breiten Einsatz sind weitere Fragen zu lösen, etwa die Rolle der Eltern in den ersten Lebensjahren, die Zuverlässigkeit gesundheitlicher Hinweise und der Betrieb auf kleiner, bezahlbarer Hardware.
 
 ## Beiträge
 
