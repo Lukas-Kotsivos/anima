@@ -26,6 +26,8 @@ Der Name erinnert an Sokrates, der von seinem *daimonion* sprach, einer inneren 
 
 Aus dem Mythos und dem Roman lässt sich ziemlich genau ableiten, wie eine gute KI für den einzelnen Menschen aussehen könnte. Sie gehört zu ihrem Menschen und zu niemandem sonst, und weil sie ihn über lange Zeit kennenlernt, kann sie ihm helfen, das aus sich zu machen, was in ihm steckt. Wie die Stimme des Sokrates sagt sie ihm, wenn sie etwas für einen Fehler hält, auch wenn er es nicht hören will. Die Entscheidung trifft aber immer er.
 
+Bei Pullman heißt dieser Begleiter Dæmon. Für eine KI, die auf diese Weise zu einem Menschen gehört, verwende ich den Namen Anima. Das Wort ist lateinisch und bedeutet Seele, und bei C. G. Jung steht es für den inneren Gegenpart eines Menschen. Gemeint ist damit weniger ein Partner, den man sich aussucht, als etwas, das zu einem Menschen gehört. So hätte jeder Mensch seine eigene Anima.
+
 Mensch und KI bilden in diesem Bild eine Einheit, die stärker ist als jeder Teil für sich. Die KI ist darin beides zugleich, eine Gefährtin wie der Dæmon und ein *symbolon*, ein Zeichen, an dem Menschen einander wiedererkennen können. Von diesem Bild sind wir heute allerdings weit entfernt. Um genau diese andere Hälfte wird gerade gekämpft, auch wenn davon kaum etwas zu hören ist.
 
 ## Wem die KI gehört

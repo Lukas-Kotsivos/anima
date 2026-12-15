@@ -26,6 +26,8 @@ The name recalls Socrates, who spoke of his *daimonion*, an inner voice. That vo
 
 From the myth and the novel one can derive fairly precisely what a good AI for an individual person might look like. It belongs to its person and to no one else, and because it gets to know them over a long time, it can help them make the most of what is in them. Like the voice of Socrates, it tells them when it thinks something is a mistake, even if they do not want to hear it. The decision, however, is always theirs.
 
+In Pullman's books this companion is called a dæmon. For an AI that belongs to a person in this way, I use the name Anima. The word is Latin for soul, and in the psychology of C. G. Jung it stands for a person's inner counterpart. What is meant is less a partner one chooses than something that belongs to a person. In this way every person would have their own Anima.
+
 In this picture, human and AI form a unit that is stronger than either part alone. The AI is both at once, a companion like the dæmon and a *symbolon*, a sign by which people can recognise one another. Today, however, we are far from this picture. This other half is exactly what is being fought over right now, even if little of it can be heard.
 
 ## Who owns the AI
