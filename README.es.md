@@ -349,6 +349,15 @@ Anima es un primer paso en esta dirección: la memoria a largo plazo, una person
 
 Este repositorio contiene documentación y el ensayo en la carpeta [essay](essay/). El código fuente y la configuración no se publican; en esta página figuran mediciones seleccionadas.
 
-## Licencia
+## Licencia y uso
 
-Todos los derechos reservados. Véase [LICENSE.md](LICENSE.md).
+Anima y sus proyectos hermanos pueden ser usados libremente por particulares y para la investigación, pero no para ganar dinero.
+
+- Permitido: usar, estudiar y modificar el contenido, desarrollar el concepto y contribuir a él, con fines privados, educativos y de investigación, también en universidades, centros públicos de investigación y organizaciones sin ánimo de lucro.
+- No permitido: el uso comercial, como la venta, los servicios de pago o el uso en productos de empresas.
+- Textos, imágenes y ensayo: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Código fuente de este proyecto y de sus proyectos hermanos: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+- Motivo: el trabajo debe beneficiar a las personas y a la investigación, y no ser explotado con fines de lucro.
+- Al excluir el uso comercial, no se trata de código abierto en el sentido estricto de la Open Source Initiative, sino de un proyecto de libre acceso y sin fines comerciales. Una licencia fija las reglas legales; no puede impedir técnicamente el abuso.
+- Los componentes de terceros como Qwen 4 (licencia Apache 2.0) o llama.cpp (licencia MIT) conservan sus propias licencias.
+
+Detalles y traducciones: [LICENSE.md](LICENSE.md).

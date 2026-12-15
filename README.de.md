@@ -349,6 +349,15 @@ Anima ist ein erster Schritt in diese Richtung: Langzeitgedächtnis, eine eigene
 
 Dieses Repository enthält Dokumentation und den Essay im Ordner [essay](essay/). Programmcode und Einstellungen werden nicht veröffentlicht; ausgewählte Messwerte stehen auf dieser Seite.
 
-## Lizenz
+## Lizenz und Nutzung
 
-Alle Rechte vorbehalten. Siehe [LICENSE.md](LICENSE.md).
+Anima und seine Schwesterprojekte dürfen von Privatpersonen und für die Forschung frei genutzt werden, aber nicht, um damit Geld zu verdienen.
+
+- Erlaubt: Inhalte nutzen, untersuchen und verändern, auf dem Konzept aufbauen und mitbauen, für private Zwecke, Bildung und Forschung, auch an Hochschulen, öffentlichen Forschungseinrichtungen und in gemeinnützigen Organisationen.
+- Nicht erlaubt: kommerzielle Nutzung, etwa Verkauf, bezahlte Dienste oder Einsatz in Produkten von Unternehmen.
+- Texte, Bilder und Essay: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Quellcode dieses Projekts und seiner Schwesterprojekte: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+- Begründung: Die Arbeit soll Menschen und der Forschung nützen und nicht zum Geldverdienen ausgenutzt werden.
+- Weil kommerzielle Nutzung ausgeschlossen ist, ist das kein Open Source im strengen Sinn der Open Source Initiative, sondern ein frei zugängliches, nichtkommerzielles Projekt. Eine Lizenz legt die rechtlichen Regeln fest; Missbrauch technisch verhindern kann sie nicht.
+- Fremde Bestandteile wie Qwen 4 (Apache-Lizenz 2.0) oder llama.cpp (MIT-Lizenz) behalten ihre eigenen Lizenzen.
+
+Einzelheiten und Übersetzungen: [LICENSE.md](LICENSE.md).

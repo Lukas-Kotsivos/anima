@@ -349,6 +349,15 @@ Anima is a first step in this direction: long-term memory, a personality of its 
 
 This repository contains documentation and the essay in the folder [essay](essay/). Source code and configuration are not published; selected measurements are shown on this page.
 
-## License
+## License and use
 
-All rights reserved. See [LICENSE.md](LICENSE.md).
+Anima and its sister projects may be used freely by private individuals and for research, but not to make money.
+
+- Allowed: using, studying and changing the content, building on the concept and contributing to it, for private, educational and research purposes, including at universities, public research institutions and non-profit organisations.
+- Not allowed: commercial use, such as selling, paid services or use in a company's products.
+- Texts, images and the essay: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Source code of this project and its sister projects: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+- Reason: the work is meant to benefit people and research and should not be exploited for profit.
+- Because commercial use is excluded, this is not open source in the strict sense of the Open Source Initiative, but a freely available, noncommercial project. A license sets the legal rules; it cannot technically prevent misuse.
+- Third-party components such as Qwen 4 (Apache License 2.0) or llama.cpp (MIT License) keep their own licenses.
+
+Details and translations: [LICENSE.md](LICENSE.md).
