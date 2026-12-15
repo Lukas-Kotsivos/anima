@@ -88,6 +88,7 @@ xychart-beta
 | 09.12.2026 | ejes de protección: una emoción fuerte ya no pasa por alto una pregunta | menos monólogo, ninguna respuesta vacía en la prueba global |
 | 12.12.2026 | análisis del modelo; pequeños modelos especializados: guardián del inglés y cabezal aprendido para consultar | guardián del inglés 299 de 300 tras unas 5 palabras, ninguna falsa alarma en 306 respuestas reales |
 | 13 a 14.12.2026 | análisis del sistema completo; concepto de dos hemisferios; reconstrucción según el modelo del cerebro en el banco de pruebas | experimento de dos hemisferios 93 % en lugar de 58 %; más de 190 pruebas automáticas (230 el 15 dic) |
+| 15.12.2026 | 17 ejecuciones guionizadas en el banco de pruebas; tiempo de respuesta, idioma y honestidad con los encargos | primera palabra en general 2,0 a 3,3 s en lugar de 6 a 25 s; 230 pruebas automáticas |
 
 ## Política de modelos
 

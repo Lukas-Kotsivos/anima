@@ -88,6 +88,7 @@ xychart-beta
 | 09.12.2026 | axes de protection : une émotion forte ne fait plus ignorer une question | moins de monologue, aucune réponse vide au test d'ensemble |
 | 12.12.2026 | analyse du modèle ; petits modèles spécialisés : gardien de l'anglais et tête apprise pour vérifier | gardien de l'anglais 299 sur 300 après environ 5 mots, aucune fausse alerte sur 306 réponses réelles |
 | 13 au 14.12.2026 | analyse du système complet ; concept à deux hémisphères ; reconstruction sur le modèle du cerveau dans le banc d'essai | expérience à deux hémisphères 93 % au lieu de 58 % ; plus de 190 tests automatiques (230 le 15 déc.) |
+| 15.12.2026 | 17 essais scénarisés dans le banc d'essai ; temps de réponse, langue et honnêteté face aux tâches | premier mot le plus souvent 2,0 à 3,3 s au lieu de 6 à 25 s ; 230 tests automatiques |
 
 ## Choix du modèle
 

@@ -88,6 +88,7 @@ xychart-beta
 | 9 Dec 2026 | protective axes: a strong emotion no longer drowns out a question | less monologue, no empty answers in the overall test |
 | 12 Dec 2026 | analysis of the model; small specialist models: English guard and learned head for looking things up | English guard 299 of 300 after about 5 words, no false alarms in 306 real answers |
 | 13 to 14 Dec 2026 | analysis of the complete system; two-hemisphere concept; rebuild modelled on the brain in the test bed | two-hemisphere experiment 93 % instead of 58 %; more than 190 automated tests (230 on 15 Dec) |
+| 15 Dec 2026 | 17 scripted test runs of the test bed; response time, language and honesty with tasks | first word mostly 2.0 to 3.3 s instead of 6 to 25 s; 230 automated tests |
 
 ## Model policy
 

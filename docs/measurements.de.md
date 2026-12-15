@@ -88,6 +88,7 @@ xychart-beta
 | 09.12.2026 | Schutzachsen: Ein starkes Gefühl überhört keine Frage mehr | weniger Monolog, keine leeren Antworten im Gesamttest |
 | 12.12.2026 | Untersuchung des Modells; kleine Spezialmodelle: Englisch-Wächter und Lernkopf fürs Nachsehen | Englisch-Wächter 299 von 300 nach etwa 5 Wörtern, keine Fehlalarme in 306 echten Antworten |
 | 13. bis 14.12.2026 | Analyse des Gesamtsystems; Konzept mit zwei Hälften; Neuaufbau nach Gehirn-Vorbild im Testfeld | Versuch zwei Hälften 93 % statt 58 %; mehr als 190 automatische Tests (230 am 15.12.) |
+| 15.12.2026 | 17 vorgegebene Probeläufe im Testfeld; Antwortzeit, Sprache und Ehrlichkeit bei Aufträgen | erstes Wort meist 2,0 bis 3,3 s statt 6 bis 25 s; 230 automatische Tests |
 
 ## Modellwahl
 
