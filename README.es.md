@@ -344,6 +344,7 @@ Anima es un primer paso en esta dirección: la memoria a largo plazo, una person
 
 - llama.cpp: soporte de vectores de dirección para la arquitectura Qwen 4 ([pull request 33786](https://github.com/ggml-org/llama.cpp/pull/33786), incorporado en diciembre de 2026).
 - [sidethought](https://github.com/eltkeyyy/sidethought): proyecto hermano surgido del trabajo en Anima. Un modelo de lenguaje local usa el tiempo inactivo para revisar respuestas que el usuario marcó como incorrectas, en un segundo contexto que cede la prioridad al usuario de inmediato.
+- [True Hearing](https://github.com/eltkeyyy/true-hearing): proyecto hermano y módulo auditivo de Anima. Reproduce la vía auditiva humana estación por estación (oído, cóclea, tronco encefálico, tálamo, corteza auditiva izquierda y derecha) en la CPU; el lado izquierdo sigue el ritmo silábico y las palabras, el derecho el tono, la entonación y la melodía.
 
 ## Sobre este repositorio
 

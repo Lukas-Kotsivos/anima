@@ -344,6 +344,7 @@ Anima ist ein erster Schritt in diese Richtung: Langzeitgedächtnis, eine eigene
 
 - llama.cpp: Unterstützung von Steuervektoren für die Qwen-4-Architektur ([Pull Request 33786](https://github.com/ggml-org/llama.cpp/pull/33786), übernommen im Dezember 2026).
 - [sidethought](https://github.com/eltkeyyy/sidethought): Schwesterprojekt, entstanden aus der Arbeit an Anima. Ein lokales Sprachmodell nutzt Leerlaufzeit, um vom Nutzer als falsch markierte Antworten auf einem zweiten Arbeitsplatz nachzuprüfen, der dem Nutzer sofort Vorrang gibt.
+- [True Hearing](https://github.com/eltkeyyy/true-hearing): Schwesterprojekt und Animas Hörmodul. Bildet den menschlichen Hörweg Station für Station nach (Ohr, Schnecke, Hirnstamm, Thalamus, linke und rechte Hörrinde), auf dem Prozessor; die linke Seite folgt Silbentakt und Wörtern, die rechte Tonhöhe, Satzmelodie und Melodie.
 
 ## Über dieses Repository
 
