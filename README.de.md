@@ -8,6 +8,8 @@ Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitssta
 
 Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt. Seit Mitte Dezember 2026 wird Anima schrittweise nach dem Vorbild des menschlichen Gehirns neu aufgebaut, in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](#neuaufbau-nach-gehirn-vorbild)).
 
+Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanziert. Dahinter stehen kein Unternehmen und keine Einrichtung.
+
 ## Warum Anima
 
 Wer heute KI nutzt, nutzt meist Systeme, die einigen wenigen Konzernen gehören. Diese Systeme folgen Anweisungen, die der Nutzer nicht sieht, entscheiden, welche Fragen sie beantworten, und können jede Antwort auf den Einzelnen zuschneiden. Je mehr alltägliches Denken über solche Systeme läuft, desto mehr Einfluss liegt bei ihren Betreibern.

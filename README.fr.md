@@ -8,6 +8,8 @@ Travail en cours, problèmes rencontrés et leurs solutions : [Journal d'avancem
 
 Anima est un projet de recherche indépendant consacré à un personnage d'IA persistant qui fonctionne entièrement sur un seul PC grand public. Un modèle de langage ouvert prend en charge le langage. La mémoire, l'état émotionnel, le comportement autonome et la voix sont des composants distincts développés autour de lui. Aucun service cloud n'est nécessaire. Depuis mi-décembre 2026, Anima est reconstruite pas à pas sur le modèle du cerveau humain, dans un banc d'essai séparé à côté du système en service (voir [Reconstruction sur le modèle du cerveau](#reconstruction-sur-le-modèle-du-cerveau)).
 
+Le projet est mené par un chercheur indépendant et financé à titre privé. Aucune entreprise ni institution ne se trouve derrière.
+
 ## Pourquoi Anima
 
 Aujourd'hui, la plupart des personnes qui utilisent l'IA utilisent des systèmes appartenant à quelques entreprises. Ces systèmes suivent des instructions que l'utilisateur ne voit pas, décident à quelles questions ils répondent et peuvent adapter chaque réponse à chaque individu. Plus la pensée quotidienne passe par de tels systèmes, plus l'influence revient à ceux qui les exploitent.

@@ -8,6 +8,8 @@ Current work, problems found and how they were solved: [Progress log](PROGRESS.m
 
 Anima is an independent research project on a persistent AI character that runs entirely on a single consumer PC. An open language model handles language. Memory, emotional state, autonomous behaviour and voice are separate components built around it. No cloud services are required. Since mid-December 2026, Anima is being rebuilt step by step on the model of the human brain, in a separate test bed next to the running system (see [Rebuild modelled on the brain](#rebuild-modelled-on-the-brain)).
 
+The project is run by an independent researcher and is privately funded. There is no company or institution behind it.
+
 ## Why Anima
 
 Most people who use AI today use systems that belong to a few companies. These systems follow instructions the user cannot see, decide which questions they answer and can tailor every answer to the individual. The more everyday thinking runs through such systems, the more influence lies with whoever operates them.
