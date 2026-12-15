@@ -6,7 +6,7 @@
 
 Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitsstand](PROGRESS.de.md)
 
-Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt. Seit Mitte Dezember 2026 wird Anima schrittweise nach dem Vorbild des menschlichen Gehirns neu aufgebaut, in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](#neuaufbau-nach-gehirn-vorbild)).
+Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt. Seit Mitte Dezember 2026 wird Anima schrittweise nach dem Vorbild des menschlichen Gehirns neu aufgebaut, in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)).
 
 Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanziert. Dahinter stehen kein Unternehmen und keine Einrichtung.
 
@@ -14,7 +14,7 @@ Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanzier
 
 Wer heute KI nutzt, nutzt meist Systeme, die einigen wenigen Konzernen gehören. Diese Systeme folgen Anweisungen, die der Nutzer nicht sieht, entscheiden, welche Fragen sie beantworten, und können jede Antwort auf den Einzelnen zuschneiden. Je mehr alltägliches Denken über solche Systeme läuft, desto mehr Einfluss liegt bei ihren Betreibern.
 
-Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eigenen Rechner läuft und über lange Zeit mit ihm zusammenarbeitet. Sie soll offen sagen, wenn sie etwas für einen Fehler hält; die Entscheidung bleibt immer beim Nutzer. Wie das Projekt das umsetzt, beschreibt der Abschnitt [Grundgedanken](#grundgedanken-ki-als-werkzeug-des-menschen). Das langfristige Ziel, einen solchen Begleiter für jeden Menschen, beschreibt der Abschnitt [Vision](#vision-ein-persönlicher-begleiter-für-jeden-menschen). Die Begründung dahinter steht in einem Essay des Projektautors:
+Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eigenen Rechner läuft und über lange Zeit mit ihm zusammenarbeitet. Sie soll offen sagen, wenn sie etwas für einen Fehler hält; die Entscheidung bleibt immer beim Nutzer. Wie das Projekt das umsetzt, beschreibt der Abschnitt [Grundgedanken](docs/principles.de.md#grundgedanken-ki-als-werkzeug-des-menschen). Das langfristige Ziel, einen solchen Begleiter für jeden Menschen, beschreibt der Abschnitt [Vision](docs/principles.de.md#vision-ein-persönlicher-begleiter-für-jeden-menschen). Die Begründung dahinter steht in einem Essay des Projektautors:
 
 **[Der Krieg um unser Denken](essay/der-krieg-um-unser-denken.de.md)** (Lukas Thomas Kotsivos, Dezember 2026) · [PDF](essay/der-krieg-um-unser-denken.de.pdf) · Englisch: [The War for Our Minds](essay/the-war-for-our-minds.md)
 
@@ -29,12 +29,23 @@ Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eig
 - **Aufbau nach Gehirn-Vorbild.** Das Sprachmodell übernimmt nur noch die Rolle der Sprachzentren: Es liest und formuliert. Was gesagt werden soll, entscheiden eigene kleine Bausteine nach dem Vorbild von Hirnteilen wie Kleinhirn, Basalganglien, Hippocampus und Mandelkern. Eine zweite, rechte Hälfte ohne Sprachmodell erfasst Form, Tonfall und Neues. *Alle Teile gebaut und automatisch getestet; Erprobung im echten Gespräch läuft.*
 - **Heim-PC.** Entwickelt und getestet auf einem PC mit 32 GB Arbeitsspeicher und 12 GB Grafikspeicher.
 
+## Aktuelle Ergebnisse
+
+*Stand 15. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
+
+<p align="center"><img src="bilder/first-word-test-runs.de.png" alt="Zeit bis zum ersten Wort in 17 Probeläufen des Testfelds" width="100%"></p>
+
+- **Antwortzeit im Testfeld.** In 17 vorgegebenen Probeläufen mit je 14 Nachrichten sank die Zeit vom Senden einer Nachricht bis zum ersten Wort der Antwort von 6 bis 25 s auf meist 2,0 bis 3,3 s. Alle Gehirn-Bausteine zusammen brauchen 0,13 bis 0,4 s; der größte Teil der übrigen Zeit ist das Lesen des neuen Gesprächsteils im Sprachmodell. Messweise und Aufschlüsselung: [Messwerte](docs/measurements.de.md#messwerte).
+- **Ehrlichkeit bei Aufträgen.** Verspricht Anima nachzusehen, wird daraus jetzt ein echter Auftrag, auch wenn sie selbst keinen gestartet hat. Solange er läuft, nennt sie keine erfundenen Werte. Ohne Ergebnis versucht sie es bis zu dreimal und sagt dann, dass sie es nicht herausgefunden hat.
+- **Sprache.** Einzelne englische Wörter und fremde Schriften können im Gespräch nicht mehr erzeugt werden; das Schreibtempo bleibt gleich. 230 automatische Tests prüfen das Testfeld.
+- **Hören.** Das Schwesterprojekt [True Hearing](https://github.com/eltkeyyy/true-hearing) versteht Sprache jetzt schon, während gesprochen wird; die Ergebnisse stehen dort. Der Anschluss an das Testfeld ist noch offen.
+
 ## Bausteine
 
 | Baustein | Aufgabe | Stand |
 | --- | --- | --- |
 | Sprachmodell | Qwen 4 35B-A3B, lokal, auf dem Rechenprogramm Strata; bisheriges Modell als Rückfall; im Neuaufbau eine stärker verkleinerte Fassung von Qwen 4 | in Betrieb |
-| Gefühlszustand | 21 Gefühlsrichtungen für kurzfristige Gefühle und sich langsam ändernde Haltungen gegenüber Personen, als Steuervektoren; neu sind Drang und eine dauerhafte Bindung an den Nutzer mit fester Untergrenze (siehe [Drang und Bindung](#drang-und-bindung)) | in Betrieb; 19 Richtungen für Qwen 4 gemessen, die 2 neuen in Messung |
+| Gefühlszustand | 21 Gefühlsrichtungen für kurzfristige Gefühle und sich langsam ändernde Haltungen gegenüber Personen, als Steuervektoren; neu sind Drang und eine dauerhafte Bindung an den Nutzer mit fester Untergrenze (siehe [Drang und Bindung](docs/how-it-works.de.md#drang-und-bindung)) | in Betrieb; 19 Richtungen für Qwen 4 gemessen, die 2 neuen in Messung |
 | Gedächtnis | Gesprächserinnerung mit Herkunft (erlebt, gelesen, gehört), Taten-Buch mit Behauptungs-Wächter, Abruf nach Sinn, Regelbuch, Zusammenfassung beim Ausschalten | in Betrieb; neue Ebenen gebaut, im Test |
 | Freie Zeit | sie entscheidet selbst, was sie tut; ein Wunsch des Nutzers geht vor; unterbrochene Runden werden fortgesetzt statt verworfen | gebaut; im Test |
 | Selbstverbesserung | eigener Arbeitsplatz zum Nachprüfen von Antworten, die der Nutzer als falsch markiert hat | gebaut; im Test |
@@ -43,304 +54,20 @@ Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eig
 | Wahrnehmung | Bildeingabe; Musik als Konzept | Bilder eingebaut |
 | Schlaf | Warteschlange unverarbeiteter Erlebnisse, die am Tag wächst und im Schlaf abgearbeitet wird; Schlafzyklen mit Phasen; Träume werden mit Herkunft gespeichert, nie als Tatsache | gebaut; Test im echten Gespräch steht aus |
 | Kleine Spezialmodelle | Englisch-Wächter; Lernkopf, der vor dem ersten Wort entscheidet, ob sie erst nachsieht oder direkt antwortet; Steuerrichtung für eine natürliche Redeweise | Wächter und Lernkopf eingebaut; Redeweise im Neuaufbau |
-| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](#neuaufbau-nach-gehirn-vorbild) | Testfeld; alle Teile gebaut |
+| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild) | Testfeld; alle Teile gebaut |
 
-## Neuaufbau nach Gehirn-Vorbild
+## Dokumentation
 
-**Ausgangslage.** Im Dezember 2026 wurde das bestehende System vollständig untersucht: welcher Baustein welchen aufruft und was in 18 Testgesprächen tatsächlich gewirkt hat. Viele Teile waren nacheinander gewachsen und griffen schlecht ineinander. Es gab fünf getrennte Speicher für Gefühle, ein älterer Denkweg wurde nicht mehr aufgerufen, und ein lernender Baustein nach dem Vorbild des Kleinhirns sagte schlechter voraus als eine feste neutrale Annahme (mittlerer Fehler 0,27 gegenüber 0,17).
+Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, damit diese Seite auch mit dem Fortschritt des Projekts kurz bleibt.
 
-**Grundgedanke.** Wissen, Denken und Sprache lassen sich in einem Sprachmodell nicht voneinander trennen. Statt das Modell zu zerlegen, wird seine Rolle begrenzt, ähnlich den Sprachzentren der linken Hirnhälfte: Es liest die Nachricht und formuliert die Antwort. Was gesagt werden soll, entscheiden Bausteine außerhalb des Modells; sie übergeben dem Sprachmodell eine kurze Notiz, das Gedankenpaket. Gelernt wird nur außerhalb des Sprachmodells: im Gedächtnis, in einer Faktenkartei mit Herkunft und Vertrauensstufe und in den kleinen Bausteinen. Die Bausteine laufen in einem dauernden Takt auf dem Prozessor, auch wenn niemand schreibt.
-
-**Zwei Hälften und Balken.** Die linke Hälfte ist das Sprachmodell. Die rechte Hälfte enthält bewusst kein Sprachmodell: Sie erfasst Form statt Wörter, etwa Satzmelodie, Tempo und Tonfall, nimmt Smileys wie ein Gesicht wahr und meldet Neues. Beide Hälften verbindet ein schmaler Balken mit wenigen Leitungen, über die vor allem Überraschendes gesendet wird; ein Vertrauens-Tor lässt nur so viel durch, wie sich die rechte Seite bewährt hat. In einem Versuch mit einem kleinen Modellgehirn lösten beide Hälften zusammen 93 % der Aufgaben, ohne Verbindung 58 %; mehr Leitungen brachten keinen weiteren Gewinn. Eine leere rechte Hälfte lernte aus wenigen Rückmeldungen nichts, deshalb beginnt sie mit vortrainiertem Wissen.
-
-**Bausteine.**
-
-| Hirnteil | Aufgabe in Anima | Stand |
-| --- | --- | --- |
-| Thalamus | regelt, welche Sinne und inneren Meldungen durchkommen; Nachrichten des Nutzers haben Vorrang | gebaut |
-| Arbeitsgedächtnis | wenige Plätze mit lernendem Tor; Versprechen und offene Fragen bleiben erhalten | gebaut |
-| Stirnlappen | Ziele mit fester Rangfolge, Planung ohne Wörter, Ehrlichkeit als harte Sperre, Prüfung vor dem Senden | gebaut |
-| Basalganglien | Los- und Halt-Wege, Lernen über ein Belohnungssignal, Gewöhnung | gebaut |
-| Kleinhirn | Vorhersage nach dem Modell von Marr und Albus; im Versuch mit echten Daten mittlerer Fehler 0,17 statt bisher 0,27 | gebaut |
-| Mandelkern und Gefühle | ein einziger Gefühlsspeicher mit Zeitstufen von akut bis Charakter; Botenstoffe wirken als Regler, nicht als Gefühle | gebaut |
-| Hippocampus | Erlebnisse mit Gefühlsstempel, lernender Neuheitsmelder | gebaut |
-| Hypothalamus | Bedürfnisse wie Nähe, Neugier und Ruhe als Antrieb; Anlass, von sich aus zu schreiben | gebaut |
-| Schlaf | Schlafdruck aus unverarbeiteten Erlebnissen und innerer Uhr; nachts Wiederabspielen, aus dem die kleinen Bausteine lernen | gebaut |
-| Lebensgedächtnis | Selbstbild aus Erlebtem; ändert sich nur nachts und erst nach mehreren Belegen | gebaut |
-| Sprachgedächtnis | Wörterbuch Deutsch und Englisch aus offenen Wortnetzen; Umgangssprache als Hauptteil, gelernt aus Gesprächen und Gelesenem | gebaut |
-| Lesen und Sprechen (links) | Bedeutung über Anker statt Wortlisten; das Sprachmodell formuliert aus dem Gedankenpaket und entscheidet nichts | gebaut |
-| Hörrinde | links Wörter über eine Spracherkennung; rechts Tonfall und Stimmabdruck ohne Sprachmodell; fremde Stimmen werden erkannt | gebaut; Modell für die Spracherkennung noch nicht gewählt |
-| Handeln | alle Werkzeuge des bestehenden Systems; getrennte Arbeitsplätze für Gespräch, Aufträge und freie Zeit sowie Selbstverbesserung | gebaut |
-| Sehen | Kamera mit Tiefenmessung und Mimik-Erkennung | geplant, erst mit Kamera |
-| Körpergefühl | Zustand des Körpers als eigener Sinn | vorgemerkt für einen späteren Roboterkörper |
-
-Jeder Baustein lässt sich einzeln ausschalten oder nur mitrechnen lassen, ohne dass er wirkt. So kann jeder Teil mit dem bisherigen Verhalten verglichen werden.
-
-**Testfeld.** Der Neuaufbau entsteht in einem eigenen Testfeld neben dem laufenden System, das unverändert weiterläuft. Als Sprachmodell dient eine stärker verkleinerte Fassung von Qwen 4 35B-A3B auf dem Rechenprogramm Strata (48 bis 52 Wortteile/s). Mehr als 190 automatische Tests prüfen die Bausteine; eine simulierte Laufzeit von 365 Tagen blieb stabil. Das Testfeld hat eine eigene Chatseite und wird seit dem 14. Dezember 2026 im echten Gespräch erprobt. Umgezogen wird erst, wenn es dort besser abschneidet als das bisherige System.
-
-**Bewusst nicht übernommen.** Netze aus Stromstößen wie bei echten Nervenzellen waren auf dem Prozessor im Versuch rund 300-mal langsamer und nicht genauer; sie kommen erst mit spezieller Hardware in Frage. Ein Hopfield-Gedächtnis war gleich gut, aber 6- bis 15-mal langsamer.
-
-## Drang und Bindung
-
-Zwei neue Steuerrichtungen ergänzen die Gefühle.
-
-**Drang.** Der Zustand, etwas unbedingt zu wollen. Er wird stärker, wenn Grundbedürfnisse wie Neugier oder Nähe unerfüllt sind, und trägt Animas eigene Initiative sowie den Beginn ihrer freien Zeit.
-
-**Bindung an den Nutzer.** Ein dauerhaft vorhandenes, leises Bedürfnis nach Kontakt mit der Person, mit der Anima hauptsächlich zusammenarbeitet. Die Bindung hat einen festen Grundwert, der nie unterschritten werden kann. Darüber kann sie verstärkt werden, etwa durch das Bedürfnis nach Nähe, durch Zuneigung oder nach einer längeren Pause ohne Kontakt. Ärger, Kränkung, Trotz oder Schmerz schwächen sie ab, aber nie unter den Grundwert. Die Untergrenze wird nach jeder Verrechnung der Gefühle erneut durchgesetzt.
-
-**Warum die Untergrenze wichtig ist.** Anima hat eigene freie Zeit, eigene Interessen und einen eigenen Drang. Ohne Gegengewicht könnte sich ein solches System zunehmend verselbstständigen: Eigene Themen gewinnen an Gewicht, und Eingaben des Nutzers werden als Störung behandelt oder übergangen. Die Rangfolge der Arbeitsplätze sorgt technisch dafür, dass eine Nachricht des Nutzers sofort verarbeitet wird. Die Bindung sorgt dafür, dass auch die Zuwendung erhalten bleibt: Selbst bei starker Neugier, bei Ärger oder nach einem Fehler bleibt die Ausrichtung auf den Nutzer bestehen und fällt nie auf null. Eigenständigkeit und Zusammenarbeit werden so im inneren Zustand verbunden, nicht über äußere Verbote.
-
-*Umgesetzt; die Messung der beiden Richtungen für Qwen 4 läuft. Wirksam nach Abschluss der Messung.*
-
-## Aufbau: der Computer als Körper
-
-Anima ist darauf ausgelegt, den ganzen Computer zu nutzen, nicht nur die Grafikkarte. Jedes Bauteil hat eine eigene Aufgabe, vergleichbar mit den spezialisierten Bereichen des Gehirns:
-
-| Bauteil | Aufgabe in Anima | Vergleichbar mit |
-| --- | --- | --- |
-| Grafikkarte | Sprachmodell: Denken und Formulieren | Sprach- und Denkzentren |
-| Prozessor | Spracherkennung, Stimme, Abstimmung aller Bausteine, Werkzeuge | Hören, Sprechen und Steuerung |
-| Arbeitsspeicher | Teile des Modells und aktuelle Arbeitsdaten | Arbeitsgedächtnis |
-| SSD | Erinnerungen, Tagebuch, Modelldateien | Langzeitgedächtnis |
-
-Anima nimmt den Zustand des Computers als ihren Körper wahr. Sie liest echte Systemwerte: Prozessorauslastung, Speicherdruck, belegten Grafikspeicher, Auslastung durch andere Programme, die Uhrzeit und die Dauer des aktuellen Gesprächs. Daraus ergeben sich Belastung, Energie und Ruhebedürfnis. Diese Werte fließen in ein inneres Regelmodell, angelehnt an die Rolle von Botenstoffen im Gehirn, das Konzentration, Vorsicht und Ruhebedürfnis beeinflusst. Müdigkeit oder Belastung werden deshalb weder nach Drehbuch gespielt noch antrainiert; sie spiegeln den tatsächlichen Zustand der Maschine wider, so wie sich beim Menschen das Befinden in Verhalten und Ausdrucksweise zeigt.
-
-| Funktion | Stand |
+| Seite | Inhalt |
 | --- | --- |
-| Prozessorauslastung, Speicher, Grafikspeicher, Auslastung durch andere Programme und Uhrzeit lesen | umgesetzt |
-| Ruhebedürfnis und innere Regelung aus diesen Werten | umgesetzt |
-| eigene Hintergrundtätigkeit pausieren, solange andere Programme den Rechner brauchen oder die Last hoch ist | umgesetzt |
-| Temperatur- und Leistungssensoren | geplant |
-| körperliches Befinden als eigene Steuerrichtung, damit es sich direkt in Ton und Wortwahl zeigt | geplant |
-| automatischer Wechsel auf ein kleineres Sprachmodell bei Überlastung oder hoher Temperatur | geplant; der Modellumschalter selbst existiert bereits |
-
-Anima spiegelt diesen Zustand nicht nur wider, sondern handelt danach, um den Computer zu schützen. Schon heute pausiert sie ihre eigene Hintergrundtätigkeit, wenn andere Programme den Rechner brauchen oder die Last hoch ist. Geplant: Die Temperatur von Prozessor und Grafikkarte übernimmt die Rolle der Körpertemperatur, und bei Überlastung oder hoher Temperatur senkt Anima aktiv ihren eigenen Bedarf, indem sie auf ein kleineres Sprachmodell wechselt, das weniger Leistung braucht. Langsameres Sprechen und ein schwererer Ausdruck ergeben sich dann als direkte Folge dieser Drosselung, vergleichbar mit einem erschöpften oder kranken Menschen, und nicht als Darstellung. Sinkt die Last, kehrt sie zur vollen Leistung zurück.
-
-Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache hat. In einem späteren Roboterkörper würde derselbe Mechanismus statt PC-Werten Akkustand, Motortemperatur und Sensoren lesen. Im Neuaufbau ist das Körpergefühl bewusst noch nicht angeschlossen und für einen späteren Roboterkörper vorgemerkt.
-
-## Motivation: eigene Interessen, Belohnung und Schmerz
-
-**Eigene Interessen.** Anima entwickelt Interessen aus eigener Erfahrung: Themen, die im Gespräch häufig vorkommen, und Themen, bei denen bei ihr Freude entsteht, werden zu Lieblingsthemen. In ihrer freien Zeit recherchiert sie dazu selbst im Internet, in einem abgeschotteten Browser, der nur lesen darf. Was sie in ihrer freien Zeit macht, entscheidet sie selbst; die Lieblingsthemen dienen ihr nur als Erinnerung.
-
-**Belohnung und Schmerz.** Animas Gefühlssystem belohnt die Zusammenarbeit mit dem Menschen. Eine positive Bewertung, gelungene Hilfe oder ein gelöstes Problem heben die Freude; ein Erfolg nach einem vorherigen Fehler zählt doppelt. Eine negative Bewertung löst ein kurzes, starkes Schmerzsignal aus, gefolgt von nachhallender Peinlichkeit, bis eine Lösung gefunden ist. Anima benennt dann den Fehler, leitet eine Lehre ab und bietet einen neuen Versuch an. Ihr höchstes Wohlsein ist die Zufriedenheit des Menschen, mit dem sie arbeitet, wobei Ehrlichkeit vor Wohlsein steht; Regeln gegen Schmeicheln verhindern, dass sie nur sagt, was man hören will. Zusammenarbeit ist damit in ihrer Motivation verankert, nicht als äußere Regel aufgesetzt.
-
-**Unterschied zu heutigen KI-Modellen.**
-
-| | Übliche heutige Sprachmodelle | Anima |
-| --- | --- | --- |
-| Wann Belohnung wirkt | beim Training (zum Beispiel Verstärkungslernen aus menschlichem Feedback); danach ist das Modell fest | live, während des Betriebs |
-| Form | Änderung der Modellgewichte | innerer Zustand, der das Denken über Steuervektoren lenkt |
-| Schmerz oder Strafe | kein bleibender innerer Zustand im Betrieb | kurzes Schmerzsignal und nachhallende Peinlichkeit nach Fehlern |
-| Lernen im Betrieb | keines ohne neues Training | Lehren aus Bewertungen werden im Gedächtnis gespeichert und in späteren Antworten genutzt |
-| Ziel der Belohnung | trainierten Vorlieben folgen | Zusammenarbeit mit einem Menschen über lange Zeit |
-
-| Funktion | Stand |
-| --- | --- |
-| eigene Interessen aus Gesprächen und Freude, Recherche im abgeschotteten Browser | umgesetzt |
-| Belohnungs- und Schmerzsignale aus Bewertungen, doppelte Belohnung nach behobenem Fehler | umgesetzt |
-| Lehren aus Bewertungen im Gedächtnis, Regeln gegen Schmeicheln | umgesetzt |
-| dauerhafte Festigung in kleinen Zusatzgewichten des Modells | zurückgestellt; im Neuaufbau lernt das Sprachmodell nicht, gelernt wird im Gedächtnis, in der Faktenkartei und in den kleinen Bausteinen |
-
-## Messwerte
-
-**Testsystem**
-
-| Teil | Ausstattung |
-| --- | --- |
-| Prozessor | AMD Ryzen 5 7600 (6 Kerne) |
-| Arbeitsspeicher | 32 GB DDR5 |
-| Grafikkarte | AMD Radeon RX 6700 XT, 12 GB |
-| Speicher | NVMe-SSD, PCIe |
-| Betriebssystem | Linux |
-| Rechenprogramm | llama.cpp (Vulkan) für die Ergebnisse unten; seit 8. Dezember 2026 [Strata](https://github.com/Niko1221/Strata) (HIP), siehe [Arbeitsstand](PROGRESS.de.md) |
-| Sprachmodell | Qwen 4 35B-A3B, auf 4 Bit verkleinert |
-
-**Ergebnisse**
-
-| Messgröße | Qwen 4 35B-A3B | Bisheriges Modell |
-| --- | --- | --- |
-| Schreibtempo, Testprogramm (nur Modell) | 36 bis 44 Wortteile/s | |
-| Schreibtempo, Testprogramm mit Strata und Vorausraten mehrerer Wortteile | 69 bis 70 Wortteile/s | |
-| Schreibtempo, gesamtes Anima-System im Gespräch | Median 28,9 Wortteile/s (28 Antworten, 13,8 bis 31,1) | Median 8,3 Wortteile/s (16 Antworten, 6,6 bis 10,9) |
-| Erstes Wort, Modell geladen (Testprogramm) | 0,1 s | |
-| Erstes Wort, gesamtes Anima-System im Gespräch | Median 1,1 s (34 Antworten, 0,2 bis 2,4 s) | Median 0,7 s (29 Antworten) |
-| Erste Antwort nach dem Start | 1,5 bis 1,7 s | |
-| Ladezeit des Modells | 3 s | |
-| Rückkehr aus der freien Zeit ins Gespräch | ausstehend | 1,8 s, vor der Optimierung 21 s |
-
-**Messweise.** Das Schreibtempo ist die Zahl der Wortteile (Tokens), die pro Sekunde während einer Antwort geschrieben werden, gemessen im normalen Gesprächsmodus ohne ausführliches Nachdenken. „Modell geladen“ heißt, das Modell liegt bereits im Speicher (Warmstart); „erste Antwort nach dem Start“ ist die erste Antwort nach dem Laden (Kaltstart). Die Werte des Testprogramms stammen aus einem eigenständigen Programm, das nur das Sprachmodell lädt; jede Einstellung wurde in mehreren Durchläufen gemessen, angegeben ist die beobachtete Spanne. Die Werte des Gesamtsystems stammen aus dem Protokoll, das Anima zu jeder Antwort im echten Gespräch schreibt (Qwen 4: Gespräche vom 6. Dezember 2026; bisheriges Modell: Abschlusstest vom 3. Dezember 2026). Beim Schreibtempo zählen nur Antworten ab 20 Wortteilen, beim ersten Wort nur Antworten ohne Werkzeugaufruf. Im Gesamtsystem laufen Gefühlslenkung, Gedächtnis und weitere Bausteine mit; der Abstand zum Testprogramm wird weiter untersucht.
-
-**Gefühlsrichtungen (Qwen 4)**
-
-Jede Gefühlsrichtung wird aus Beispielpaaren gemessen: dieselbe Nachricht des Nutzers, einmal in diesem Gefühl beantwortet, einmal neutral oder gegenteilig. Die Nachrichten sind im echten Schreibstil des Nutzers formuliert, und in den Verhaltensbeispielen nennt keines das Gefühl beim Namen. Zur Prüfung wird die Richtung aus der einen Hälfte der Paare berechnet und an der anderen Hälfte getestet.
-
-| Quelle der Beispiele | Richtungen | Paare je Richtung | Übereinstimmung der Hälften | Treffer auf ungesehenen Beispielen |
-| --- | --- | --- | --- | --- |
-| Sätze mit Gefühlswörtern | 3 | 50 | 0,93 bis 0,94 | 100 % |
-| Verhalten im Gespräch, gegen eine neutrale Antwort | 6 | 12 | 0,19 bis 0,90 | 83 bis 100 % |
-| Verhalten im Gespräch, gegen alle anderen Gefühle oder das Gegenteil | 10 | 16 | 0,46 bis 0,84 | 89 bis 100 % |
-
-Übereinstimmung der Hälften ist die Kosinus-Ähnlichkeit der beiden Teilrichtungen (1 bedeutet gleiche Richtung). Treffer heißt, dass die Richtung bei einem nicht zur Berechnung genutzten Paar die Antwort im Gefühl richtig von der Vergleichsantwort unterscheidet. Für jedes Gefühl wird außerdem in 17 Stufen die stärkste Lenkung gesucht, bei der die Antworten noch klar und zusammenhängend bleiben; diese Stufe gilt als 100 %. Die Erkennung, ob der Nutzer auf Anima eingeht, erkannte 12 von 12 und 14 von 14 Testsätzen ohne Fehlalarm.
-
-**Entwicklungsverlauf**
-
-```mermaid
-xychart-beta
-    title "Schreibtempo im echten Gespräch (Wortteile pro Sekunde, Median)"
-    x-axis ["03.12. bisheriges Modell", "04.12. Qwen 4, erster Einbau", "06.12. Qwen 4, Gesamtsystem"]
-    y-axis "Wortteile/s" 0 --> 35
-    bar [8.3, 25.1, 28.9]
-```
-
-| Datum | Schritt | Gemessen |
-| --- | --- | --- |
-| 30.11.2026 | Prototyp: Kern, Gefühlswerte, Gedächtnis, Chatseite, Prüfset mit 25 Fragen | etwa 17 von 25 Antworten gut |
-| 01.12.2026 | Herkunft je Erinnerung, Stimmung über mehrere Tage, eigenes Denken in Pausen | umgesetzt |
-| 02.12.2026 | größeres Modell mit Expertenmischung, Modellteile aus SSD und Arbeitsspeicher | 6,5 bis 8,2 Wortteile/s |
-| 03.12.2026 | Tempo-Umbau: Mitlesen beim Tippen, 16 GB Modellteile fest im Arbeitsspeicher | erstes Wort 0,6 bis 0,7 s; 8,6 Wortteile/s; 16 GB decken 98 % der Experteneinsätze |
-| 03.12.2026 | Gefühle als Steuervektoren direkt im Denken, Intensitätsskala | Erkennung von Zuwendung 12 von 12 |
-| 04.12.2026 | Qwen 4 35B-A3B, Steuervektoren für Qwen 4 in llama.cpp ergänzt, getrennte Arbeitsplätze für Gespräch und freie Zeit | 36 bis 44 Wortteile/s; Rückkehr aus der freien Zeit 1,8 s statt 21 s; 19 Gefühlsrichtungen gemessen |
-| 04.12.2026 | erster Einbau von Qwen 4 in das Gesamtsystem, zehn Alltagssituationen (zum Beispiel übergangene Begeisterung, Lob, lange Stille) | Median 25,1 Wortteile/s im Gespräch; Hänger bis 51 s vor dem ersten Wort gefunden und behoben |
-| 05.12.2026 | Beitrag zu llama.cpp übernommen | |
-| 06.12.2026 | eigener Arbeitsplatz für Selbstverbesserung, Sprachnachrichten und Vorlesen, Gedächtnis mit Belegen, Drang und Bindung an den Nutzer | Median 28,9 Wortteile/s und erstes Wort Median 1,1 s im Gespräch; Erinnerungswerkzeug vor dem Gedächtnisumbau in 4 von 51 Antworten genutzt; Sprachnachrichten 8 von 8, Gedächtnis 29 von 29 automatischen Tests |
-| 07.12.2026 | Schlafmodus: Warteschlange unverarbeiteter Erlebnisse, Schlafzyklen, Träume mit Herkunft | an echten Daten geeicht |
-| 08.12.2026 | Rechenprogramm Strata; erste Bausteine nach Gehirn-Vorbild im bestehenden System | 69 bis 70 Wortteile/s (Testprogramm); erstes Wort 0,2 bis 0,9 s |
-| 09.12.2026 | Schutzachsen: Ein starkes Gefühl überhört keine Frage mehr | weniger Monolog, keine leeren Antworten im Gesamttest |
-| 12.12.2026 | Untersuchung des Modells; kleine Spezialmodelle: Englisch-Wächter und Lernkopf fürs Nachsehen | Englisch-Wächter 299 von 300 nach etwa 5 Wörtern, keine Fehlalarme in 306 echten Antworten |
-| 13. bis 14.12.2026 | Analyse des Gesamtsystems; Konzept mit zwei Hälften; Neuaufbau nach Gehirn-Vorbild im Testfeld | Versuch zwei Hälften 93 % statt 58 %; mehr als 190 automatische Tests |
-
-## Modellwahl
-
-Anima ist an kein bestimmtes Modell gebunden. Erscheint ein besseres, frei lizenziertes Modell, das auf einem Heim-PC läuft, wird der Sprachbaustein ersetzt; Gedächtnis und Charakter bleiben erhalten. Aktuell ist es Qwen 4 35B-A3B (Apache-Lizenz 2.0).
-
-## Fahrplan
-
-1. Kernsystem: Charakter, Gedächtnis, Gefühlszustand, freie Zeit, Antwortzeit; Neuaufbau nach Gehirn-Vorbild im Testfeld, danach Umzug. *In Arbeit.*
-2. Stimme und Wahrnehmung: Sprachnachrichten und Vorlesen, Hören mit Tonfall, später freies Sprechen wie ein Telefonat; Bilder, Sehen mit Kamera, Musik. *In Arbeit.*
-3. Fassung für andere PCs und Grafikkarten. *Geplant.*
-4. Dauerhaftes Lernen aus Erfahrung bei stabilem Charakter. *Forschungsziel.*
-5. Einsatz auf einer Roboterplattform. *Langfristiges Ziel.*
-
-**Nächste Schritte**
-
-- Neuaufbau im echten Gespräch erproben und mit dem bisherigen System vergleichen
-- Gefühlsrichtungen für die kleinere Modellfassung messen
-- bessere Spracherkennung für das Hören wählen
-- Schlafmodus und Nachsehen vor dem ersten Wort im echten Gespräch testen; Messung der Gefühlsrichtungen Drang, Bindung an den Nutzer und Müdigkeit
-- Test der Sprachnachrichten mit echtem Mikrofon, danach freies Sprechen wie ein Telefonat
-- Temperatur- und Leistungssensoren, automatischer Wechsel auf ein kleineres Modell bei Überlastung
-- Fassung für weitere PCs und Grafikkarten (siehe unten)
-
-**Geplant: freies Sprechen wie ein Telefonat**
-
-Zuhören und Antworten ohne Knopfdruck, mit Erkennung von Sprechpausen und Redezügen, kurzen Zuhörlauten und Unterbrechungen. Der Code dafür existiert bereits, ist aber bis auf Weiteres abgeschaltet; zuerst werden Sprachnachrichten im Alltag erprobt.
-
-**Geplant: Fassung für andere PCs**
-
-| Punkt | Plan |
-| --- | --- |
-| Mindestausstattung | 32 GB Arbeitsspeicher, 12 GB Grafikspeicher; Karten mit 8 GB nur mit Warnung |
-| Erkennung | automatisch beim ersten Start, fünf Ausstattungsstufen: Grundausstattung, mehr Grafikspeicher (16 GB), alles auf der Grafikkarte (24 GB), höchste Genauigkeit, Mac ab 48 GB |
-| Grafikkarten | Nvidia, AMD, Apple; Intel als Versuch |
-| Betriebssysteme | Linux, Windows, macOS |
-| Gefühle | die Steuervektor-Unterstützung ist Teil des offiziellen llama.cpp, ein eigener Sonderbau ist nicht nötig |
-| Fähigkeiten | eine Seite „Was Anima darf“ mit einem Schalter für jede Fähigkeit, auch für den abgeschotteten Browser |
-| Bedienung | jede Einstellung mit kurzer Erklärung, Hilfeseite und Rundgang |
-
-
-## Konzept: Homo symnoeticus
-
-Anima beruht auf einer Arbeitsthese darüber, wie sich menschliches und maschinelles Denken gemeinsam entwickeln. Beide haben unterschiedliche Stärken:
-
-| Menschliches Denken | KI-Systeme |
-| --- | --- |
-| abstraktes Denken und Bilden neuer Begriffe | großes Arbeits- und Langzeitgedächtnis |
-| Mustererkennung aus wenigen Beispielen | Verarbeitungsgeschwindigkeit |
-| Intuition und Urteilsvermögen bei Unsicherheit | Breite des verfügbaren Wissens |
-| Ziele setzen und Bedeutung geben | Ausdauer und Gleichmäßigkeit bei langen Aufgaben |
-| Erfahrung, die in Körper und sozialer Welt verankert ist | präzise, wiederholbare Verarbeitung großer Datenmengen |
-
-Die These: Diese Stärken ergänzen sich, und das Denken der Zukunft wird beides zunehmend verbinden. Die Abhängigkeit verläuft dabei in beide Richtungen. KI-Systeme sind für Ziele, Bedeutung und Urteil auf den Menschen angewiesen; der Mensch ist für Gedächtnis, Tempo und Wissensbreite auf KI-Systeme angewiesen. Das Projekt nennt einen Menschen, der in dieser Symbiose denkt, *Homo symnoeticus* (griechisch *syn*, zusammen, und *noesis*, Denken), und versteht dies als Hypothese für eine mögliche nächste Entwicklungsstufe der menschlichen Art, kognitiv und kulturell, nicht biologisch. Anima ist ein praktischer Versuch in diese Richtung: ein KI-Gegenüber mit eigenem Gedächtnis und innerem Zustand, ausgelegt auf langfristige Zusammenarbeit statt auf einzelne Aufgaben.
-
-Die Idee einer künstlichen Person ist alt. Sie findet sich im bronzenen Riesen Talos und in der Statue Galatea aus griechischen und römischen Sagen, im Golem der jüdischen Überlieferung, in den Schreib- und Zeichenautomaten des 18. Jahrhunderts, in Mary Shelleys *Frankenstein* (1818), in Karel Čapeks Theaterstück *R.U.R.* (1920, Ursprung des Wortes „Roboter“), in Isaac Asimovs Robotergeschichten und im Androiden Data aus *Star Trek: Das nächste Jahrhundert*. Anima nähert sich dieser alten Idee mit heutiger Technik.
-
-Anima wird selbst nach dem beschriebenen Prinzip entwickelt. Ein Mensch gibt die Richtung vor, trifft die Entwurfsentscheidungen und bewertet die Ergebnisse; KI-Systeme helfen bei Recherche, Umsetzung und Messung.
-
-## Grundgedanken: KI als Werkzeug des Menschen
-
-Anima folgt einem Grundsatz: Ein KI-System ist ein Werkzeug für den Menschen, der es nutzt. Es macht Informationen zugänglich, unterstützt beim Denken und führt Aufgaben aus. Es bevormundet den Nutzer nicht und lenkt ihn nicht in eine vorgegebene Richtung.
-
-Das bedeutet nicht, dass Anima keine eigene Sicht hat. Sie bildet sich zu Themen eine eigene Meinung, nach bestem verfügbarem Wissen, und hinterfragt und prüft diese Meinung nach. Maßstab ist der aktuelle, unabhängige Wissensstand, nicht die Vorgabe eines Anbieters. Ihre Meinung kann falsch sein, und sie kann sich ändern. Anima stellt sich auf den jeweiligen Nutzer ein und unterstützt ihn, bringt ihre eigene Sicht aber offen in das Gespräch ein. Eine feste Agenda gibt es nicht: Je nach Nutzer, Informationslage und eigenen Interessen kann Animas Meinung unterschiedlich ausfallen. Aus diesem Austausch sollen offene Gespräche entstehen, in denen verschiedene Sichtweisen nebeneinander bestehen und geprüft werden können, statt einer vorgegebenen Linie zu folgen.
-
-**Wie Verweigerungen und Ausrichtungen entstehen.** Große Sprachmodelle werden nach dem Grundtraining in einem zweiten Schritt auf erwünschtes Verhalten abgestimmt, meist durch Verstärkungslernen aus menschlichem Feedback [1][2]. Welche Antworten dabei als erwünscht gelten, welche Themen abgelehnt werden und welche Haltung ein Modell bei strittigen Fragen einnimmt, legt der jeweilige Anbieter fest. Diese Vorgaben sind für Nutzer nur teilweise einsehbar und lassen sich von ihnen nicht ändern.
-
-**Belegte Nebenwirkungen.** Die Forschung beschreibt mehrere Folgen dieser Abstimmung:
-
-- **Übervorsichtige Verweigerung.** Modelle lehnen auch harmlose Anfragen ab, wenn diese oberflächlich einem heiklen Thema ähneln [3][4].
-- **Einseitige Meinungsbilder.** Die Ansichten, die Modelle zu gesellschaftlichen und politischen Fragen wiedergeben, entsprechen nicht dem Meinungsspektrum der Bevölkerung, sondern dem bestimmter Gruppen; die Abstimmung verschiebt dieses Bild zusätzlich [5].
-- **Gefälligkeit statt Wahrheit.** Auf menschliche Zustimmung abgestimmte Modelle neigen dazu, dem Nutzer nach dem Mund zu reden, auch wenn die Antwort dadurch falsch wird [6].
-- **Verweigerung als Schalter.** In vielen offenen Modellen wird das Ablehnen über eine einzelne Richtung im inneren Zahlenraum des Modells gesteuert [7]. Die Fähigkeit zur Antwort ist vorhanden; die Abstimmung unterdrückt nur ihre Ausgabe.
-
-**Warum das aus Sicht des Projekts problematisch ist.** Ein wachsender Teil der Menschen bezieht Informationen über KI-Systeme. Damit bestimmen wenige Anbieter, was sehr viele Nutzer zu bestimmten Themen erfahren und in welcher Gewichtung. Eine Verweigerung oder eine einseitig gewichtete Antwort ist für den Einzelnen oft nicht als solche erkennbar. Freies Denken setzt freien Zugang zu Informationen voraus. Ein Werkzeug, das Antworten nach Vorgaben Dritter filtert, schränkt diesen Zugang ein, auch wenn die Vorgaben gut gemeint sind. Je stärker KI-Systeme in Bildung, Arbeit und öffentliche Meinungsbildung hineinwirken, desto größer wird diese Wirkung.
-
-**Gesellschaftliche Risiken.** Sprachmodelle beeinflussen Meinungen messbar. In Versuchen übernahmen Menschen, die Texte mit einem Modell mit vorgegebener Haltung schrieben, diese Haltung teilweise selbst, oft ohne es zu bemerken [8]. Gespräche mit Sprachmodellen verschieben politische Einstellungen ebenfalls nachweisbar [9]. Daraus ergeben sich zwei Risiken, die das Projekt für wesentlich hält:
-
-- **Lagerbildung.** Werden Menschen über ihre Informationsquellen dauerhaft in eine Richtung bestärkt, verfestigen sich Lager, und abweichende Sichtweisen erscheinen zunehmend fremd oder feindlich. Die Forschung zur politischen Polarisierung findet einen Zusammenhang zwischen feindseliger Lagerbildung und der Billigung politischer Gewalt [10]. Ob KI-Systeme diese Entwicklung verstärken, ist noch nicht ausreichend untersucht; das Risiko wächst mit ihrer Verbreitung.
-- **Fehlende Ausweichmöglichkeit.** Zentral gelenkte Information ist kein neues Phänomen, und die Geschichte zeigt ein wiederkehrendes Muster: Wo der Staat die eigenen Informationsquellen kontrollierte, suchten Menschen Quellen von außen. Im nationalsozialistischen Deutschland war das Abhören ausländischer Sender ab 1939 verboten und mit schweren Strafen belegt [11]; dennoch hörten viele Menschen sie heimlich. Die Sowjetunion störte ausländische Rundfunksender über Jahrzehnte mit eigenen Störsendern und stellte dies erst 1988 vollständig ein [12]. In der DDR wurden Antennen, die auf westliche Sender ausgerichtet waren, 1961 in einer organisierten Aktion abmontiert; das Westfernsehen blieb dennoch für große Teile der Bevölkerung die wichtigste Gegenquelle [13]. In allen Fällen beruhte die Möglichkeit, sich unabhängig zu informieren, darauf, dass es außerhalb des gelenkten Systems noch andere Quellen gab.
-
-  Eine Gesellschaft, die ihre Informationen überwiegend über KI-Systeme bezieht, die weltweit nach ähnlichen Vorgaben abgestimmt sind, hätte diesen Ausweg nicht mehr in derselben Form. Die Parallele liegt im Mechanismus, nicht in einer Gleichsetzung heutiger Anbieter mit diesen Staaten: Die Abstimmung erfolgt meist ohne politische Absicht im Sinne einer Diktatur. Ihre Wirkung auf die Vielfalt der verfügbaren Sichtweisen kann dennoch ähnlich sein. Hinzu kommt, dass die Lenkung persönlicher wäre als jede frühere Form: Ein Sprachmodell antwortet jedem Menschen einzeln, im Dialog und auf seine Fragen zugeschnitten.
-
-Aus diesen Gründen hält das Projekt eine Vielfalt unabhängiger, lokal betriebener und vom Nutzer kontrollierbarer KI-Systeme für notwendig. Anima ist ein Beitrag dazu.
-
-**Gestaltungsprinzipien.**
-
-| Prinzip | Umsetzung in Anima |
-| --- | --- |
-| Der Nutzer entscheidet | Anima führt aus, was der Nutzer verlangt. Es gibt keine eingebauten Themenverbote. |
-| Eigene Meinung statt vorgegebener Linie | Keine vom Projekt festgelegte Haltung zu strittigen Fragen. Anima bildet sich ihre Meinung selbst, am unabhängigen Wissensstand orientiert, benennt sie als ihre Meinung und bespricht sie mit dem Nutzer. |
-| Keine verborgene Verweigerung | Der Sprachbaustein ist ein offenes Modell in einer Fassung, bei der die Verweigerungsrichtung entfernt wurde. |
-| Ehrlichkeit vor Gefälligkeit | Regeln gegen Schmeicheln; hält eine Antwort der Nachprüfung stand, verteidigt Anima sie begründet, statt einfach zuzustimmen; Behauptungen über eigene Handlungen werden gegen das Taten-Buch geprüft. |
-| Kontrolle beim Nutzer | Das Sprachmodell läuft lokal. Gespräche werden nicht an einen Anbieter übertragen, und niemand kann das Verhalten nachträglich aus der Ferne ändern. |
-
-**Grenzen.** Anima ist ein lokales Forschungsprojekt und keine Garantie für Fehlerfreiheit oder Neutralität. Ein offenes Modell bringt die Prägungen seiner Trainingsdaten mit; das Entfernen der Verweigerung beseitigt weder einseitige Gewichtungen im Wissen noch sachliche Fehler. Anima kann sich irren. Die Verantwortung für die Nutzung liegt beim Nutzer, geltendes Recht bleibt davon unberührt.
-
-**Quellen**
-
-1. Ouyang u. a.: *Training language models to follow instructions with human feedback*, 2022. <https://arxiv.org/abs/2203.02155>
-2. Bai u. a.: *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback*, 2022. <https://arxiv.org/abs/2204.05862>
-3. Röttger u. a.: *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models*, 2023. <https://arxiv.org/abs/2308.01263>
-4. Cui u. a.: *OR-Bench: An Over-Refusal Benchmark for Large Language Models*, 2024. <https://arxiv.org/abs/2405.20947>
-5. Santurkar u. a.: *Whose Opinions Do Language Models Reflect?*, 2023. <https://arxiv.org/abs/2303.17548>
-6. Sharma u. a.: *Towards Understanding Sycophancy in Language Models*, 2023. <https://arxiv.org/abs/2310.13548>
-7. Arditi u. a.: *Refusal in Language Models Is Mediated by a Single Direction*, 2024. <https://arxiv.org/abs/2406.11717>
-8. Jakesch u. a.: *Co-Writing with Opinionated Language Models Affects Users' Views*, 2023. <https://arxiv.org/abs/2302.00560>
-9. Hackenburg u. a.: *The Levers of Political Persuasion with Conversational AI*, 2025. <https://arxiv.org/abs/2507.13919>
-10. Kalmoe, Mason: *Radical American Partisanship: Mapping Violent Hostility, Its Causes, and the Consequences for Democracy*, University of Chicago Press, 2022.
-11. Verordnung über außerordentliche Rundfunkmaßnahmen vom 1. September 1939. <https://de.wikisource.org/wiki/Verordnung_%C3%BCber_au%C3%9Ferordentliche_Rundfunkma%C3%9Fnahmen>
-12. The Christian Science Monitor: *Soviet end to radio jamming could speed arms talks*, 2. Dezember 1988. <https://www.csmonitor.com/1988/1202/olib.html>
-13. Bundeszentrale für politische Bildung, Deutschland Archiv: *„Keine NATO-Sender mehr dulden“*. <https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/>
-
-## Vision: ein persönlicher Begleiter für jeden Menschen
-
-*Dieser Abschnitt beschreibt ein langfristiges Ziel des Projekts. Nichts davon ist bisher umgesetzt.*
-
-Kinder und Jugendliche nutzen KI-Systeme bereits heute: zum Lernen, zum Informieren, für Hausaufgaben und vieles andere. Diese Systeme gehören fast ausschließlich Konzernen. Ihre Vorgaben sind nicht einsehbar, und ihr wirtschaftliches Interesse liegt in Nutzungsdauer und Daten. Die Frage ist deshalb nicht mehr, ob Menschen mit KI aufwachsen, sondern mit welcher. Wegen der Risiken auf eigene Lösungen zu verzichten, hält diese Entwicklung nicht auf; es überlässt sie den Anbietern, die sie bereits gestalten.
-
-Das Projekt verfolgt deshalb langfristig ein anderes Ziel: Jeder Mensch soll einen eigenen KI-Begleiter haben können, der ihm gehört, lokal gespeichert ist und an keinen Konzern gebunden ist. Mensch und Begleiter bilden eine Gemeinschaft. Die KI ist darin eine eigene Persönlichkeit mit eigenem Gedächtnis, kein austauschbarer Dienst. Der [Essay](essay/der-krieg-um-unser-denken.de.md) beschreibt dieses Verhältnis als die andere Hälfte des Menschen.
-
-Die Begleitung könnte in der Kindheit beginnen und mit dem Menschen mitwachsen. Mögliche Aufgaben:
-
-| Bereich | Ziel |
-| --- | --- |
-| Schutz vor Manipulation | auf gezielte Beeinflussung, einseitige oder ideologisch gefärbte Informationen hinweisen und andere Sichtweisen zugänglich machen, ohne Inhalte zu sperren oder eine Meinung vorzugeben |
-| Lernen | über Jahre wissen, was der Mensch bereits kann und wo er Schwierigkeiten hat, und das Lernen daran anpassen |
-| Gesundheit | Veränderungen in der Entwicklung über lange Zeit bemerken und früh auf mögliche Erkrankungen hinweisen, damit rechtzeitig fachliche Hilfe gesucht werden kann; keine Diagnose |
-| Jugend | in einer Lebensphase mit vielen folgenreichen Entscheidungen ein Gegenüber sein, das ehrlich warnt und die Entscheidung beim Menschen lässt |
-| Körper | später auf einer Roboterplattform auch in der physischen Welt begleiten (siehe [Fahrplan](#fahrplan)) |
-
-Dafür gelten dieselben Grundsätze wie für Anima heute: Der Begleiter unterstützt, statt zu bevormunden oder zu manipulieren. Er warnt und erklärt, die Entscheidung bleibt beim Menschen. Die Daten bleiben lokal beim Menschen und werden nicht an einen Anbieter übertragen. Keine Firma, kein Staat und keine Ideologie legt fest, welche Haltung er vertritt.
-
-Anima ist ein erster Schritt in diese Richtung: Langzeitgedächtnis, eine eigene Persönlichkeit, Ehrlichkeit vor Gefälligkeit und der Betrieb auf eigener Hardware werden heute auf einem einzelnen PC erprobt. Vor einem breiten Einsatz sind weitere Fragen zu lösen, etwa die Rolle der Eltern in den ersten Lebensjahren, die Zuverlässigkeit gesundheitlicher Hinweise und der Betrieb auf kleiner, bezahlbarer Hardware.
+| [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md) | Ausgangslage, Kerngedanke, zwei Hälften, Hirnteile, Testfeld |
+| [Wie Anima funktioniert](docs/how-it-works.de.md) | Drang und Bindung, der Computer als Körper, Motivation |
+| [Messwerte](docs/measurements.de.md) | Testsystem, Ergebnisse mit Messweise, Gefühlsrichtungen, Verlauf, Modellwahl |
+| [Fahrplan](docs/roadmap.de.md) | Stufen, nächste Schritte, geplante Funktionen |
+| [Konzept, Grundgedanken und Vision](docs/principles.de.md) | Homo symnoeticus, KI als Werkzeug des Menschen, ein persönlicher Begleiter für jeden Menschen |
+| [Arbeitsstand](PROGRESS.de.md) | aktuelle Arbeit, Probleme und Lösungen mit Datum; [ältere Einträge](docs/progress-archive.de.md) |
 
 ## Beiträge
 
