@@ -6,7 +6,7 @@
 
 Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitsstand](PROGRESS.de.md)
 
-Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt.
+Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt. Seit Mitte Dezember 2026 wird Anima schrittweise nach dem Vorbild des menschlichen Gehirns neu aufgebaut, in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](#neuaufbau-nach-gehirn-vorbild)).
 
 ## Warum Anima
 
@@ -24,13 +24,14 @@ Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eig
 - **Gedächtnis mit Belegen.** Das Programm führt ein Taten-Buch: Jede Handlung, etwa eine gespeicherte Datei, eine gelesene Seite oder eine angelegte Notiz, wird automatisch mit Uhrzeit festgehalten, nie von Anima selbst. Behauptet sie im Gespräch, etwas getan zu haben, prüft ein Wächter auf dem Prozessor diese Aussage gegen das Taten-Buch. Fehlt der Beleg, erhält sie vor der nächsten Nachricht einen Hinweis und stellt es selbst richtig. Tagebuch, Notizen, Taten und bestätigte Lektionen werden nach Sinn durchsucht, nicht nur nach gleichen Wörtern. Regeln aus bestätigter Kritik stehen dauerhaft in einem Regelbuch, Zeitangaben stehen fertig ausgerechnet an jeder Nachricht, und beim Ausschalten entsteht eine Zusammenfassung für den nächsten Start. *Umgesetzt; im echten Gespräch noch nicht getestet.*
 - **Sprachnachrichten und Vorlesen.** Sprechen funktioniert wie eine Sprachnachricht: aufnehmen, beenden, senden. Schon während der Aufnahme wird der Ton in Abschnitte zerlegt; jeder Abschnitt erhält seinen Sprecher (Stimmabdruck, mehrere Personen je Nachricht) und seinen Text, und der Zwischenstand wird vom Sprachmodell bereits vorgeladen. Anima antwortet nur als Text, mit Abspielknopf an jeder Nachricht, oder als Text und Stimme, Satz für Satz, während sie noch schreibt. Erkennung und Stimme laufen auf dem Prozessor, die Grafikkarte bleibt dem Sprachmodell. Freies Sprechen wie ein Telefonat ist für später geplant. Der erkannte Text erscheint schon während der Aufnahme im Eingabefeld; der Nutzer prüft ihn und schickt ihn selbst ab.
 - **Der Computer als Körper.** Jedes Bauteil des PCs hat eine eigene Aufgabe, und Anima nimmt den echten Zustand des Rechners als ihr körperliches Befinden wahr.
+- **Aufbau nach Gehirn-Vorbild.** Das Sprachmodell übernimmt nur noch die Rolle der Sprachzentren: Es liest und formuliert. Was gesagt werden soll, entscheiden eigene kleine Bausteine nach dem Vorbild von Hirnteilen wie Kleinhirn, Basalganglien, Hippocampus und Mandelkern. Eine zweite, rechte Hälfte ohne Sprachmodell erfasst Form, Tonfall und Neues. *Alle Teile gebaut und automatisch getestet; Erprobung im echten Gespräch läuft.*
 - **Heim-PC.** Entwickelt und getestet auf einem PC mit 32 GB Arbeitsspeicher und 12 GB Grafikspeicher.
 
 ## Bausteine
 
 | Baustein | Aufgabe | Stand |
 | --- | --- | --- |
-| Sprachmodell | Qwen 4 35B-A3B, lokal; bisheriges Modell als Rückfall | in Betrieb |
+| Sprachmodell | Qwen 4 35B-A3B, lokal, auf dem Rechenprogramm Strata; bisheriges Modell als Rückfall; im Neuaufbau eine stärker verkleinerte Fassung von Qwen 4 | in Betrieb |
 | Gefühlszustand | 21 Gefühlsrichtungen für kurzfristige Gefühle und sich langsam ändernde Haltungen gegenüber Personen, als Steuervektoren; neu sind Drang und eine dauerhafte Bindung an den Nutzer mit fester Untergrenze (siehe [Drang und Bindung](#drang-und-bindung)) | in Betrieb; 19 Richtungen für Qwen 4 gemessen, die 2 neuen in Messung |
 | Gedächtnis | Gesprächserinnerung mit Herkunft (erlebt, gelesen, gehört), Taten-Buch mit Behauptungs-Wächter, Abruf nach Sinn, Regelbuch, Zusammenfassung beim Ausschalten | in Betrieb; neue Ebenen gebaut, im Test |
 | Freie Zeit | sie entscheidet selbst, was sie tut; ein Wunsch des Nutzers geht vor; unterbrochene Runden werden fortgesetzt statt verworfen | gebaut; im Test |
@@ -38,6 +39,44 @@ Anima erprobt die Alternative: eine KI, die ihrem Nutzer gehört, auf seinem eig
 | Werkzeuge | im Internet lesen, Notizen, Rechnen, eigener Kalender | in Betrieb |
 | Sprache | Sprachnachrichten, Sprechererkennung je Abschnitt, Vorladen während der Aufnahme, Vorlesen, Umschalter Nur Text / Text + Sprache | gebaut; Test mit echtem Mikrofon steht aus. Freies Sprechen wie ein Telefonat: geplant |
 | Wahrnehmung | Bildeingabe; Musik als Konzept | Bilder eingebaut |
+| Schlaf | Warteschlange unverarbeiteter Erlebnisse, die am Tag wächst und im Schlaf abgearbeitet wird; Schlafzyklen mit Phasen; Träume werden mit Herkunft gespeichert, nie als Tatsache | gebaut; Test im echten Gespräch steht aus |
+| Kleine Spezialmodelle | Englisch-Wächter; Lernkopf, der vor dem ersten Wort entscheidet, ob sie erst nachsieht oder direkt antwortet; Steuerrichtung für eine natürliche Redeweise | Wächter und Lernkopf eingebaut; Redeweise im Neuaufbau |
+| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](#neuaufbau-nach-gehirn-vorbild) | Testfeld; alle Teile gebaut |
+
+## Neuaufbau nach Gehirn-Vorbild
+
+**Ausgangslage.** Im Dezember 2026 wurde das bestehende System vollständig untersucht: welcher Baustein welchen aufruft und was in 18 Testgesprächen tatsächlich gewirkt hat. Viele Teile waren nacheinander gewachsen und griffen schlecht ineinander. Es gab fünf getrennte Speicher für Gefühle, ein älterer Denkweg wurde nicht mehr aufgerufen, und ein lernender Baustein nach dem Vorbild des Kleinhirns sagte schlechter voraus als eine feste neutrale Annahme (mittlerer Fehler 0,27 gegenüber 0,17).
+
+**Grundgedanke.** Wissen, Denken und Sprache lassen sich in einem Sprachmodell nicht voneinander trennen. Statt das Modell zu zerlegen, wird seine Rolle begrenzt, ähnlich den Sprachzentren der linken Hirnhälfte: Es liest die Nachricht und formuliert die Antwort. Was gesagt werden soll, entscheiden Bausteine außerhalb des Modells; sie übergeben dem Sprachmodell eine kurze Notiz, das Gedankenpaket. Gelernt wird nur außerhalb des Sprachmodells: im Gedächtnis, in einer Faktenkartei mit Herkunft und Vertrauensstufe und in den kleinen Bausteinen. Die Bausteine laufen in einem dauernden Takt auf dem Prozessor, auch wenn niemand schreibt.
+
+**Zwei Hälften und Balken.** Die linke Hälfte ist das Sprachmodell. Die rechte Hälfte enthält bewusst kein Sprachmodell: Sie erfasst Form statt Wörter, etwa Satzmelodie, Tempo und Tonfall, nimmt Smileys wie ein Gesicht wahr und meldet Neues. Beide Hälften verbindet ein schmaler Balken mit wenigen Leitungen, über die vor allem Überraschendes gesendet wird; ein Vertrauens-Tor lässt nur so viel durch, wie sich die rechte Seite bewährt hat. In einem Versuch mit einem kleinen Modellgehirn lösten beide Hälften zusammen 93 % der Aufgaben, ohne Verbindung 58 %; mehr Leitungen brachten keinen weiteren Gewinn. Eine leere rechte Hälfte lernte aus wenigen Rückmeldungen nichts, deshalb beginnt sie mit vortrainiertem Wissen.
+
+**Bausteine.**
+
+| Hirnteil | Aufgabe in Anima | Stand |
+| --- | --- | --- |
+| Thalamus | regelt, welche Sinne und inneren Meldungen durchkommen; Nachrichten des Nutzers haben Vorrang | gebaut |
+| Arbeitsgedächtnis | wenige Plätze mit lernendem Tor; Versprechen und offene Fragen bleiben erhalten | gebaut |
+| Stirnlappen | Ziele mit fester Rangfolge, Planung ohne Wörter, Ehrlichkeit als harte Sperre, Prüfung vor dem Senden | gebaut |
+| Basalganglien | Los- und Halt-Wege, Lernen über ein Belohnungssignal, Gewöhnung | gebaut |
+| Kleinhirn | Vorhersage nach dem Modell von Marr und Albus; im Versuch mit echten Daten mittlerer Fehler 0,17 statt bisher 0,27 | gebaut |
+| Mandelkern und Gefühle | ein einziger Gefühlsspeicher mit Zeitstufen von akut bis Charakter; Botenstoffe wirken als Regler, nicht als Gefühle | gebaut |
+| Hippocampus | Erlebnisse mit Gefühlsstempel, lernender Neuheitsmelder | gebaut |
+| Hypothalamus | Bedürfnisse wie Nähe, Neugier und Ruhe als Antrieb; Anlass, von sich aus zu schreiben | gebaut |
+| Schlaf | Schlafdruck aus unverarbeiteten Erlebnissen und innerer Uhr; nachts Wiederabspielen, aus dem die kleinen Bausteine lernen | gebaut |
+| Lebensgedächtnis | Selbstbild aus Erlebtem; ändert sich nur nachts und erst nach mehreren Belegen | gebaut |
+| Sprachgedächtnis | Wörterbuch Deutsch und Englisch aus offenen Wortnetzen; Umgangssprache als Hauptteil, gelernt aus Gesprächen und Gelesenem | gebaut |
+| Lesen und Sprechen (links) | Bedeutung über Anker statt Wortlisten; das Sprachmodell formuliert aus dem Gedankenpaket und entscheidet nichts | gebaut |
+| Hörrinde | links Wörter über eine Spracherkennung; rechts Tonfall und Stimmabdruck ohne Sprachmodell; fremde Stimmen werden erkannt | gebaut; Modell für die Spracherkennung noch nicht gewählt |
+| Handeln | alle Werkzeuge des bestehenden Systems; getrennte Arbeitsplätze für Gespräch, Aufträge und freie Zeit sowie Selbstverbesserung | gebaut |
+| Sehen | Kamera mit Tiefenmessung und Mimik-Erkennung | geplant, erst mit Kamera |
+| Körpergefühl | Zustand des Körpers als eigener Sinn | vorgemerkt für einen späteren Roboterkörper |
+
+Jeder Baustein lässt sich einzeln ausschalten oder nur mitrechnen lassen, ohne dass er wirkt. So kann jeder Teil mit dem bisherigen Verhalten verglichen werden.
+
+**Testfeld.** Der Neuaufbau entsteht in einem eigenen Testfeld neben dem laufenden System, das unverändert weiterläuft. Als Sprachmodell dient eine stärker verkleinerte Fassung von Qwen 4 35B-A3B auf dem Rechenprogramm Strata (48 bis 52 Wortteile/s). Mehr als 190 automatische Tests prüfen die Bausteine; eine simulierte Laufzeit von 365 Tagen blieb stabil. Das Testfeld hat eine eigene Chatseite und wird seit dem 14. Dezember 2026 im echten Gespräch erprobt. Umgezogen wird erst, wenn es dort besser abschneidet als das bisherige System.
+
+**Bewusst nicht übernommen.** Netze aus Stromstößen wie bei echten Nervenzellen waren auf dem Prozessor im Versuch rund 300-mal langsamer und nicht genauer; sie kommen erst mit spezieller Hardware in Frage. Ein Hopfield-Gedächtnis war gleich gut, aber 6- bis 15-mal langsamer.
 
 ## Drang und Bindung
 
@@ -75,7 +114,7 @@ Anima nimmt den Zustand des Computers als ihren Körper wahr. Sie liest echte Sy
 
 Anima spiegelt diesen Zustand nicht nur wider, sondern handelt danach, um den Computer zu schützen. Schon heute pausiert sie ihre eigene Hintergrundtätigkeit, wenn andere Programme den Rechner brauchen oder die Last hoch ist. Geplant: Die Temperatur von Prozessor und Grafikkarte übernimmt die Rolle der Körpertemperatur, und bei Überlastung oder hoher Temperatur senkt Anima aktiv ihren eigenen Bedarf, indem sie auf ein kleineres Sprachmodell wechselt, das weniger Leistung braucht. Langsameres Sprechen und ein schwererer Ausdruck ergeben sich dann als direkte Folge dieser Drosselung, vergleichbar mit einem erschöpften oder kranken Menschen, und nicht als Darstellung. Sinkt die Last, kehrt sie zur vollen Leistung zurück.
 
-Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache hat. In einem späteren Roboterkörper würde derselbe Mechanismus statt PC-Werten Akkustand, Motortemperatur und Sensoren lesen.
+Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache hat. In einem späteren Roboterkörper würde derselbe Mechanismus statt PC-Werten Akkustand, Motortemperatur und Sensoren lesen. Im Neuaufbau ist das Körpergefühl bewusst noch nicht angeschlossen und für einen späteren Roboterkörper vorgemerkt.
 
 ## Motivation: eigene Interessen, Belohnung und Schmerz
 
@@ -98,7 +137,7 @@ Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache ha
 | eigene Interessen aus Gesprächen und Freude, Recherche im abgeschotteten Browser | umgesetzt |
 | Belohnungs- und Schmerzsignale aus Bewertungen, doppelte Belohnung nach behobenem Fehler | umgesetzt |
 | Lehren aus Bewertungen im Gedächtnis, Regeln gegen Schmeicheln | umgesetzt |
-| dauerhafte Festigung in kleinen Zusatzgewichten des Modells | geplant; mit dem aktuellen Modell auf dieser Hardware noch nicht möglich |
+| dauerhafte Festigung in kleinen Zusatzgewichten des Modells | zurückgestellt; im Neuaufbau lernt das Sprachmodell nicht, gelernt wird im Gedächtnis, in der Faktenkartei und in den kleinen Bausteinen |
 
 ## Messwerte
 
@@ -119,6 +158,7 @@ Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache ha
 | Messgröße | Qwen 4 35B-A3B | Bisheriges Modell |
 | --- | --- | --- |
 | Schreibtempo, Testprogramm (nur Modell) | 36 bis 44 Wortteile/s | |
+| Schreibtempo, Testprogramm mit Strata und Vorausraten mehrerer Wortteile | 69 bis 70 Wortteile/s | |
 | Schreibtempo, gesamtes Anima-System im Gespräch | Median 28,9 Wortteile/s (28 Antworten, 13,8 bis 31,1) | Median 8,3 Wortteile/s (16 Antworten, 6,6 bis 10,9) |
 | Erstes Wort, Modell geladen (Testprogramm) | 0,1 s | |
 | Erstes Wort, gesamtes Anima-System im Gespräch | Median 1,1 s (34 Antworten, 0,2 bis 2,4 s) | Median 0,7 s (29 Antworten) |
@@ -161,6 +201,11 @@ xychart-beta
 | 04.12.2026 | erster Einbau von Qwen 4 in das Gesamtsystem, zehn Alltagssituationen (zum Beispiel übergangene Begeisterung, Lob, lange Stille) | Median 25,1 Wortteile/s im Gespräch; Hänger bis 51 s vor dem ersten Wort gefunden und behoben |
 | 05.12.2026 | Beitrag zu llama.cpp übernommen | |
 | 06.12.2026 | eigener Arbeitsplatz für Selbstverbesserung, Sprachnachrichten und Vorlesen, Gedächtnis mit Belegen, Drang und Bindung an den Nutzer | Median 28,9 Wortteile/s und erstes Wort Median 1,1 s im Gespräch; Erinnerungswerkzeug vor dem Gedächtnisumbau in 4 von 51 Antworten genutzt; Sprachnachrichten 8 von 8, Gedächtnis 29 von 29 automatischen Tests |
+| 07.12.2026 | Schlafmodus: Warteschlange unverarbeiteter Erlebnisse, Schlafzyklen, Träume mit Herkunft | an echten Daten geeicht |
+| 08.12.2026 | Rechenprogramm Strata; erste Bausteine nach Gehirn-Vorbild im bestehenden System | 69 bis 70 Wortteile/s (Testprogramm); erstes Wort 0,2 bis 0,9 s |
+| 09.12.2026 | Schutzachsen: Ein starkes Gefühl überhört keine Frage mehr | weniger Monolog, keine leeren Antworten im Gesamttest |
+| 12.12.2026 | Untersuchung des Modells; kleine Spezialmodelle: Englisch-Wächter und Lernkopf fürs Nachsehen | Englisch-Wächter 299 von 300 nach etwa 5 Wörtern, keine Fehlalarme in 306 echten Antworten |
+| 13. bis 14.12.2026 | Analyse des Gesamtsystems; Konzept mit zwei Hälften; Neuaufbau nach Gehirn-Vorbild im Testfeld | Versuch zwei Hälften 93 % statt 58 %; mehr als 190 automatische Tests |
 
 ## Modellwahl
 
@@ -168,21 +213,21 @@ Anima ist an kein bestimmtes Modell gebunden. Erscheint ein besseres, frei lizen
 
 ## Fahrplan
 
-1. Kernsystem: Charakter, Gedächtnis, Gefühlszustand, freie Zeit, Antwortzeit. *In Arbeit.*
-2. Stimme und Wahrnehmung: Sprachnachrichten und Vorlesen, später freies Sprechen wie ein Telefonat; Bilder, Musik. *In Arbeit.*
+1. Kernsystem: Charakter, Gedächtnis, Gefühlszustand, freie Zeit, Antwortzeit; Neuaufbau nach Gehirn-Vorbild im Testfeld, danach Umzug. *In Arbeit.*
+2. Stimme und Wahrnehmung: Sprachnachrichten und Vorlesen, Hören mit Tonfall, später freies Sprechen wie ein Telefonat; Bilder, Sehen mit Kamera, Musik. *In Arbeit.*
 3. Fassung für andere PCs und Grafikkarten. *Geplant.*
 4. Dauerhaftes Lernen aus Erfahrung bei stabilem Charakter. *Forschungsziel.*
 5. Einsatz auf einer Roboterplattform. *Langfristiges Ziel.*
 
 **Nächste Schritte**
 
-- erstes Wort im Gesamtsystem wieder dauerhaft unter 1 s bringen; Rückkehr aus der freien Zeit mit Qwen 4 messen
-- Messung der beiden neuen Gefühlsrichtungen Drang und Bindung an den Nutzer
+- Neuaufbau im echten Gespräch erproben und mit dem bisherigen System vergleichen
+- Gefühlsrichtungen für die kleinere Modellfassung messen
+- bessere Spracherkennung für das Hören wählen
+- Schlafmodus und Nachsehen vor dem ersten Wort im echten Gespräch testen; Messung der Gefühlsrichtungen Drang, Bindung an den Nutzer und Müdigkeit
 - Test der Sprachnachrichten mit echtem Mikrofon, danach freies Sprechen wie ein Telefonat
-- Eichung der Fehlererkennung im Chat, die die Selbstverbesserung auslöst
 - Temperatur- und Leistungssensoren, automatischer Wechsel auf ein kleineres Modell bei Überlastung
 - Fassung für weitere PCs und Grafikkarten (siehe unten)
-- dauerhafte Festigung von Gelerntem in kleinen Zusatzgewichten des Modells
 
 **Geplant: freies Sprechen wie ein Telefonat**
 

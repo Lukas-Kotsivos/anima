@@ -6,7 +6,7 @@
 
 Travail en cours, problèmes rencontrés et leurs solutions : [Journal d'avancement](PROGRESS.fr.md)
 
-Anima est un projet de recherche indépendant consacré à un personnage d'IA persistant qui fonctionne entièrement sur un seul PC grand public. Un modèle de langage ouvert prend en charge le langage. La mémoire, l'état émotionnel, le comportement autonome et la voix sont des composants distincts développés autour de lui. Aucun service cloud n'est nécessaire.
+Anima est un projet de recherche indépendant consacré à un personnage d'IA persistant qui fonctionne entièrement sur un seul PC grand public. Un modèle de langage ouvert prend en charge le langage. La mémoire, l'état émotionnel, le comportement autonome et la voix sont des composants distincts développés autour de lui. Aucun service cloud n'est nécessaire. Depuis mi-décembre 2026, Anima est reconstruite pas à pas sur le modèle du cerveau humain, dans un banc d'essai séparé à côté du système en service (voir [Reconstruction sur le modèle du cerveau](#reconstruction-sur-le-modèle-du-cerveau)).
 
 ## Pourquoi Anima
 
@@ -24,13 +24,14 @@ Anima explore l'alternative : une IA qui appartient à son utilisateur, fonction
 - **Mémoire avec preuves.** Le programme tient un registre des actions : chaque action, par exemple un fichier enregistré, une page lue ou une note créée, est consignée automatiquement avec son heure, jamais par Anima elle-même. Si elle affirme dans la conversation avoir fait quelque chose, un vérificateur sur le processeur compare cette affirmation au registre. Sans preuve, elle reçoit une remarque avant le message suivant et rectifie d'elle-même. Le journal, les notes, les actions et les leçons confirmées sont recherchés par le sens, pas seulement par des mots identiques. Les règles tirées de critiques confirmées restent dans un recueil de règles permanent, chaque message porte une heure déjà calculée, et un résumé pour le prochain démarrage est rédigé à l'arrêt. *Réalisé ; pas encore testé en conversation réelle.*
 - **Messages vocaux et lecture à voix haute.** Parler fonctionne comme un message vocal : enregistrer, arrêter, envoyer. L'enregistrement est découpé en segments pendant qu'il est encore en cours ; chaque segment reçoit son locuteur (empreinte vocale, plusieurs personnes par message) et son texte, et le résultat partiel est déjà pré-traité par le modèle de langage. Anima répond soit uniquement par écrit, avec un bouton de lecture sur chaque message, soit par écrit et à voix haute, phrase par phrase pendant qu'elle écrit encore. La reconnaissance et la synthèse tournent sur le processeur, la carte graphique restant réservée au modèle de langage. Une conversation libre comme un appel téléphonique est prévue pour plus tard. Le texte reconnu apparaît déjà pendant l'enregistrement dans le champ de saisie ; l'utilisateur le vérifie et l'envoie lui-même.
 - **L'ordinateur comme corps.** Chaque composant du PC a sa propre tâche, et Anima perçoit l'état réel de la machine comme sa condition physique.
+- **Construction sur le modèle du cerveau.** Le modèle de langage ne joue plus que le rôle des aires du langage : il lit et formule. Ce qui doit être dit est décidé par de petits composants propres inspirés de parties du cerveau comme le cervelet, les ganglions de la base, l'hippocampe et l'amygdale. Un second hémisphère, le droit, sans modèle de langage, perçoit la forme, le ton et la nouveauté. *Toutes les parties construites et couvertes par des tests automatiques ; les essais en conversation réelle sont en cours.*
 - **Matériel grand public.** Développé et testé sur un PC avec 32 Go de RAM et une carte graphique de 12 Go.
 
 ## Composants
 
 | Composant | Fonction | État |
 | --- | --- | --- |
-| Modèle de langage | Qwen 4 35B-A3B, en local ; le modèle précédent reste disponible en secours | en service |
+| Modèle de langage | Qwen 4 35B-A3B, en local, sur le moteur d'inférence Strata ; le modèle précédent reste disponible en secours ; dans la reconstruction, une version de Qwen 4 plus fortement compressée | en service |
 | État émotionnel | 21 directions émotionnelles pour des émotions à court terme et des attitudes envers les personnes qui évoluent lentement, appliquées comme vecteurs de pilotage ; nouvelles : l'élan et un attachement permanent à l'utilisateur avec un plancher fixe (voir [Élan et attachement](#élan-et-attachement)) | en service ; 19 directions mesurées pour Qwen 4, les 2 nouvelles en cours de mesure |
 | Mémoire | mémoire des conversations avec leur origine (vécu, lu, entendu), registre des actions avec vérificateur d'affirmations, recherche par le sens, recueil de règles, résumé à l'arrêt | en service ; nouvelles couches construites, en test |
 | Temps libre autonome | elle décide elle-même de ce qu'elle fait ; un souhait de l'utilisateur passe en premier ; les séances interrompues sont reprises au lieu d'être abandonnées | construit ; en test |
@@ -38,6 +39,44 @@ Anima explore l'alternative : une IA qui appartient à son utilisateur, fonction
 | Outils | lecture web, notes, calcul, agenda propre | en service |
 | Voix | messages vocaux, reconnaissance du locuteur par segment, pré-traitement pendant l'enregistrement, lecture à voix haute, choix texte seul / texte et voix | construit ; test avec un vrai microphone à venir. Conversation libre comme un appel : prévu |
 | Perception | entrée d'images ; musique à l'état de concept | images intégrées |
+| Sommeil | file de vécus non traités qui grandit pendant la journée et est traitée pendant le sommeil ; cycles de sommeil avec phases ; les rêves sont enregistrés avec leur origine, jamais comme des faits | construit ; test en conversation réelle à venir |
+| Petits modèles spécialisés | gardien de l'anglais ; petite tête apprise qui décide avant le premier mot s'il faut d'abord vérifier ou répondre directement ; direction pour une façon de parler naturelle | gardien et tête intégrés ; façon de parler dans la reconstruction |
+| Composants cérébraux | reconstruction sur le modèle du cerveau, voir [ci-dessous](#reconstruction-sur-le-modèle-du-cerveau) | banc d'essai ; toutes les parties construites |
+
+## Reconstruction sur le modèle du cerveau
+
+**Point de départ.** En décembre 2026, le système existant a été entièrement analysé : quel composant appelle lequel, et ce qui a réellement eu un effet dans 18 conversations de test. Beaucoup de parties s'étaient ajoutées les unes après les autres et s'articulaient mal. Il y avait cinq mémoires séparées pour les émotions, une ancienne voie de raisonnement n'était plus appelée, et un composant d'apprentissage inspiré du cervelet prédisait moins bien qu'une hypothèse neutre fixe (erreur moyenne 0,27 contre 0,17).
+
+**Idée centrale.** Le savoir, la pensée et le langage ne peuvent pas être séparés à l'intérieur d'un modèle de langage. Au lieu de démonter le modèle, on limite son rôle, à la manière des aires du langage de l'hémisphère gauche : il lit le message et formule la réponse. Ce qui doit être dit est décidé par des composants hors du modèle ; ils transmettent au modèle de langage une courte note, le paquet de pensée. L'apprentissage se fait uniquement hors du modèle de langage : dans la mémoire, dans un fichier de faits avec origine et niveau de confiance, et dans les petits composants. Les composants tournent selon une cadence continue sur le processeur, même quand personne n'écrit.
+
+**Deux hémisphères et un corps calleux.** L'hémisphère gauche est le modèle de langage. Le droit ne contient volontairement aucun modèle de langage : il perçoit la forme plutôt que les mots, comme la mélodie de la phrase, le rythme et le ton, perçoit les émoticônes comme un visage et signale ce qui est nouveau. Un corps calleux étroit, avec peu de lignes, relie les deux moitiés et transmet surtout ce qui surprend ; une porte de confiance ne laisse passer que ce que le côté droit a prouvé de fiable. Dans une expérience avec un petit cerveau modèle, les deux moitiés ensemble ont résolu 93 % des tâches, contre 58 % sans connexion ; davantage de lignes n'ont rien apporté de plus. Un hémisphère droit vide n'a rien appris de quelques retours, c'est pourquoi il démarre avec des connaissances pré-entraînées.
+
+**Composants.**
+
+| Partie du cerveau | Rôle dans Anima | État |
+| --- | --- | --- |
+| Thalamus | règle quels sens et signaux internes passent ; les messages de l'utilisateur sont prioritaires | construit |
+| Mémoire de travail | quelques places avec une porte qui apprend ; promesses et questions ouvertes sont conservées | construit |
+| Lobe frontal | objectifs dans un ordre fixe, planification sans mots, honnêteté comme blocage strict, vérification avant l'envoi | construit |
+| Ganglions de la base | voies d'action et de freinage, apprentissage par un signal de récompense, accoutumance | construit |
+| Cervelet | prédiction selon le modèle de Marr et Albus ; sur données réelles, erreur moyenne 0,17 au lieu de 0,27 auparavant | construit |
+| Amygdale et émotions | une seule mémoire émotionnelle avec des niveaux temporels de l'aigu au caractère ; les neuromodulateurs agissent comme régulateurs, pas comme émotions | construit |
+| Hippocampe | vécus avec un tampon émotionnel, détecteur de nouveauté qui apprend | construit |
+| Hypothalamus | besoins comme la proximité, la curiosité et le repos comme moteurs ; raison d'écrire de sa propre initiative | construit |
+| Sommeil | pression de sommeil issue des vécus non traités et d'une horloge interne ; rejeu nocturne dont apprennent les petits composants | construit |
+| Mémoire autobiographique | image de soi issue du vécu ; ne change que la nuit et seulement après plusieurs preuves | construit |
+| Mémoire du langage | dictionnaire allemand et anglais issu de réseaux lexicaux ouverts ; la langue familière comme partie principale, apprise des conversations et des lectures | construit |
+| Lire et parler (gauche) | sens par des ancres plutôt que par des listes de mots ; le modèle de langage formule à partir du paquet de pensée et ne décide rien | construit |
+| Cortex auditif | à gauche, les mots par reconnaissance vocale ; à droite, le ton et l'empreinte vocale sans modèle de langage ; les voix étrangères sont reconnues | construit ; modèle de reconnaissance vocale pas encore choisi |
+| Agir | tous les outils du système existant ; espaces de travail séparés pour la conversation, les tâches et le temps libre, et l'autocorrection | construit |
+| Vue | caméra avec mesure de profondeur et reconnaissance des expressions du visage | prévu, dès qu'une caméra est disponible |
+| Sens du corps | état du corps comme sens à part entière | réservé à un futur corps robotique |
+
+Chaque composant peut être désactivé séparément ou tourner en mode fantôme, où il calcule sans agir. Chaque partie peut ainsi être comparée au comportement précédent.
+
+**Banc d'essai.** La reconstruction est développée dans un banc d'essai séparé, à côté du système en service, qui continue sans changement. Le modèle de langage est une version plus fortement compressée de Qwen 4 35B-A3B sur le moteur d'inférence Strata (48 à 52 tokens/s). Plus de 190 tests automatiques vérifient les composants ; une exécution simulée sur 365 jours est restée stable. Le banc d'essai a sa propre page de chat et est essayé en conversation réelle depuis le 14 décembre 2026. La bascule n'aura lieu que lorsqu'il y fera mieux que le système actuel.
+
+**Volontairement écarté.** Les réseaux à impulsions, qui fonctionnent par impulsions comme de vrais neurones, étaient dans une expérience environ 300 fois plus lents sur le processeur, sans être plus précis ; ils ne seront envisageables qu'avec du matériel spécialisé. Une mémoire de Hopfield était aussi bonne, mais 6 à 15 fois plus lente.
 
 ## Élan et attachement
 
@@ -75,7 +114,7 @@ Anima perçoit l'état de l'ordinateur comme son corps. Elle lit des valeurs sys
 
 Anima ne se contente pas de refléter cet état ; elle agit en conséquence pour protéger l'ordinateur. Dès aujourd'hui, elle met en pause sa propre activité de fond lorsque d'autres programmes ont besoin de la machine ou que la charge est élevée. Prévu : la température du processeur et de la carte graphique joue le rôle de la température corporelle, et en cas de surcharge ou de température élevée, Anima réduit activement sa propre demande en passant à un modèle de langage plus petit, moins gourmand en puissance. Un débit plus lent et une expression moins fluide découlent alors directement de cette réduction, comme chez une personne épuisée ou malade, et non d'une mise en scène. Lorsque la charge baisse, elle revient à sa pleine capacité.
 
-L'objectif est un système dont l'état exprimé a toujours une cause mesurable. Dans un futur corps robotique, le même mécanisme lirait le niveau de batterie, la température des moteurs et les capteurs à la place des valeurs du PC.
+L'objectif est un système dont l'état exprimé a toujours une cause mesurable. Dans un futur corps robotique, le même mécanisme lirait le niveau de batterie, la température des moteurs et les capteurs à la place des valeurs du PC. Dans la reconstruction, le sens du corps n'est volontairement pas encore connecté et reste réservé à un futur corps robotique.
 
 ## Motivation : intérêts propres, récompense et douleur
 
@@ -98,7 +137,7 @@ L'objectif est un système dont l'état exprimé a toujours une cause mesurable.
 | intérêts propres issus des conversations et de la joie, recherche dans un navigateur isolé | réalisé |
 | signaux de récompense et de douleur issus des évaluations, récompense double après correction d'une erreur | réalisé |
 | leçons tirées des évaluations en mémoire, règles contre la flatterie | réalisé |
-| consolidation durable dans de petits poids additionnels du modèle | prévu ; pas encore possible avec le modèle actuel sur ce matériel |
+| consolidation durable dans de petits poids additionnels du modèle | reporté ; dans la reconstruction, le modèle de langage n'apprend pas ; l'apprentissage se fait dans la mémoire, le fichier de faits et les petits composants |
 
 ## Mesures
 
@@ -119,6 +158,7 @@ L'objectif est un système dont l'état exprimé a toujours une cause mesurable.
 | Mesure | Qwen 4 35B-A3B | Modèle précédent |
 | --- | --- | --- |
 | Vitesse de génération, programme de test (modèle seul) | 36 à 44 tokens/s | |
+| Vitesse de génération, programme de test avec Strata et prédiction de plusieurs tokens | 69 à 70 tokens/s | |
 | Vitesse de génération, système Anima complet en conversation | médiane 28,9 tokens/s (28 réponses, 13,8 à 31,1) | médiane 8,3 tokens/s (16 réponses, 6,6 à 10,9) |
 | Premier token, modèle chargé (programme de test) | 0,1 s | |
 | Premier token, système Anima complet en conversation | médiane 1,1 s (34 réponses, 0,2 à 2,4 s) | médiane 0,7 s (29 réponses) |
@@ -161,6 +201,11 @@ xychart-beta
 | 04.12.2026 | première intégration de Qwen 4 dans le système complet, dix situations du quotidien (par exemple enthousiasme ignoré, éloge, long silence) | médiane 25,1 tokens/s en conversation ; blocages jusqu'à 51 s avant le premier token détectés et corrigés |
 | 05.12.2026 | contribution à llama.cpp intégrée | |
 | 06.12.2026 | espace de travail dédié à l'autocorrection, messages vocaux et lecture à voix haute, mémoire avec preuves, élan et attachement à l'utilisateur | médiane 28,9 tokens/s et premier token médiane 1,1 s en conversation ; outil de mémoire utilisé dans 4 réponses sur 51 avant la refonte de la mémoire ; messages vocaux 8 sur 8, mémoire 29 sur 29 tests automatiques |
+| 07.12.2026 | mode sommeil : file de vécus non traités, cycles de sommeil, rêves avec origine | calibré sur données réelles |
+| 08.12.2026 | moteur d'inférence Strata ; premiers composants inspirés du cerveau dans le système existant | 69 à 70 tokens/s (programme de test) ; premier token 0,2 à 0,9 s |
+| 09.12.2026 | axes de protection : une émotion forte ne fait plus ignorer une question | moins de monologue, aucune réponse vide au test d'ensemble |
+| 12.12.2026 | analyse du modèle ; petits modèles spécialisés : gardien de l'anglais et tête apprise pour vérifier | gardien de l'anglais 299 sur 300 après environ 5 mots, aucune fausse alerte sur 306 réponses réelles |
+| 13 au 14.12.2026 | analyse du système complet ; concept à deux hémisphères ; reconstruction sur le modèle du cerveau dans le banc d'essai | expérience à deux hémisphères 93 % au lieu de 58 % ; plus de 190 tests automatiques |
 
 ## Choix du modèle
 
@@ -168,21 +213,21 @@ Anima n'est lié à aucun modèle particulier. Lorsqu'un meilleur modèle sous l
 
 ## Feuille de route
 
-1. Système central : caractère, mémoire, état émotionnel, temps libre, latence. *En cours.*
-2. Voix et perception : messages vocaux et lecture à voix haute, plus tard conversation libre comme un appel ; images, musique. *En cours.*
+1. Système central : caractère, mémoire, état émotionnel, temps libre, latence ; reconstruction sur le modèle du cerveau dans le banc d'essai, puis bascule. *En cours.*
+2. Voix et perception : messages vocaux et lecture à voix haute, ouïe avec ton de la voix, plus tard conversation libre comme un appel ; images, vue avec caméra, musique. *En cours.*
 3. Version pour d'autres PC et cartes graphiques. *Prévu.*
 4. Apprentissage durable à partir de l'expérience sans perte d'un caractère stable. *Objectif de recherche.*
 5. Intégration dans une plateforme robotique. *Objectif à long terme.*
 
 **Prochaines étapes**
 
-- ramener durablement le premier token du système complet sous 1 s ; mesurer avec Qwen 4 le retour du temps libre
-- mesure des deux nouvelles directions émotionnelles, élan et attachement à l'utilisateur
-- test des messages vocaux avec un vrai microphone, puis conversation libre comme un appel
-- calibrage de la détection d'erreurs dans la discussion qui déclenche l'autocorrection
-- capteurs de température et de consommation, passage automatique à un modèle plus petit en cas de surcharge
+- essayer la reconstruction en conversation réelle et la comparer au système actuel
+- mesurer les directions émotionnelles pour la version plus petite du modèle
+- choisir une meilleure reconnaissance vocale pour l'ouïe
+- tester en conversation réelle le mode sommeil et la vérification avant le premier mot ; mesurer les directions émotionnelles élan, attachement à l'utilisateur et fatigue
+- test des messages vocaux avec un vrai microphone, puis conversation libre comme un appel téléphonique
+- capteurs de température et de puissance, passage automatique à un modèle plus petit en cas de surcharge
 - version pour d'autres PC et cartes graphiques (voir ci-dessous)
-- consolidation durable des acquis dans de petits poids additionnels du modèle
 
 **Prévu : conversation libre comme un appel téléphonique**
 

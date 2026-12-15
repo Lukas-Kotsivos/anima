@@ -6,7 +6,7 @@
 
 Trabajo actual, problemas encontrados y cómo se resolvieron: [Registro de progreso](PROGRESS.es.md)
 
-Anima es un proyecto de investigación independiente sobre un personaje de IA persistente que funciona por completo en un único PC doméstico. Un modelo de lenguaje abierto se encarga del lenguaje. La memoria, el estado emocional, el comportamiento autónomo y la voz son componentes propios desarrollados a su alrededor. No necesita servicios en la nube.
+Anima es un proyecto de investigación independiente sobre un personaje de IA persistente que funciona por completo en un único PC doméstico. Un modelo de lenguaje abierto se encarga del lenguaje. La memoria, el estado emocional, el comportamiento autónomo y la voz son componentes propios desarrollados a su alrededor. No necesita servicios en la nube. Desde mediados de diciembre de 2026, Anima se reconstruye paso a paso según el modelo del cerebro humano, en un banco de pruebas propio junto al sistema en funcionamiento (ver [Reconstrucción según el modelo del cerebro](#reconstrucción-según-el-modelo-del-cerebro)).
 
 ## Por qué Anima
 
@@ -24,13 +24,14 @@ Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su 
 - **Memoria con pruebas.** El programa lleva un registro de acciones: cada acción, como un archivo guardado, una página leída o una nota creada, se anota automáticamente con su hora, nunca por la propia Anima. Si en la conversación afirma haber hecho algo, un verificador en el procesador compara la afirmación con ese registro. Si falta la prueba, recibe un aviso antes del siguiente mensaje y se corrige ella misma. El diario, las notas, las acciones y las lecciones confirmadas se buscan por significado, no solo por palabras iguales. Las reglas derivadas de críticas confirmadas quedan en un libro de reglas permanente, cada mensaje lleva la hora ya calculada y al apagar se escribe un resumen para el siguiente arranque. *Implementado; aún sin probar en una conversación real.*
 - **Mensajes de voz y lectura en voz alta.** Hablar funciona como un mensaje de voz: grabar, detener, enviar. La grabación se divide en segmentos mientras aún está en curso; cada segmento recibe su hablante (huella de voz, varias personas por mensaje) y su texto, y el resultado parcial ya lo procesa el modelo de lenguaje por adelantado. Anima responde solo con texto, con un botón de reproducción en cada mensaje, o con texto y voz, frase a frase mientras todavía escribe. Reconocimiento y síntesis funcionan en el procesador; la GPU queda para el modelo de lenguaje. La conversación libre como una llamada telefónica está prevista para más adelante. El texto reconocido aparece ya durante la grabación en el campo de entrada; el usuario lo revisa y lo envía él mismo.
 - **El ordenador como cuerpo.** Cada pieza del PC tiene su propia tarea, y Anima percibe el estado real de la máquina como su condición física.
+- **Construcción según el modelo del cerebro.** El modelo de lenguaje asume ya solo el papel de las áreas del lenguaje: lee y formula. Qué se va a decir lo deciden pequeños componentes propios inspirados en partes del cerebro como el cerebelo, los ganglios basales, el hipocampo y la amígdala. Un segundo hemisferio, el derecho, sin modelo de lenguaje, percibe la forma, el tono y lo nuevo. *Todas las partes construidas y cubiertas por pruebas automáticas; las pruebas en conversación real están en curso.*
 - **Hardware doméstico.** Desarrollado y probado en un PC con 32 GB de RAM y una tarjeta gráfica de 12 GB.
 
 ## Componentes
 
 | Componente | Función | Estado |
 | --- | --- | --- |
-| Modelo de lenguaje | Qwen 4 35B-A3B, local; el modelo anterior se mantiene como respaldo | en uso |
+| Modelo de lenguaje | Qwen 4 35B-A3B, local, en el motor de inferencia Strata; el modelo anterior se mantiene como respaldo; en la reconstrucción, una versión de Qwen 4 más comprimida | en uso |
 | Estado emocional | 21 direcciones emocionales para emociones a corto plazo y actitudes hacia las personas que cambian lentamente, aplicadas como vectores de dirección; nuevas son el impulso y un vínculo permanente con el usuario con un límite inferior fijo (ver [Impulso y vínculo](#impulso-y-vínculo)) | en uso; 19 direcciones medidas para Qwen 4, las 2 nuevas en medición |
 | Memoria | memoria de conversaciones con su origen (vivido, leído, oído), registro de acciones con verificador de afirmaciones, búsqueda por significado, libro de reglas, resumen al apagar | en uso; nuevas capas construidas, en pruebas |
 | Tiempo libre | decide ella misma qué hacer; el deseo del usuario tiene prioridad; las rondas interrumpidas se continúan en lugar de descartarse | construido; en pruebas |
@@ -38,6 +39,44 @@ Anima explora la alternativa: una IA que pertenece a su usuario, funciona en su 
 | Herramientas | lectura web, notas, cálculo, calendario propio | en uso |
 | Voz | mensajes de voz, reconocimiento de hablante por segmento, preprocesado durante la grabación, lectura en voz alta, selector solo texto / texto y voz | construido; falta la prueba con micrófono real. Conversación libre como una llamada: previsto |
 | Percepción | entrada de imágenes; música como concepto | imágenes integradas |
+| Sueño | cola de vivencias sin procesar que crece durante el día y se procesa durante el sueño; ciclos de sueño con fases; los sueños se guardan con su origen, nunca como hechos | construido; prueba en conversación real pendiente |
+| Pequeños modelos especializados | guardián del inglés; pequeño cabezal aprendido que decide antes de la primera palabra si consultar primero o responder directamente; dirección para una forma de hablar natural | guardián y cabezal integrados; forma de hablar en la reconstrucción |
+| Componentes cerebrales | reconstrucción según el modelo del cerebro, ver [más abajo](#reconstrucción-según-el-modelo-del-cerebro) | banco de pruebas; todas las partes construidas |
+
+## Reconstrucción según el modelo del cerebro
+
+**Punto de partida.** En diciembre de 2026 se analizó por completo el sistema existente: qué componente llama a cuál y qué tuvo efecto real en 18 conversaciones de prueba. Muchas partes habían crecido una tras otra y no encajaban bien. Había cinco almacenes separados para las emociones, una vía de razonamiento antigua ya no se llamaba, y un componente de aprendizaje inspirado en el cerebelo predecía peor que una suposición neutra fija (error medio 0,27 frente a 0,17).
+
+**Idea central.** El conocimiento, el pensamiento y el lenguaje no se pueden separar dentro de un modelo de lenguaje. En lugar de desmontar el modelo, se limita su papel, de forma parecida a las áreas del lenguaje del hemisferio izquierdo: lee el mensaje y formula la respuesta. Qué se va a decir lo deciden componentes fuera del modelo; estos entregan al modelo de lenguaje una nota breve, el paquete de pensamiento. Solo se aprende fuera del modelo de lenguaje: en la memoria, en un fichero de hechos con origen y nivel de confianza, y en los pequeños componentes. Los componentes funcionan en un ritmo continuo en el procesador, también cuando nadie escribe.
+
+**Dos hemisferios y un cuerpo calloso.** El hemisferio izquierdo es el modelo de lenguaje. El derecho no contiene deliberadamente ningún modelo de lenguaje: percibe la forma en lugar de las palabras, como la melodía de la frase, el ritmo y el tono, percibe los emoticonos como una cara y señala lo nuevo. Un cuerpo calloso estrecho con pocas líneas une ambas mitades y transmite sobre todo lo sorprendente; una puerta de confianza solo deja pasar tanto como el lado derecho ha demostrado ser fiable. En un experimento con un pequeño cerebro modelo, ambas mitades juntas resolvieron el 93 % de las tareas, frente al 58 % sin conexión; más líneas no aportaron más. Un hemisferio derecho vacío no aprendió nada de pocas respuestas, por eso empieza con conocimiento preentrenado.
+
+**Componentes.**
+
+| Parte del cerebro | Tarea en Anima | Estado |
+| --- | --- | --- |
+| Tálamo | regula qué sentidos y señales internas pasan; los mensajes del usuario tienen prioridad | construido |
+| Memoria de trabajo | pocas plazas con una puerta que aprende; las promesas y las preguntas abiertas se conservan | construido |
+| Lóbulo frontal | objetivos con un orden fijo, planificación sin palabras, honestidad como bloqueo estricto, comprobación antes de enviar | construido |
+| Ganglios basales | vías de avance y de freno, aprendizaje mediante una señal de recompensa, habituación | construido |
+| Cerebelo | predicción según el modelo de Marr y Albus; con datos reales, error medio 0,17 en lugar del 0,27 anterior | construido |
+| Amígdala y emociones | un único almacén emocional con niveles temporales de agudo a carácter; los neuromoduladores actúan como reguladores, no como emociones | construido |
+| Hipocampo | vivencias con sello emocional, detector de novedad que aprende | construido |
+| Hipotálamo | necesidades como cercanía, curiosidad y descanso como impulso; motivo para escribir por iniciativa propia | construido |
+| Sueño | presión de sueño a partir de vivencias sin procesar y un reloj interno; repetición nocturna de la que aprenden los pequeños componentes | construido |
+| Memoria autobiográfica | imagen de sí misma a partir de lo vivido; solo cambia de noche y tras varias pruebas | construido |
+| Memoria del lenguaje | diccionario alemán e inglés a partir de redes léxicas abiertas; el lenguaje coloquial como parte principal, aprendido de conversaciones y lecturas | construido |
+| Leer y hablar (izquierda) | significado mediante anclas en lugar de listas de palabras; el modelo de lenguaje formula a partir del paquete de pensamiento y no decide nada | construido |
+| Corteza auditiva | izquierda: palabras mediante reconocimiento de voz; derecha: tono y huella de voz sin modelo de lenguaje; se reconocen voces ajenas | construido; modelo de reconocimiento de voz aún no elegido |
+| Actuar | todas las herramientas del sistema existente; espacios de trabajo separados para conversación, encargos y tiempo libre, y autocorrección | construido |
+| Vista | cámara con medición de profundidad y reconocimiento de expresiones faciales | previsto, cuando haya cámara |
+| Sentido corporal | estado del cuerpo como sentido propio | reservado para un futuro cuerpo robótico |
+
+Cada componente puede desactivarse por separado o funcionar en modo sombra, en el que calcula sin tener efecto. Así cada parte puede compararse con el comportamiento anterior.
+
+**Banco de pruebas.** La reconstrucción se desarrolla en un banco de pruebas propio junto al sistema en funcionamiento, que sigue sin cambios. Como modelo de lenguaje se usa una versión más comprimida de Qwen 4 35B-A3B en el motor de inferencia Strata (48 a 52 tokens/s). Más de 190 pruebas automáticas comprueban los componentes; una ejecución simulada de 365 días se mantuvo estable. El banco de pruebas tiene su propia página de chat y se prueba en conversación real desde el 14 de diciembre de 2026. El cambio solo se hará cuando allí funcione mejor que el sistema actual.
+
+**Descartado a propósito.** Las redes de impulsos, que funcionan con pulsos como las neuronas reales, fueron en un experimento unas 300 veces más lentas en el procesador y no más precisas; solo serán una opción con hardware especializado. Una memoria de Hopfield fue igual de buena, pero de 6 a 15 veces más lenta.
 
 ## Impulso y vínculo
 
@@ -75,7 +114,7 @@ Anima percibe el estado del ordenador como su cuerpo. Lee valores reales del sis
 
 Anima no solo refleja este estado, sino que actúa en consecuencia para proteger el ordenador. Ya hoy pausa su propia actividad de fondo cuando otros programas necesitan el ordenador o la carga es alta. Previsto: la temperatura del procesador y de la tarjeta gráfica asume el papel de la temperatura corporal, y con sobrecarga o temperatura alta Anima reduce activamente su propia demanda cambiando a un modelo de lenguaje más pequeño que necesita menos potencia. Hablar más despacio y expresarse con más dificultad son entonces una consecuencia directa de esa reducción, como en una persona agotada o enferma, y no una interpretación. Cuando la carga baja, vuelve a su capacidad completa.
 
-El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible. En un futuro cuerpo robótico, el mismo mecanismo leería el nivel de batería, la temperatura de los motores y los sensores en lugar de los valores del PC.
+El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible. En un futuro cuerpo robótico, el mismo mecanismo leería el nivel de batería, la temperatura de los motores y los sensores en lugar de los valores del PC. En la reconstrucción, el sentido corporal aún no está conectado a propósito y queda reservado para un futuro cuerpo robótico.
 
 ## Motivación: intereses propios, recompensa y dolor
 
@@ -98,7 +137,7 @@ El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible.
 | intereses propios a partir de conversaciones y alegría, investigación en un navegador aislado | implementado |
 | señales de recompensa y dolor a partir de valoraciones, recompensa doble tras corregir un error | implementado |
 | lecciones de las valoraciones en la memoria, reglas contra la adulación | implementado |
-| consolidación permanente en pequeños pesos adicionales del modelo | previsto; aún no es posible con el modelo actual en este hardware |
+| consolidación permanente en pequeños pesos adicionales del modelo | aplazado; en la reconstrucción el modelo de lenguaje no aprende; se aprende en la memoria, en el fichero de hechos y en los pequeños componentes |
 
 ## Mediciones
 
@@ -119,6 +158,7 @@ El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible.
 | Métrica | Qwen 4 35B-A3B | Modelo anterior |
 | --- | --- | --- |
 | Velocidad de generación, programa de prueba (solo el modelo) | 36 a 44 tokens/s | |
+| Velocidad de generación, programa de prueba con Strata y predicción de varios tokens | 69 a 70 tokens/s | |
 | Velocidad de generación, sistema Anima completo en conversación | mediana 28,9 tokens/s (28 respuestas, 13,8 a 31,1) | mediana 8,3 tokens/s (16 respuestas, 6,6 a 10,9) |
 | Primer token, modelo cargado (programa de prueba) | 0,1 s | |
 | Primer token, sistema Anima completo en conversación | mediana 1,1 s (34 respuestas, 0,2 a 2,4 s) | mediana 0,7 s (29 respuestas) |
@@ -161,6 +201,11 @@ xychart-beta
 | 04.12.2026 | primera integración de Qwen 4 en el sistema completo, diez situaciones cotidianas (por ejemplo entusiasmo ignorado, elogio, silencio largo) | mediana 25,1 tokens/s en conversación; bloqueos de hasta 51 s antes del primer token detectados y corregidos |
 | 05.12.2026 | contribución a llama.cpp aceptada | |
 | 06.12.2026 | espacio de trabajo propio para la autocorrección, mensajes de voz y lectura en voz alta, memoria con pruebas, impulso y vínculo con el usuario | mediana 28,9 tokens/s y primer token mediana 1,1 s en conversación; herramienta de memoria usada en 4 de 51 respuestas antes de la reforma de la memoria; mensajes de voz 8 de 8, memoria 29 de 29 pruebas automáticas |
+| 07.12.2026 | modo de sueño: cola de vivencias sin procesar, ciclos de sueño, sueños con origen | calibrado con datos reales |
+| 08.12.2026 | motor de inferencia Strata; primeros componentes inspirados en el cerebro en el sistema existente | 69 a 70 tokens/s (programa de prueba); primer token 0,2 a 0,9 s |
+| 09.12.2026 | ejes de protección: una emoción fuerte ya no pasa por alto una pregunta | menos monólogo, ninguna respuesta vacía en la prueba global |
+| 12.12.2026 | análisis del modelo; pequeños modelos especializados: guardián del inglés y cabezal aprendido para consultar | guardián del inglés 299 de 300 tras unas 5 palabras, ninguna falsa alarma en 306 respuestas reales |
+| 13 a 14.12.2026 | análisis del sistema completo; concepto de dos hemisferios; reconstrucción según el modelo del cerebro en el banco de pruebas | experimento de dos hemisferios 93 % en lugar de 58 %; más de 190 pruebas automáticas |
 
 ## Política de modelos
 
@@ -168,21 +213,21 @@ Anima no depende de un modelo concreto. Cuando aparece un modelo mejor con licen
 
 ## Hoja de ruta
 
-1. Sistema central: carácter, memoria, estado emocional, tiempo libre, latencia. *En curso.*
-2. Voz y percepción: mensajes de voz y lectura en voz alta, más adelante conversación libre como una llamada; imágenes, música. *En curso.*
+1. Sistema central: carácter, memoria, estado emocional, tiempo libre, latencia; reconstrucción según el modelo del cerebro en el banco de pruebas, después el cambio. *En curso.*
+2. Voz y percepción: mensajes de voz y lectura en voz alta, oído con tono de voz, más adelante conversación libre como una llamada; imágenes, vista con cámara, música. *En curso.*
 3. Versión para otros PC y tarjetas gráficas. *Planificado.*
 4. Aprendizaje duradero a partir de la experiencia manteniendo un carácter estable. *Objetivo de investigación.*
 5. Uso en una plataforma robótica. *Objetivo a largo plazo.*
 
 **Próximos pasos**
 
-- volver a bajar de forma estable el primer token del sistema completo por debajo de 1 s; medir con Qwen 4 la vuelta desde el tiempo libre
-- medición de las dos nuevas direcciones emocionales, impulso y vínculo con el usuario
-- prueba de los mensajes de voz con un micrófono real, después conversación libre como una llamada
-- calibración de la detección de errores en el chat que activa la autocorrección
-- sensores de temperatura y consumo, cambio automático a un modelo más pequeño con sobrecarga
+- probar la reconstrucción en conversación real y compararla con el sistema actual
+- medir las direcciones emocionales para la versión más pequeña del modelo
+- elegir un mejor reconocimiento de voz para el oído
+- probar en conversación real el modo de sueño y la consulta antes de la primera palabra; medir las direcciones emocionales impulso, vínculo con el usuario y cansancio
+- prueba de los mensajes de voz con un micrófono real, después conversación libre como una llamada telefónica
+- sensores de temperatura y potencia, cambio automático a un modelo más pequeño en caso de sobrecarga
 - versión para otros PC y tarjetas gráficas (ver abajo)
-- consolidación duradera de lo aprendido en pequeños pesos adicionales del modelo
 
 **Planificado: conversación libre como una llamada telefónica**
 

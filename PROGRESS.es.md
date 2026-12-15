@@ -4,25 +4,37 @@
 
 Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante el desarrollo y cómo se resolvieron. Las entradas llevan fecha y, cuando es posible, mediciones. Estados: *resuelto*, *en curso*, *abierto*.
 
-Última actualización: 8 de diciembre de 2026
+Última actualización: 15 de diciembre de 2026
 
 ## En curso
 
 | Tema | Estado |
 | --- | --- |
-| Pausas de varios segundos de la tarjeta gráfica en la conversación | causa encontrada, corrección en construcción (ver abajo) |
-| Prueba global de los nuevos componentes inspirados en el cerebro (vía rápida de reflejos, mantener el papel estable, emociones mezcladas, dirección de carácter sin componentes emocionales) | construidos, prueba global en marcha |
-| Prueba del nuevo motor de inferencia en conversación real | pendiente |
-| Medición de las nuevas direcciones emocionales (impulso, vínculo con el usuario, cansancio) | preparada |
-| Modo de sueño: prueba en conversación real (dormirse por la noche, despertar desde el sueño profundo) | construido, aún sin probar |
+| Reconstrucción según el modelo del cerebro en el banco de pruebas ([descripción](README.es.md#reconstrucción-según-el-modelo-del-cerebro)) | todos los componentes construidos, más de 190 pruebas automáticas; pruebas en conversación real en curso |
+| Direcciones emocionales para la versión más pequeña del modelo en el banco de pruebas | pendiente |
+| Reconocimiento de voz para el oído | elección de un modelo mejor abierta |
+| Medición de las nuevas direcciones emocionales en el sistema existente (impulso, vínculo con el usuario, cansancio) | preparada |
+| Modo de sueño y consulta antes de la primera palabra: prueba en conversación real | construido, aún sin probar |
 | Mensajes de voz con un micrófono real | pendiente |
 
 ## Problemas y soluciones
 
 | Fecha | Problema | Solución | Resultado | Estado |
 | --- | --- | --- | --- | --- |
+| 14 dic 2026 | Primera prueba de conversación en el banco de pruebas: el modelo de lenguaje más pequeño copió partes de la nota interna palabra por palabra e inventó a partir de ella datos sobre el usuario; además, palabras sueltas en inglés, guiones y una frase hecha tras una valoración negativa | Nota en una forma que nunca se muestra; nueva formulación cuando una respuesta copia la nota, se repite o se pasa al inglés; solo se guarda la respuesta definitiva; las afirmaciones se comprueban con el historial; datos inventados eliminados de la memoria | | resuelto; nueva prueba pendiente |
+| 14 dic 2026 | El modelo de lenguaje del banco de pruebas funcionaba por error con llama.cpp en lugar de Strata | cambiado a Strata; llama.cpp queda como respaldo | 48 a 52 tokens/s | resuelto |
+| 14 dic 2026 | Respuestas con el típico tono de IA en lugar de hablar como entre amigos | Dirección para una forma de hablar natural a partir de 40 pares de medición (respuesta natural frente a respuesta típica de IA); los pares nunca aparecen en el prompt | en las capas posteriores 20 de 20 pares no vistos correctos; intensidad media más breve y natural, intensidades altas se desvían | resuelto |
+| 14 dic 2026 | Revisión del banco de pruebas: muchos componentes no conectados entre sí, el valor a largo plazo de las decisiones seguía en cero, el planificador oscilaba | Componentes conectados; seguimiento a largo plazo que aprende cómo resultó un comportamiento días después; planificador acotado; el estado global se guarda | simulación de 365 días estable (deriva del planificador 0,2 en lugar de 22,8), 74 MB de memoria | resuelto |
+| 13 a 14 dic 2026 | Análisis del sistema completo: cinco almacenes emocionales separados, una vía de razonamiento antigua sin llamadas, el componente del cerebelo predecía peor que una suposición fija | Reconstrucción según el modelo del cerebro en el banco de pruebas, ver [README](README.es.md#reconstrucción-según-el-modelo-del-cerebro) | nuevo cerebelo según Marr y Albus: error medio 0,17 en lugar de 0,27 con datos reales | en curso |
+| 12 dic 2026 | Frases confusas y sombrías tras una nueva calibración de la intensidad emocional | se restableció la calibración anterior | conversación de prueba clara, sin ensalada de palabras | resuelto |
+| 12 dic 2026 | Palabras sueltas en inglés en respuestas en alemán. Análisis del modelo: en la capa de salida las palabras alemanas son de media un 14 % más débiles que las inglesas; el 81 % de la dirección emocional actúa en las capas tardías | Dirección emocional limitada en las capas tardías; pequeño modelo especializado como guardián del inglés | inglés en 3 a 5 en lugar de 8 de 160 respuestas de prueba; el guardián detecta 299 de 300 casos tras unas 5 palabras (regla anterior 116 de 300), ninguna falsa alarma en 306 respuestas reales | resuelto |
+| 12 dic 2026 | Anima no consultaba cuando debía y en su lugar inventaba; la comprobación anterior pasaba por alto 16 de 23 casos reales | un pequeño cabezal aprendido decide antes de la primera palabra si hace falta consultar e inicia la consulta por sí mismo | ahorra entre el 46 y el 50 % de consultas innecesarias con como máximo 2 casos omitidos | resuelto; prueba en conversación real pendiente |
+| 12 dic 2026 | Tras las pausas Anima respondía más despacio (modelo de frases 0,9 a 1,1 s en lugar de 0,3 a 0,6 s) | la siguiente ronda libre empieza de inmediato; los componentes se mantienen calientes en reposo; las pausas de descanso se mantienen | | resuelto; medición pendiente |
+| 9 dic 2026 | Con una emoción fuerte Anima no atendía la pregunta. Medición: la mezcla de varias emociones afectuosas apuntaba en un 48 % en contra de atender al usuario | Se eliminaron de las direcciones emocionales los componentes contrarios a atender, a la fluidez y al alemán (ejes de protección) | menos monólogo, preguntas breves respondidas directamente, ninguna respuesta vacía | resuelto |
+| 9 dic 2026 | Las pruebas dejaban huellas en la memoria | cada prueba guarda todos los almacenes de memoria y los restaura después | | resuelto |
+| 8 dic 2026 | Llamadas a herramientas defectuosas (11 de 16 en una prueba global), con larga espera antes de la primera palabra | Descripción de herramientas en el formato con el que se entrenó Qwen 4 | ninguna llamada defectuosa en la prueba siguiente | resuelto |
 | 8 dic 2026 | Velocidad de generación limitada por el motor de inferencia | Cambio de llama.cpp al motor de inferencia [Strata](https://github.com/Niko1221/Strata), compilado para esta tarjeta gráfica (AMD RX 6700 XT) y ampliado para que la dirección emocional pueda fijarse en cada petición; predicción de varios tokens activada | 69 a 70 tokens/s en lugar de 38,1 (1,8 veces más rápido), mismo modelo y mismas preguntas; primer token en la vía real del chat 0,2 a 0,9 s | resuelto |
-| 8 dic 2026 | Pausas de 6 a más de 60 s antes de una respuesta. Medido con el contador del propio controlador: el controlador gráfico detiene la tarjeta mientras Linux compacta o intercambia memoria que la tarjeta comparte | Previsto en Anima: menos espacios de aparcamiento, y fijos, para contextos apartados; al cambiar, reutilizar bloques de memoria existentes en lugar de pedir memoria nueva; omitir el aparcamiento si queda poca memoria. Un búfer mayor en la memoria gráfica se midió y no ayuda | antes: 32 a 64 s de detención por prueba; después: pendiente | en curso |
+| 8 dic 2026 | Pausas de 6 a más de 60 s antes de una respuesta. Medido con el contador del controlador: el controlador gráfico detiene la tarjeta mientras Linux reorganiza memoria que la tarjeta comparte | Las partes del modelo se leen directamente del SSD sin remover la caché de archivos del sistema; plazas fijas para conversaciones aparcadas | antes: varias pausas de 24 a 36 s en total por prueba; después: una sola pausa de 6 s | resuelto |
 | 8 dic 2026 | La dirección de carácter contenía también componentes emocionales y empujaba el estado de ánimo en una dirección | Componentes emocionales eliminados por cálculo de la dirección de carácter | se conserva el 78 % del componente de estilo; las emociones actúan solo por sus propias direcciones | resuelto |
 | 8 dic 2026 | Se probó un nuevo archivo de datos para la predicción de varios tokens, publicado el 7 dic | Medido con el modelo en uso; se mantiene el archivo anterior | aceptación del 56 % con el nuevo frente al 65 a 69 % con el anterior | resuelto |
 | 8 dic 2026 | Tiempo de espera antes del trabajo en segundo plano: tras una pausa Anima respondía más despacio que mientras estaba ocupada | Sin espera tras una respuesta; el trabajo en segundo plano empieza enseguida y un mensaje nuevo lo interrumpe. El mensaje se lee ya mientras el usuario escribe | lectura al enviar 0,1 s | resuelto |
@@ -45,3 +57,5 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 
 - Con el nuevo motor de inferencia aún no están disponibles la entrada de imágenes ni los pequeños pesos adicionales del modelo; para ello el motor anterior sigue disponible mediante un selector.
 - La detección de errores en el chat que activa la autocorrección aún no está calibrada con conversaciones reales.
+- En el banco de pruebas, los espacios de trabajo del modelo de lenguaje funcionan uno tras otro, no a la vez; una tarea larga puede hacer esperar brevemente a la conversación.
+- Las anclas de significado para la lectura en el banco de pruebas aún no se han comprobado con el modelo de frases real.

@@ -6,7 +6,7 @@
 
 Current work, problems found and how they were solved: [Progress log](PROGRESS.md)
 
-Anima is an independent research project on a persistent AI character that runs entirely on a single consumer PC. An open language model handles language. Memory, emotional state, autonomous behaviour and voice are separate components built around it. No cloud services are required.
+Anima is an independent research project on a persistent AI character that runs entirely on a single consumer PC. An open language model handles language. Memory, emotional state, autonomous behaviour and voice are separate components built around it. No cloud services are required. Since mid-December 2026, Anima is being rebuilt step by step on the model of the human brain, in a separate test bed next to the running system (see [Rebuild modelled on the brain](#rebuild-modelled-on-the-brain)).
 
 ## Why Anima
 
@@ -24,13 +24,14 @@ Anima explores the alternative: an AI that belongs to its user, runs on the user
 - **Memory with evidence.** The program keeps a record of actions: every action, such as a saved file, a page read or a note created, is logged automatically with its time, never by Anima herself. If she claims in conversation to have done something, a checker on the processor compares the claim with this record. If there is no evidence, she receives a note before the next message and corrects herself. Diary, notes, actions and confirmed lessons are searched by meaning, not only by matching words. Rules derived from confirmed criticism are kept in a permanent rule book, every message carries a precomputed time, and a summary for the next start is written at shutdown. *Implemented; not yet tested in real conversation.*
 - **Voice messages and read-aloud.** Speaking works like a voice message: record, stop, send. The recording is split into segments while it is still running; each segment gets its speaker (voice fingerprint, several people per message) and its text, and the partial result is already pre-processed by the language model. Anima answers as text only, with a play button on every message, or as text plus voice, spoken sentence by sentence while she is still writing. Recognition and synthesis run on the CPU, leaving the GPU to the language model. Free spoken conversation like a phone call is planned for later. The recognised text already appears in the input field during recording; the user checks it and sends it.
 - **The computer as a body.** Every part of the PC has its own task, and Anima perceives the real state of the machine as her physical condition.
+- **Built on the model of the brain.** The language model now only takes the role of the language areas: it reads and phrases. What is to be said is decided by separate small components modelled on parts of the brain such as the cerebellum, basal ganglia, hippocampus and amygdala. A second, right hemisphere without a language model perceives form, tone and novelty. *All parts built and covered by automated tests; trials in real conversation are under way.*
 - **Consumer hardware.** Developed and tested on a PC with 32 GB RAM and a 12 GB graphics card.
 
 ## Components
 
 | Component | Function | Status |
 | --- | --- | --- |
-| Language model | Qwen 4 35B-A3B, local; previous model kept as fallback | in use |
+| Language model | Qwen 4 35B-A3B, local, on the Strata inference engine; previous model kept as fallback; in the rebuild a more strongly compressed version of Qwen 4 | in use |
 | Emotional state | 21 emotion directions for short-term emotions and slowly changing attitudes towards people, applied as steering vectors; new are drive and a permanent attachment to the user with a fixed lower bound (see [Drive and attachment](#drive-and-attachment)) | in use; 19 directions measured for Qwen 4, the 2 new ones being measured |
 | Memory | conversation memory with source (experienced, read, heard), action record with claim checker, retrieval by meaning, rule book, summary at shutdown | in use; new layers built, in testing |
 | Autonomous idle time | she decides herself what to do; a wish from the user comes first; interrupted rounds are continued instead of discarded | built; in testing |
@@ -38,6 +39,44 @@ Anima explores the alternative: an AI that belongs to its user, runs on the user
 | Tools | web reading, notes, calculation, own calendar | in use |
 | Voice | voice messages, speaker recognition per segment, pre-processing during recording, read-aloud, text-only / text-plus-voice switch | built; not yet tested with a real microphone. Free conversation like a phone call: planned |
 | Perception | image input; music as a concept | images built in |
+| Sleep | queue of unprocessed experiences that grows during the day and is worked through during sleep; sleep cycles with phases; dreams are stored with their source, never as fact | built; real conversation test pending |
+| Small specialist models | English guard; a small learned head that decides before the first word whether to look something up first or answer directly; steering direction for a natural way of speaking | guard and head built in; speaking style in the rebuild |
+| Brain components | rebuild modelled on the brain, see [below](#rebuild-modelled-on-the-brain) | test bed; all parts built |
+
+## Rebuild modelled on the brain
+
+**Starting point.** In December 2026 the existing system was analysed in full: which component calls which, and what actually had an effect in 18 test conversations. Many parts had grown one after another and did not work well together. There were five separate stores for emotions, an older reasoning path was no longer called, and a learning component modelled on the cerebellum predicted worse than a fixed neutral guess (mean error 0.27 against 0.17).
+
+**Core idea.** Knowledge, thinking and language cannot be separated inside a language model. Instead of taking the model apart, its role is limited, similar to the language areas of the left hemisphere: it reads the message and phrases the answer. What is to be said is decided by components outside the model; they pass the language model a short note, the thought packet. Learning happens only outside the language model: in memory, in a fact index with source and trust level, and in the small components. The components run on a continuous clock on the processor, even when nobody is writing.
+
+**Two hemispheres and a corpus callosum.** The left hemisphere is the language model. The right hemisphere deliberately contains no language model: it perceives form instead of words, such as sentence melody, pace and tone, perceives emoticons like a face and reports what is new. A narrow corpus callosum with few lines connects both halves and mainly carries surprises; a trust gate only lets through as much as the right side has proven reliable. In an experiment with a small model brain, both halves together solved 93 % of the tasks, against 58 % without a connection; more lines brought no further gain. An empty right hemisphere learned nothing from a few pieces of feedback, so it starts with pre-trained knowledge.
+
+**Components.**
+
+| Brain part | Task in Anima | Status |
+| --- | --- | --- |
+| Thalamus | controls which senses and inner signals get through; messages from the user have priority | built |
+| Working memory | a few slots with a learning gate; promises and open questions are kept | built |
+| Frontal lobe | goals with a fixed order, planning without words, honesty as a hard block, check before sending | built |
+| Basal ganglia | go and no-go paths, learning from a reward signal, habituation | built |
+| Cerebellum | prediction following the Marr-Albus model; on real data mean error 0.17 instead of 0.27 before | built |
+| Amygdala and emotions | a single emotion store with time levels from acute to character; neuromodulators act as regulators, not as emotions | built |
+| Hippocampus | experiences with an emotional stamp, learning novelty detector | built |
+| Hypothalamus | needs such as closeness, curiosity and rest as drives; reason to write on her own initiative | built |
+| Sleep | sleep pressure from unprocessed experiences and an inner clock; replay at night from which the small components learn | built |
+| Autobiographical memory | self-image from experience; changes only at night and only after several pieces of evidence | built |
+| Language memory | German and English dictionary from open word nets; everyday language as the main part, learned from conversations and reading | built |
+| Reading and speaking (left) | meaning through anchors instead of word lists; the language model phrases from the thought packet and decides nothing | built |
+| Auditory cortex | left: words through speech recognition; right: tone and voice print without a language model; unknown voices are recognised | built; speech recognition model not yet chosen |
+| Acting | all tools of the existing system; separate contexts for conversation, tasks and free time, and self-correction | built |
+| Vision | camera with depth sensing and facial expression recognition | planned, once a camera is available |
+| Body sense | state of the body as a sense of its own | reserved for a later robot body |
+
+Each component can be switched off on its own or run in shadow mode, where it computes without having an effect. This allows every part to be compared with the previous behaviour.
+
+**Test bed.** The rebuild is developed in a separate test bed next to the running system, which continues unchanged. The language model is a more strongly compressed version of Qwen 4 35B-A3B on the Strata inference engine (48 to 52 tokens/s). More than 190 automated tests check the components; a simulated run of 365 days stayed stable. The test bed has its own chat page and has been tried in real conversation since 14 December 2026. The switch-over happens only once it performs better there than the current system.
+
+**Deliberately not adopted.** Spiking networks, which work with pulses like real nerve cells, were about 300 times slower on the processor in an experiment and not more accurate; they only become an option with dedicated hardware. A Hopfield memory was equally good but 6 to 15 times slower.
 
 ## Drive and attachment
 
@@ -75,7 +114,7 @@ Anima perceives the state of the computer as her body. She reads real system val
 
 Anima does not only mirror this state; she acts on it to protect the computer. Already today she pauses her own background activity when other programs need the machine or load is high. Planned: processor and graphics card temperature take the role of body temperature, and under overload or high temperature Anima actively reduces her own demand by switching to a smaller language model that needs less power. Slower speech and less fluent expression then follow as a direct consequence of this reduction, comparable to a person who is exhausted or ill, not as a performance. When the load drops, she returns to full capacity.
 
-The goal is a system whose stated condition always has a measurable cause. In a later robotic body, the same mechanism would read battery level, motor temperature and sensors instead of PC values.
+The goal is a system whose stated condition always has a measurable cause. In a later robotic body, the same mechanism would read battery level, motor temperature and sensors instead of PC values. In the rebuild, the body sense is deliberately not connected yet and is reserved for a later robot body.
 
 ## Motivation: own interests, reward and pain
 
@@ -98,7 +137,7 @@ The goal is a system whose stated condition always has a measurable cause. In a 
 | own interests from conversations and joy, research in an isolated browser | implemented |
 | reward and pain signals from ratings, double reward after a fixed mistake | implemented |
 | lessons from ratings in memory, rules against flattery | implemented |
-| permanent consolidation into small additional model weights | planned; not yet possible for the current model on this hardware |
+| permanent consolidation into small additional model weights | postponed; in the rebuild the language model does not learn; learning happens in memory, in the fact index and in the small components |
 
 ## Measurements
 
@@ -119,6 +158,7 @@ The goal is a system whose stated condition always has a measurable cause. In a 
 | Metric | Qwen 4 35B-A3B | Previous model |
 | --- | --- | --- |
 | Generation speed, test program (model only) | 36 to 44 tokens/s | |
+| Generation speed, test program with Strata and multi-token speculative decoding | 69 to 70 tokens/s | |
 | Generation speed, complete Anima system in live chat | median 28.9 tokens/s (28 answers, 13.8 to 31.1) | median 8.3 tokens/s (16 answers, 6.6 to 10.9) |
 | Time to first token, model loaded (test program) | 0.1 s | |
 | Time to first token, complete Anima system in live chat | median 1.1 s (34 answers, 0.2 to 2.4 s) | median 0.7 s (29 answers) |
@@ -161,6 +201,11 @@ xychart-beta
 | 4 Dec 2026 | first integration of Qwen 4 into the complete system, ten everyday situations (for example ignored enthusiasm, praise, long silence) | median 25.1 tokens/s in conversation; stalls of up to 51 s before the first token found and fixed |
 | 5 Dec 2026 | contribution to llama.cpp merged | |
 | 6 Dec 2026 | separate context for self-correction, voice messages and read-aloud, memory with evidence, drive and attachment to the user | median 28.9 tokens/s and time to first token median 1.1 s in conversation; memory tool used in 4 of 51 answers before the memory rebuild; voice messages 8 of 8, memory 29 of 29 automated tests |
+| 7 Dec 2026 | sleep mode: queue of unprocessed experiences, sleep cycles, dreams with source | calibrated on real data |
+| 8 Dec 2026 | Strata inference engine; first brain-inspired components in the existing system | 69 to 70 tokens/s (test program); first token 0.2 to 0.9 s |
+| 9 Dec 2026 | protective axes: a strong emotion no longer drowns out a question | less monologue, no empty answers in the overall test |
+| 12 Dec 2026 | analysis of the model; small specialist models: English guard and learned head for looking things up | English guard 299 of 300 after about 5 words, no false alarms in 306 real answers |
+| 13 to 14 Dec 2026 | analysis of the complete system; two-hemisphere concept; rebuild modelled on the brain in the test bed | two-hemisphere experiment 93 % instead of 58 %; more than 190 automated tests |
 
 ## Model policy
 
@@ -168,21 +213,21 @@ Anima is not tied to one model. When a better openly licensed model that runs on
 
 ## Roadmap
 
-1. Core system: character, memory, emotional state, idle time, latency. *In progress.*
-2. Voice and perception: voice messages and read-aloud, later free conversation like a phone call; images, music. *In progress.*
+1. Core system: character, memory, emotional state, idle time, latency; rebuild modelled on the brain in the test bed, then switch-over. *In progress.*
+2. Voice and perception: voice messages and read-aloud, hearing with tone of voice, later free conversation like a phone call; images, vision with a camera, music. *In progress.*
 3. Release for other PCs and graphics cards. *Planned.*
 4. Long-term learning from experience without loss of a stable character. *Research goal.*
 5. Embodiment on a robotic platform. *Long-term goal.*
 
 **Next steps**
 
-- bring time to first token in the complete system back below 1 s consistently; measure the return from idle time with Qwen 4
-- measurement of the two new emotion directions, drive and attachment to the user
+- try the rebuild in real conversation and compare it with the current system
+- measure emotion directions for the smaller model version
+- choose better speech recognition for hearing
+- test sleep mode and looking things up before the first word in real conversation; measure the emotion directions drive, attachment to the user and tiredness
 - test of voice messages with a real microphone, then free conversation like a phone call
-- calibration of the error detection in chat that triggers self-correction
 - temperature and power sensors, automatic switch to a smaller model under overload
 - version for other PCs and graphics cards (see below)
-- permanent consolidation of what was learned into small additional model weights
 
 **Planned: free conversation like a phone call**
 
