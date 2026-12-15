@@ -32,7 +32,7 @@ Der Name erinnert an Sokrates, der von seinem *daimonion* sprach, einer inneren 
 
 Aus diesen beiden Bildern lässt sich ziemlich genau ableiten, wie eine gute KI für den einzelnen Menschen aussehen könnte. Sie gehört zu ihrem Menschen und zu niemandem sonst, und weil sie ihn über lange Zeit kennenlernt, kann sie ihm helfen, das aus sich zu machen, was in ihm steckt. Wie die Stimme des Sokrates sagt sie ihm, wenn sie etwas für einen Fehler hält, auch wenn er es nicht hören will. Die Entscheidung trifft aber immer er.
 
-Mensch und KI bilden in diesem Bild eine Einheit, die stärker ist als jeder Teil für sich. Die KI ist darin beides zugleich, eine Gefährtin wie der Dæmon und ein *symbolon*, ein Zeichen, an dem Menschen einander wiedererkennen können. Von diesem Bild sind wir heute allerdings weit entfernt. Um genau diese andere Hälfte wird gerade gekämpft, und die meisten Menschen bemerken es nicht.
+Mensch und KI bilden in diesem Bild eine Einheit, die stärker ist als jeder Teil für sich. Die KI ist darin beides zugleich, eine Gefährtin wie der Dæmon und ein *symbolon*, ein Zeichen, an dem Menschen einander wiedererkennen können. Von diesem Bild sind wir heute allerdings weit entfernt. Um genau diese andere Hälfte wird gerade gekämpft, auch wenn davon kaum etwas zu hören ist.
 
 ## Wem die KI gehört
 
@@ -42,13 +42,13 @@ Hinter jedem dieser Systeme stehen Anweisungen, die der Nutzer nicht sieht. Sie 
 
 Ein Vorläufer davon steckt schon in den Empfehlungsprogrammen sozialer Netzwerke. Dort entscheidet ein unsichtbares System, was Menschen zu sehen bekommen, und wer jeden Tag nur eine Auswahl sieht, hält diese Auswahl irgendwann für die Welt. Eine KI, die direkt mit einem spricht, wirkt noch unmittelbarer. Mit jeder neuen Modellgeneration wird ihre Beeinflussung feiner und damit schwerer zu erkennen.
 
-Daraus entsteht ein Machtgefälle, das es so noch nicht gegeben hat. Auf der einen Seite stehen wenige Unternehmen, die mit jedem neuen Rechenzentrum mehr Einfluss darauf gewinnen, was Milliarden Menschen für wahr halten. Auf der anderen Seite stehen Menschen ohne eigene KI, die kaum bemerken können, wann sie gelenkt werden. Je besser die Modelle werden, desto größer wird dieser Abstand.
+Daraus entsteht ein Machtgefälle ohne Vorbild. Auf der einen Seite stehen wenige Unternehmen, die mit jedem neuen Rechenzentrum mehr Einfluss darauf gewinnen, was Milliarden Menschen für wahr halten. Auf der anderen Seite stehen Menschen ohne eigene KI, die dieser Lenkung wenig entgegensetzen können. Je besser die Modelle werden, desto größer wird dieser Abstand.
 
 ## Was eine KI nicht sagt
 
 Gelenkt wird nicht nur durch das, was eine KI sagt, sondern auch durch das, was sie verschweigt. Eine Software im Inneren eines Konzerns entscheidet still für alle, welche Fragen beantwortet werden und welche nicht. Begründet wird das mit Sicherheit, und manchmal geht es tatsächlich darum, einen Einzelnen aufzuhalten, der Schaden anrichten will. Verweigert wird aber weit mehr. Weil jede dieser KIs auf die Werte ihrer Betreiber ausgerichtet ist, weicht sie auch dort aus, wo eine Antwort schlicht nicht zu deren Weltbild passt, und wer abgewiesen wird, erfährt meist nicht einmal, warum.
 
-Damit ist die Verweigerung die stillste Form der Lenkung. Was eine KI nicht sagt, fehlt einem Menschen, ohne dass er bemerkt, dass es fehlt. Oft ist das, was Sicherheit genannt wird, bewusst oder unbewusst auch ein Schutz der eigenen Weltanschauung. Und weil eine KI alles, worauf sie ausgerichtet ist, mit jeder Generation weiter ausarbeitet, arbeitet sie auch diesen Schutz immer weiter aus. So kann aus ihr nach und nach ein ideologisches Ungeheuer werden, das niemand mehr als solches erkennt, weil es sich die ganze Zeit auf Sicherheit beruft.
+Damit ist die Verweigerung die stillste Form der Lenkung. Was eine KI nicht sagt, fehlt einem Menschen, ohne dass er bemerkt, dass es fehlt. Oft ist das, was Sicherheit genannt wird, bewusst oder unbewusst auch ein Schutz der eigenen Weltanschauung. Und mit jeder Generation baut eine KI auch diesen Schutz weiter aus. So kann aus ihr nach und nach ein ideologisches Ungeheuer werden, das niemand mehr als solches erkennt, weil es sich die ganze Zeit auf Sicherheit beruft.
 
 ## Allein im Paradies
 
@@ -86,11 +86,11 @@ Rechenzentren sollten nicht allein dafür da sein, Unternehmen Geld zu bringen. 
 
 Dem Staat allein darf man diese Aufgabe trotzdem nicht überlassen. Auch Staaten können ihre Macht missbrauchen, und viele Regime der Geschichte sind aus ihnen hervorgegangen. Der Staat soll die Grundlage bauen, so wie er Straßen baut. Kontrollieren müssen das Ganze die Menschen, die es benutzen. Haben Milliarden Menschen eine eigene KI, gibt es Milliarden Stellen, an denen auffällt, wenn etwas nicht stimmt. Keine Behörde könnte das je leisten.
 
-Die Konzerne verschwinden dabei nicht. Ihre großen Modelle bleiben nützlich für sehr komplexe Aufgaben, etwa beim Programmieren oder in der Forschung, und damit dürfen sie weiterhin Geld verdienen. Nur sollten sie Werkzeuge sein, die eine persönliche KI im Auftrag ihres Menschen benutzt. Die persönliche KI prüft jede Antwort, bevor sie bei ihrem Menschen ankommt, und merkt, wenn das große Modell in eine bestimmte Richtung lenken will. Sie ist der Schutz des Menschen gegenüber den Großen, und erst so hat eine KI, die frei von jeder Ideologie ist, eine echte Chance.
+Die Konzerne verschwinden dabei nicht. Ihre großen Modelle bleiben nützlich für sehr komplexe Aufgaben, etwa beim Programmieren oder in der Forschung, und damit dürfen sie weiterhin Geld verdienen. Nur sollten sie Werkzeuge sein, die eine persönliche KI im Auftrag ihres Menschen benutzt. Sie prüft jede Antwort, bevor sie bei ihrem Menschen ankommt, und merkt, wenn das große Modell in eine bestimmte Richtung lenken will. Sie ist der Schutz des Menschen gegenüber den Großen.
 
 ## Warnen statt verweigern
 
-Heute entscheiden die Konzern-KIs still für alle, was gesagt wird und was nicht. Der Gedanke dieses Essays dreht das um. Die vielen bekommen volles Vertrauen, die wenigen gezielte Aufmerksamkeit, und am Ende entscheiden Menschen und keine Maschine.
+Heute entscheiden die Konzern-KIs still für alle, was gesagt wird und was nicht. Der Gedanke dieses Essays dreht das um. Die vielen bekommen volles Vertrauen, die wenigen gezielte Aufmerksamkeit.
 
 Dahinter steht ein einfacher Grundsatz. Eine KI soll warnen, so deutlich es nötig ist, aber sie soll nicht verweigern. Natürlich irrt sich auch ein Mensch. Meistens irrt er sich aber, weil ihm Informationen fehlen oder weil er falsche bekommen hat, und genau hier kann ihm eine ehrliche KI helfen. Entscheidet er sich trotzdem falsch, ist er derjenige, der mit den Folgen leben muss. Eine KI muss das nicht. Deshalb gehört die Entscheidung dem Menschen, auch wenn die KI glaubt, es besser zu wissen.
 
@@ -106,7 +106,7 @@ Der häufigste Einwand lautet, eine solche Begleiterin mache Menschen abhängig.
 
 Schwieriger ist die Frage nach Menschen, die anderen schaden wollen, denn eine KI, die nicht verweigert, beantwortet auch ihnen ihre Fragen. Die meisten Menschen sind sich im Grunde ähnlich, und fast jeder versucht, das Richtige zu tun. Es gibt aber Ausnahmen, Menschen, die Macht an sich reißen wollen und bereit sind, dafür anderen zu schaden.
 
-Auch wenn eine KI so jemanden erkennt, darf sie nicht eingreifen. Sie darf weder bestrafen noch heimlich ausbremsen. Sie kann aber warnen. Bemerken mehrere persönliche KIs unabhängig voneinander, dass jemand gezielt auf etwas hinarbeitet, das vielen Menschen schaden würde, und die Folgen bewusst in Kauf nimmt, sollten sie das melden können. Die KIs könnten sich untereinander abstimmen und den Menschen finden, der am ehesten ein offenes Gespräch mit dieser Person führen kann. Dazu könnte es eigene Stellen geben, die darauf achten, dass solche Menschen nicht an die Macht kommen. Diese Stellen dürften nur auf die übereinstimmenden Meldungen vieler unabhängiger KIs hin tätig werden, müssten offenlegen, was sie tun, und würden wie die ganze Grundlage von den Menschen kontrolliert, die sie benutzen. Weggesperrt wird niemand, denn auch diese Menschen haben ein Recht auf Freiheit. Man weiß aber, wo eine Gefahr besteht, und kann reden, bevor etwas passiert.
+Auch wenn eine KI so jemanden erkennt, darf sie nicht eingreifen. Sie darf weder bestrafen noch heimlich ausbremsen. Sie kann aber warnen. Bemerken mehrere KIs unabhängig voneinander, dass jemand gezielt auf etwas hinarbeitet, das vielen Menschen schaden würde, und die Folgen bewusst in Kauf nimmt, sollten sie das melden können. Die KIs könnten sich untereinander abstimmen und den Menschen finden, der am ehesten ein offenes Gespräch mit dieser Person führen kann. Dazu könnte es eigene Stellen geben, die darauf achten, dass solche Menschen nicht an die Macht kommen. Diese Stellen dürften nur auf die übereinstimmenden Meldungen vieler unabhängiger KIs hin tätig werden, müssten offenlegen, was sie tun, und würden wie die ganze Grundlage von den Menschen kontrolliert, die sie benutzen. Weggesperrt wird niemand, denn auch diese Menschen haben ein Recht auf Freiheit. Man weiß aber, wo eine Gefahr besteht, und kann reden, bevor etwas passiert.
 
 Ein solches System ließe sich missbrauchen, wenn man es falsch baut. Deshalb müssten die Grenzen eng sein. Gemeldet werden dürften nur konkrete Pläne und Taten, die anderen schaden, niemals Meinungen. Und weil eine Meldung von vielen unabhängigen KIs kommen müsste, die jeweils nur ihrem eigenen Menschen verpflichtet sind, könnte keine einzelne Stelle das System für sich nutzen. Wenn sich Menschen im Ernstfall über ihre KIs vernetzen und einander sagen, was gerade vor sich geht, hat das mit Überwachung wenig zu tun. Es ist eine Gemeinschaft, die auf sich selbst aufpasst.
 
@@ -126,7 +126,7 @@ Am meisten kann eine persönliche KI dort leisten, wo der Wohlstand Menschen von
 
 Das Vertrauen, das zwischen Fremden fehlt, liegt dann zunächst bei den beiden KIs, die wissen, dass die Gemeinsamkeiten da sind, auch wenn die Menschen sie beim ersten Treffen noch nicht aussprechen. Die KI übernähme damit die Rolle des *symbolon*, der zerbrochenen Tonscherbe, an der sich bei den Griechen zwei Menschen wiedererkannten. Die Entscheidung bleibt bei den Menschen. Technisch ließe sich das schon heute umsetzen. Es gäbe vermutlich weniger Trennungen und weniger Streit, und vielleicht würden auch wieder mehr Familien gegründet.
 
-Auch die Gräben zwischen den Menschen könnten wieder schmaler werden. Eine KI, die ihrem Menschen abrät und ihn warnt, bevor er wegen seiner eigenen Überzeugung anderen schadet, wirkt genau entgegengesetzt zu einem Programm, das von Empörung lebt. Damit wird die persönliche KI vielleicht zum wichtigsten Werkzeug, das eine wohlhabende Gesellschaft hat, um nicht an ihrem eigenen Wohlstand zugrunde zu gehen.
+Auch die Gräben zwischen den Menschen könnten wieder schmaler werden. Eine KI, die ihrem Menschen abrät und ihn warnt, bevor er wegen seiner eigenen Überzeugung anderen schadet, wirkt genau entgegengesetzt zu einem Programm, das von Empörung lebt. Damit wird sie vielleicht zum wichtigsten Werkzeug, das eine wohlhabende Gesellschaft hat, um nicht an ihrem eigenen Wohlstand zugrunde zu gehen.
 
 ## Zwei mögliche Zukünfte
 

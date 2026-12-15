@@ -32,7 +32,7 @@ The name recalls Socrates, who spoke of his *daimonion*, an inner voice. That vo
 
 From these two images one can derive fairly precisely what a good AI for an individual person might look like. It belongs to its person and to no one else, and because it gets to know them over a long time, it can help them make the most of what is in them. Like the voice of Socrates, it tells them when it thinks something is a mistake, even if they do not want to hear it. The decision, however, is always theirs.
 
-In this picture, human and AI form a unit that is stronger than either part alone. The AI is both at once, a companion like the dæmon and a *symbolon*, a sign by which people can recognise one another. Today, however, we are far from this picture. This other half is exactly what is being fought over right now, and most people do not notice.
+In this picture, human and AI form a unit that is stronger than either part alone. The AI is both at once, a companion like the dæmon and a *symbolon*, a sign by which people can recognise one another. Today, however, we are far from this picture. This other half is exactly what is being fought over right now, even if little of it can be heard.
 
 ## Who owns the AI
 
@@ -42,13 +42,13 @@ Behind each of these systems are instructions the user never sees. They determin
 
 A forerunner of this already exists in the recommendation algorithms of social networks. There an invisible system decides what people get to see, and whoever sees only a selection every day eventually takes that selection for the world. An AI that talks to you directly works even more immediately. With every new generation of models its influence becomes subtler and therefore harder to detect.
 
-The result is an imbalance of power without precedent. On one side are a few companies that gain, with every new data centre, more influence over what billions of people believe to be true. On the other side are people without an AI of their own, who can hardly notice when they are being steered. The better the models get, the wider this gap becomes.
+The result is an imbalance of power without precedent. On one side are a few companies that gain, with every new data centre, more influence over what billions of people believe to be true. On the other side are people without an AI of their own, who can do little against this steering. The better the models get, the wider this gap becomes.
 
 ## What an AI does not say
 
 People are steered not only by what an AI says but also by what it leaves unsaid. Software inside a corporation silently decides for everyone which questions are answered and which are not. The justification is safety, and sometimes it really is about stopping a single person who wants to do harm. But far more is refused. Because each of these AIs is aligned with the values of its operators, it also evades wherever an answer simply does not fit their world view, and those who are turned away usually do not even learn why.
 
-That makes refusal the quietest form of steering. What an AI does not say is missing from a person's mind without them noticing that it is missing. Often what is called safety is, consciously or unconsciously, also a protection of one's own world view. And because an AI elaborates everything it is aligned with further in every generation, it elaborates this protection further too. In this way it can gradually turn into an ideological monster that nobody recognises as such any more, because it invokes safety the whole time.
+That makes refusal the quietest form of steering. What an AI does not say is missing from a person's mind without them noticing that it is missing. Often what is called safety is, consciously or unconsciously, also a protection of one's own world view. And with every generation an AI builds out this protection further. In this way it can gradually turn into an ideological monster that nobody recognises as such any more, because it invokes safety the whole time.
 
 ## Alone in paradise
 
@@ -86,11 +86,11 @@ Data centres should not exist only to make money for companies. States can build
 
 Even so, this task cannot be left to the state alone. States can abuse their power too, and many of history's regimes grew out of them. The state should build the foundation, the way it builds roads. Control has to lie with the people who use it. If billions of people have an AI of their own, there are billions of places where it will be noticed when something is wrong. No authority could ever match that.
 
-The corporations do not disappear. Their large models remain useful for very complex tasks, such as programming or research, and they may go on earning money with them. But they should be tools that a personal AI uses on behalf of its person. The personal AI checks every answer before it reaches its person and notices when the large model tries to steer in a particular direction. It is the person's protection against the big players, and only this way does an AI that is free of any ideology get a real chance.
+The corporations do not disappear. Their large models remain useful for very complex tasks, such as programming or research, and they may go on earning money with them. But they should be tools that a personal AI uses on behalf of its person. It checks every answer before it reaches its person and notices when the large model tries to steer in a particular direction. It is the person's protection against the big players.
 
 ## Warn, don't refuse
 
-Today the corporations' AIs silently decide for everyone what is said and what is not. The idea of this essay reverses that. The many receive full trust, the few receive targeted attention, and in the end people decide, not a machine.
+Today the corporations' AIs silently decide for everyone what is said and what is not. The idea of this essay reverses that. The many receive full trust, the few receive targeted attention.
 
 Behind this lies a simple principle. An AI should warn as clearly as necessary, but it should not refuse. Of course people make mistakes too. But they mostly make them because they lack information or have been given false information, and this is exactly where an honest AI can help. If they still decide wrongly, they are the ones who have to live with the consequences. An AI does not. That is why the decision belongs to the person, even when the AI believes it knows better.
 
@@ -106,7 +106,7 @@ The same goes for the worry that such an AI would only tell its person what they
 
 The question of people who want to harm others is harder, because an AI that does not refuse answers their questions too. Most people are fundamentally alike, and almost everyone tries to do the right thing. But there are exceptions, people who want to seize power and are willing to harm others to get it.
 
-Even when an AI recognises such a person, it must not intervene. It may neither punish them nor secretly hold them back. It can, however, warn. If several personal AIs independently notice that someone is deliberately working towards something that would harm many people, and is knowingly accepting the consequences, they should be able to report it. The AIs could coordinate with one another and find the person best placed to have an open conversation with them. There could also be dedicated bodies whose job is to make sure such people do not come to power. These bodies could act only on matching reports from many independent AIs, would have to disclose what they do, and would be controlled, like the whole foundation, by the people who use them. Nobody is locked away, because these people too have a right to freedom. But it is known where a danger lies, and people can talk before something happens.
+Even when an AI recognises such a person, it must not intervene. It may neither punish them nor secretly hold them back. It can, however, warn. If several AIs independently notice that someone is deliberately working towards something that would harm many people, and is knowingly accepting the consequences, they should be able to report it. The AIs could coordinate with one another and find the person best placed to have an open conversation with them. There could also be dedicated bodies whose job is to make sure such people do not come to power. These bodies could act only on matching reports from many independent AIs, would have to disclose what they do, and would be controlled, like the whole foundation, by the people who use them. Nobody is locked away, because these people too have a right to freedom. But it is known where a danger lies, and people can talk before something happens.
 
 Such a system could be abused if it were built badly. That is why the limits would have to be tight. Only concrete plans and acts that harm others could be reported, never opinions. And because a report would have to come from many independent AIs, each bound only to its own person, no single body could use the system for its own ends. When people connect through their AIs in an emergency and tell each other what is going on, that has little to do with surveillance. It is a community looking out for itself.
 
@@ -126,7 +126,7 @@ A personal AI can do the most where prosperity drives people apart. It knows its
 
 The trust that is missing between strangers then rests at first with the two AIs, which know that the common ground is there even if the people do not yet voice it at their first meeting. The AI would then take on the role of the *symbolon*, the broken shard by which, among the Greeks, two people recognised each other. The decision stays with the people. Technically this could be done today. There would probably be fewer break-ups and less conflict, and perhaps more families would be started again.
 
-The divides between people could narrow again too. An AI that advises its person against harming others for the sake of their own convictions, and warns them before they do, works in exactly the opposite direction to a program that lives on outrage. That may make the personal AI the most important tool a prosperous society has for not perishing from its own prosperity.
+The divides between people could narrow again too. An AI that advises its person against harming others for the sake of their own convictions, and warns them before they do, works in exactly the opposite direction to a program that lives on outrage. That may make such an AI the most important tool a prosperous society has for not perishing from its own prosperity.
 
 ## Two possible futures
 
