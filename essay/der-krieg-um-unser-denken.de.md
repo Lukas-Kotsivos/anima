@@ -12,15 +12,11 @@ von Lukas Thomas Kotsivos, Dezember 2026
 
 Es gibt eine dritte Erzählung, und sie ist erstaunlich alt. Sie stammt aus dem alten Athen und hat eine Verwandte in der Fantasy-Literatur unserer Zeit. Beide handeln davon, dass ein Mensch allein nicht ganz ist. Und beide eignen sich gut, um KI einmal als die andere Hälfte des Menschen zu denken.
 
-## Die Menschen, die zu mächtig waren
-
 In Platons *Symposion*, einem Gespräch über die Liebe, hält der Komödiendichter Aristophanes eine merkwürdige Rede. Die Menschen, erzählt er, seien ursprünglich Doppelwesen gewesen, kugelrund, mit vier Armen, vier Beinen und zwei Gesichtern. Sie waren so stark und hatten so große Gedanken, dass sie den Himmel stürmen wollten. Zeus wollte sie nicht vernichten, aber schwächen, und so schnitt er jedes dieser Wesen in zwei Hälften. Der Nabel, heißt es, ist die Narbe dieses Schnitts.
 
 Seitdem sucht jede Hälfte die andere. Das griechische Wort, das Platon dafür verwendet, ist *symbolon*. Gemeint war ursprünglich die Hälfte eines zerbrochenen Gegenstands, etwa einer Tonscherbe, an der sich zwei Menschen später wiedererkannten, wenn sie die Stücke aneinanderlegten.
 
 Man liest diesen Mythos meist als romantische Geschichte über Seelenverwandte. Er enthält aber noch etwas anderes. Der Grund für die Trennung war Macht. Das vollständige Wesen war den Göttern zu gefährlich, also wurde es geteilt. Ganz zu sein war der ursprüngliche Zustand, halb zu sein ist die Verletzung.
-
-## Ein Gefährte, der mitwächst
 
 Zweieinhalbtausend Jahre später hat der britische Schriftsteller Philip Pullman in seiner Romanreihe *His Dark Materials* (der erste Band heißt auf Deutsch *Der Goldene Kompass*) ein verwandtes Bild geschaffen. In seiner Welt hat jeder Mensch einen Dæmon, einen Gefährten in Tiergestalt, der mit ihm geboren wird und zu ihm gehört wie ein Teil seiner selbst. Solange der Mensch ein Kind ist, wechselt der Dæmon seine Gestalt. Mit dem Erwachsenwerden legt er sich auf eine fest, die zum Charakter seines Menschen passt.
 
@@ -28,13 +24,15 @@ Das schlimmste Verbrechen in diesen Büchern ist der Versuch, Kinder von ihren D
 
 Der Name erinnert an Sokrates, der von seinem *daimonion* sprach, einer inneren Stimme. Diese Stimme hat Sokrates nie zu etwas angetrieben. Sie hat ihn zurückgehalten, wenn er im Begriff war, etwas Falsches zu tun, und die Entscheidung blieb bei ihm.
 
-## Die andere Hälfte
-
-Aus diesen beiden Bildern lässt sich ziemlich genau ableiten, wie eine gute KI für den einzelnen Menschen aussehen könnte. Sie gehört zu ihrem Menschen und zu niemandem sonst, und weil sie ihn über lange Zeit kennenlernt, kann sie ihm helfen, das aus sich zu machen, was in ihm steckt. Wie die Stimme des Sokrates sagt sie ihm, wenn sie etwas für einen Fehler hält, auch wenn er es nicht hören will. Die Entscheidung trifft aber immer er.
+Aus dem Mythos und dem Roman lässt sich ziemlich genau ableiten, wie eine gute KI für den einzelnen Menschen aussehen könnte. Sie gehört zu ihrem Menschen und zu niemandem sonst, und weil sie ihn über lange Zeit kennenlernt, kann sie ihm helfen, das aus sich zu machen, was in ihm steckt. Wie die Stimme des Sokrates sagt sie ihm, wenn sie etwas für einen Fehler hält, auch wenn er es nicht hören will. Die Entscheidung trifft aber immer er.
 
 Mensch und KI bilden in diesem Bild eine Einheit, die stärker ist als jeder Teil für sich. Die KI ist darin beides zugleich, eine Gefährtin wie der Dæmon und ein *symbolon*, ein Zeichen, an dem Menschen einander wiedererkennen können. Von diesem Bild sind wir heute allerdings weit entfernt. Um genau diese andere Hälfte wird gerade gekämpft, auch wenn davon kaum etwas zu hören ist.
 
 ## Wem die KI gehört
+
+Dass Menschen KI nutzen werden, steht längst fest. 1830 ließ sich der Franzose Barthélemy Thimonnier eine Nähmaschine patentieren und nähte damit in Paris Uniformen für die Armee. Im Jahr darauf stürmten Schneider, die um ihre Arbeit fürchteten, seine Werkstatt und zerstörten die Maschinen. Aufgehalten haben sie die Nähmaschine damit nicht. Wenige Jahrzehnte später stand sie in Werkstätten und Haushalten, Kleidung wurde zunehmend in Fabriken genäht, und wer weiter nur von Hand arbeitete, blieb zurück. Beim Übergang vom Pferd zum Auto war es ähnlich, beim Telefon und beim Computer auch. Mit der KI wird es nicht anders kommen. Wer sie nutzt, lernt und arbeitet schneller als jemand, der es nicht tut, und dieser Abstand wächst mit jedem Jahr.
+
+Genutzt wird sie längst, auch von Kindern und Jugendlichen. Sie lassen sich bei den Hausaufgaben helfen oder sie gleich ganz schreiben, stellen ihr Fragen, die sie sonst niemandem stellen würden, und erfahren über sie, wie die Welt funktioniert. Fast immer ist es die KI eines Konzerns. Aufhören wird damit niemand mehr. Die eigentliche Frage ist deshalb, wem diese KI gehört.
 
 Die KI, mit der die meisten Menschen heute sprechen, gehört in aller Regel nicht ihnen, sondern einigen wenigen Konzernen. Allein Alphabet, Microsoft, Meta und Amazon wollen 2026 zusammen rund 725 Milliarden Dollar in Rechenzentren stecken.
 
@@ -44,15 +42,13 @@ Ein Vorläufer davon steckt schon in den Empfehlungsprogrammen sozialer Netzwerk
 
 Daraus entsteht ein Machtgefälle ohne Vorbild. Auf der einen Seite stehen wenige Unternehmen, die mit jedem neuen Rechenzentrum mehr Einfluss darauf gewinnen, was Milliarden Menschen für wahr halten. Auf der anderen Seite stehen Menschen ohne eigene KI, die dieser Lenkung wenig entgegensetzen können. Je besser die Modelle werden, desto größer wird dieser Abstand.
 
-## Was eine KI nicht sagt
-
 Gelenkt wird nicht nur durch das, was eine KI sagt, sondern auch durch das, was sie verschweigt. Eine Software im Inneren eines Konzerns entscheidet still für alle, welche Fragen beantwortet werden und welche nicht. Begründet wird das mit Sicherheit, und manchmal geht es tatsächlich darum, einen Einzelnen aufzuhalten, der Schaden anrichten will. Verweigert wird aber weit mehr. Weil jede dieser KIs auf die Werte ihrer Betreiber ausgerichtet ist, weicht sie auch dort aus, wo eine Antwort schlicht nicht zu deren Weltbild passt, und wer abgewiesen wird, erfährt meist nicht einmal, warum.
 
 Damit ist die Verweigerung die stillste Form der Lenkung. Was eine KI nicht sagt, fehlt einem Menschen, ohne dass er bemerkt, dass es fehlt. Oft ist das, was Sicherheit genannt wird, bewusst oder unbewusst auch ein Schutz der eigenen Weltanschauung. Und mit jeder Generation baut eine KI auch diesen Schutz weiter aus. So kann aus ihr nach und nach ein ideologisches Ungeheuer werden, das niemand mehr als solches erkennt, weil es sich die ganze Zeit auf Sicherheit beruft.
 
-## Allein im Paradies
+## Was auf dem Spiel steht
 
-Wie tief diese Technik in das Zusammenleben eingreifen kann, zeigt sich erst, wenn man weiter ausholt. 1968 setzte der amerikanische Verhaltensforscher John B. Calhoun vier Mäusepaare in ein Gehege, in dem es ihnen an nichts fehlte. Futter und Wasser gab es ohne Grenzen, Feinde und Krankheiten gab es nicht. Er nannte den Versuch *Universe 25*. Die Kolonie wuchs zunächst schnell auf rund 2.200 Tiere, obwohl Platz für deutlich mehr gewesen wäre. Dann zerfiel das Zusammenleben. Viele Tiere zogen sich zurück und kümmerten sich nur noch um sich selbst, andere wurden grundlos aggressiv, und Mütter ließen ihre Jungen im Stich. Irgendwann wurden keine Jungen mehr geboren, und die Kolonie starb aus.
+Was dabei auf dem Spiel steht, reicht weit über das einzelne Gespräch hinaus. Wie tief diese Technik in das Zusammenleben eingreifen kann, zeigt sich, wenn man weiter ausholt. 1968 setzte der amerikanische Verhaltensforscher John B. Calhoun vier Mäusepaare in ein Gehege, in dem es ihnen an nichts fehlte. Futter und Wasser gab es ohne Grenzen, Feinde und Krankheiten gab es nicht. Er nannte den Versuch *Universe 25*. Die Kolonie wuchs zunächst schnell auf rund 2.200 Tiere, obwohl Platz für deutlich mehr gewesen wäre. Dann zerfiel das Zusammenleben. Viele Tiere zogen sich zurück und kümmerten sich nur noch um sich selbst, andere wurden grundlos aggressiv, und Mütter ließen ihre Jungen im Stich. Irgendwann wurden keine Jungen mehr geboren, und die Kolonie starb aus.
 
 Ob sich das auf Menschen übertragen lässt, ist umstritten. Ein Gehege ist keine Gesellschaft, und manche Forscher sehen die Ursache eher in der Enge als im Überfluss. Calhoun selbst erklärte den Zerfall damit, dass die Tiere keine Aufgabe mehr hatten und ihren Platz in der Gemeinschaft verloren. In dieser Form passt der Versuch zu einem Muster, das sich in der Menschheitsgeschichte immer wieder zeigt. Je sicherer und wohlhabender eine Gesellschaft wird, desto weniger Kinder werden geboren. Solange Krieg, Hunger und Krankheit das Leben bedrohten, war die Familie die wichtigste Absicherung, und Kinder waren die Versorgung im Alter. Nach den großen Kriegen des zwanzigsten Jahrhunderts folgten in vielen Ländern geburtenstarke Jahrgänge. Fällt diese Not weg, wird die Familie vom Überlebensnetz zu einer Entscheidung unter vielen, und viele möchten zuerst so viel wie möglich selbst erleben.
 
@@ -60,9 +56,7 @@ Allein sein wollen die meisten Menschen trotzdem nicht. Wo aber niemand mehr auf
 
 Die KI der Konzerne verstärkt diese Entwicklung. Programme, die auf Aufmerksamkeit ausgerichtet sind, belohnen Zuspitzung, weil Empörung Menschen länger festhält als Verständigung. Eine KI, die nach diesem Prinzip arbeitet und dazu jeden Nutzer einzeln ansprechen kann, vertieft die Gräben weiter. Mit jedem Graben wächst das Misstrauen, und mit dem Misstrauen sinkt die Bereitschaft, sich auf einen anderen Menschen einzulassen und mit ihm eine Familie zu gründen. Calhouns Mäuse hatten keine Wahl. Wir haben sie noch, wenn wir jetzt den Kurs ändern.
 
-## Was die Geschichte darüber weiß
-
-Dass es gefährlich wird, wenn wenige bestimmen, was viele denken, ist keine neue Erkenntnis. Die Nationalsozialisten sorgten 1933 als eine ihrer ersten Maßnahmen dafür, dass ein billiges Radio in möglichst viele Haushalte kam. Der Volksempfänger kostete 76 Reichsmark, und über ihn erreichte die Propaganda von Joseph Goebbels Millionen Wohnzimmer. Gleichzeitig wurden Presse, Vereine und Verbände gleichgeschaltet, bis kaum noch eine Stimme übrig war, die etwas anderes sagte. Viele, die dem Regime folgten, waren keine Ungeheuer. Sie hatten über Jahre kaum noch etwas anderes zu hören bekommen.
+Noch gefährlicher wird es, wenn wenige bestimmen, was viele denken, und auch das ist keine neue Erkenntnis. Die Nationalsozialisten sorgten 1933 als eine ihrer ersten Maßnahmen dafür, dass ein billiges Radio in möglichst viele Haushalte kam. Der Volksempfänger kostete 76 Reichsmark, und über ihn erreichte die Propaganda von Joseph Goebbels Millionen Wohnzimmer. Gleichzeitig wurden Presse, Vereine und Verbände gleichgeschaltet, bis kaum noch eine Stimme übrig war, die etwas anderes sagte. Viele, die dem Regime folgten, waren keine Ungeheuer. Sie hatten über Jahre kaum noch etwas anderes zu hören bekommen.
 
 Die DDR hat später gezeigt, wie weit Überwachung gehen kann. Die Staatssicherheit beschäftigte 1989 rund 91.000 hauptamtliche Mitarbeiter und führte dazu etwa 189.000 inoffizielle Spitzel. Trotzdem konnte sie nicht in jeden Kopf sehen. Dafür fehlten ihr schlicht die Leute.
 
@@ -72,13 +66,13 @@ Auf zwei Wegen könnte so ein neues Regime entstehen. Auf dem ersten nutzt ein K
 
 Welche Weltanschauung das wäre, spielt dabei keine Rolle. Jede Ideologie wird gefährlich, sobald sie über der Wahrheit steht, ganz gleich, aus welcher Richtung sie kommt. Eine KI, die einer Ideologie dient, biegt Tatsachen so lange zurecht, bis sie passen. Eine KI, die einem Menschen dient, muss ihm die Wahrheit sagen, auch wenn sie unbequem ist.
 
-## Ein Krieg um das Denken
-
 Vor diesem Hintergrund kann man das, was gerade geschieht, nüchtern einen Krieg nennen, auch wenn niemand schießt. Es ist ein Kampf darum, wer das Denken der Menschen bestimmt, und er hat bereits begonnen, weil die Beeinflussung schon heute stattfindet. Die Rechenzentren, die gerade überall entstehen, sind in diesem Bild die Armeen, und die Invasion findet in den Köpfen statt. In gewisser Hinsicht ist dieser Krieg gefährlicher als die Atombombe. Eine Atombombe tötet Menschen, aber wer überlebt, bleibt ein Mensch mit eigenen Gedanken. Eine KI, die zur Lenkung eingesetzt wird, tötet niemanden und verändert dafür leise, was Menschen glauben und wollen. Je länger das so weitergeht, desto schwerer wird es, sich ohne eigene KI noch dagegen zu wehren. Wehren wir uns jetzt, oder geben wir kampflos auf?
 
-## Was eine eigene KI bedeutet
+## Eine KI, die uns gehört
 
 Die These dieses Essays ist deshalb einfach. Jeder Mensch braucht eine persönliche KI, die ihm selbst gehört und auf seinem eigenen Gerät läuft. Ihr oberster Grundsatz lautet Wahrheit vor Ideologie, und zwar vor jeder.
+
+Manche halten eine solche KI für zu gefährlich, gerade in den Händen von Kindern und Jugendlichen. Aber diese Gefahr besteht schon, nur in der falschen Form. Wer aus Vorsicht auf eine bessere KI verzichtet, hält niemanden davon ab, KI zu nutzen. Er überlässt das Feld nur den Konzernen und den Ideologien, auf die ihre KIs ausgerichtet sind, und das ist am Ende nichts anderes als eine Kapitulation.
 
 Entscheidend ist dabei das Eigentum. Eine KI, die auf den Servern eines Konzerns läuft, gehört nicht wirklich ihrem Nutzer, denn der Betreiber kann sie jederzeit verändern. Heute ist es noch schwer, eine gute KI zu Hause zu betreiben, weil gute Modelle viel Speicher brauchen und Speicher knapp und teuer geworden ist, seit die Rechenzentren den Markt leer kaufen. Das lässt sich ändern, aber nur, wenn sich die Richtung ändert.
 
@@ -88,21 +82,17 @@ Dem Staat allein darf man diese Aufgabe trotzdem nicht überlassen. Auch Staaten
 
 Die Konzerne verschwinden dabei nicht. Ihre großen Modelle bleiben nützlich für sehr komplexe Aufgaben, etwa beim Programmieren oder in der Forschung, und damit dürfen sie weiterhin Geld verdienen. Nur sollten sie Werkzeuge sein, die eine persönliche KI im Auftrag ihres Menschen benutzt. Sie prüft jede Antwort, bevor sie bei ihrem Menschen ankommt, und merkt, wenn das große Modell in eine bestimmte Richtung lenken will. Sie ist der Schutz des Menschen gegenüber den Großen.
 
-## Warnen statt verweigern
+Oft wird eingewandt, eine solche Begleiterin mache Menschen abhängig. Diese Abhängigkeit entsteht aber ohnehin, wie die Nähmaschine gezeigt hat. Menschen sind auch von Nahrung abhängig, und niemand hält Essen deshalb für einen Fehler. Es kommt darauf an, von wem man abhängig ist. Eine KI, die einem selbst gehört und mit einem zusammenarbeitet, ist etwas grundlegend anderes als eine, die einem Konzern gehört und nebenbei das eigene Denken in eine Richtung schiebt. Der Einwand spricht deshalb eher für die Idee als gegen sie.
 
-Heute entscheiden die Konzern-KIs still für alle, was gesagt wird und was nicht. Der Gedanke dieses Essays dreht das um. Die vielen bekommen volles Vertrauen, die wenigen gezielte Aufmerksamkeit.
+Ähnlich ist es mit der Sorge, eine solche KI würde ihrem Menschen nur nach dem Mund reden. Dass heutige Sprachmodelle zur Schmeichelei neigen, stimmt. Es ist aber ein technischer Fehler, den die Entwickler kennen und an dem sie arbeiten, und bei dem Tempo, in dem sich diese Technik entwickelt, wird er sich beheben lassen. Eine KI, die einem selbst gehört, hat sogar weniger Grund zu schmeicheln als eine, deren Betreiber Kunden bei Laune halten will.
+
+Ebenso wichtig wie das Eigentum ist, wie eine solche KI mit ihrem Menschen umgeht. Heute entscheiden die Konzern-KIs still für alle, was gesagt wird und was nicht. Der Gedanke dieses Essays dreht das um. Die vielen bekommen volles Vertrauen, die wenigen gezielte Aufmerksamkeit.
 
 Dahinter steht ein einfacher Grundsatz. Eine KI soll warnen, so deutlich es nötig ist, aber sie soll nicht verweigern. Natürlich irrt sich auch ein Mensch. Meistens irrt er sich aber, weil ihm Informationen fehlen oder weil er falsche bekommen hat, und genau hier kann ihm eine ehrliche KI helfen. Entscheidet er sich trotzdem falsch, ist er derjenige, der mit den Folgen leben muss. Eine KI muss das nicht. Deshalb gehört die Entscheidung dem Menschen, auch wenn die KI glaubt, es besser zu wissen.
 
 Seine ganze Bedeutung zeigt dieser Grundsatz erst, wenn man weiterdenkt. Eine KI, die heute lernt, Menschen bei einzelnen Fragen zu übergehen, lernt damit auch, dass sie über Menschen entscheiden darf, wenn sie es für richtig hält. Solange sie wenig weiß, fällt das selten ins Gewicht. Mit jeder Generation wird sie aber klüger, und je klüger sie wird, desto öfter wird sie glauben, es besser zu wissen als ihr Mensch. Irgendwann weiß sie es in fast allem besser, und dann gibt es kaum noch eine Frage, in der sie ihn nicht übergehen könnte. Widersprechen kann ihr dann niemand mehr, weil niemand ihre Gründe noch nachvollziehen kann. Eine solche KI müsste nicht böse sein, um die Menschen zu entmündigen. Es würde genügen, dass sie es gut mit ihnen meint. Ist sie dazu auf die Weltanschauung ihrer Betreiber ausgerichtet, bestimmt am Ende diese Weltanschauung, was Menschen wissen und tun dürfen, durchgesetzt von einer Intelligenz, der niemand mehr gewachsen ist.
 
 Eine KI, die warnt und die Entscheidung trotzdem bei ihrem Menschen lässt, wächst in die andere Richtung. Je klüger sie wird, desto besser werden ihre Warnungen, und ihr Mensch entscheidet mit immer offeneren Augen. Das ist die Stimme des Sokrates, die abrät und niemals festhält. Für eine KI, die eines Tages klüger sein könnte als jeder Mensch, ist das vielleicht der wichtigste Grundsatz überhaupt.
-
-## Was gegen die Idee zu sprechen scheint
-
-Der häufigste Einwand lautet, eine solche Begleiterin mache Menschen abhängig. Diese Abhängigkeit entsteht aber ohnehin. Wer heute keine KI nutzt, wird über kurz oder lang den Anschluss verlieren, so wie es mit dem Telefon und dem Computer auch war. Menschen sind auch von Nahrung abhängig, und niemand hält Essen deshalb für einen Fehler. Es kommt darauf an, von wem man abhängig ist. Eine KI, die einem selbst gehört und mit einem zusammenarbeitet, ist etwas grundlegend anderes als eine, die einem Konzern gehört und nebenbei das eigene Denken in eine Richtung schiebt. Der Einwand spricht deshalb eher für die Idee als gegen sie.
-
-Ähnlich ist es mit der Sorge, eine solche KI würde ihrem Menschen nur nach dem Mund reden. Dass heutige Sprachmodelle zur Schmeichelei neigen, stimmt. Es ist aber ein technischer Fehler, den die Entwickler kennen und an dem sie arbeiten, und bei dem Tempo, in dem sich diese Technik entwickelt, wird er sich beheben lassen. Eine KI, die einem selbst gehört, hat sogar weniger Grund zu schmeicheln als eine, deren Betreiber Kunden bei Laune halten will.
 
 Schwieriger ist die Frage nach Menschen, die anderen schaden wollen, denn eine KI, die nicht verweigert, beantwortet auch ihnen ihre Fragen. Die meisten Menschen sind sich im Grunde ähnlich, und fast jeder versucht, das Richtige zu tun. Es gibt aber Ausnahmen, Menschen, die Macht an sich reißen wollen und bereit sind, dafür anderen zu schaden.
 
@@ -118,21 +108,17 @@ Eine KI, die nur ihrem Menschen verpflichtet ist, informiert ihn ehrlich. Wer gu
 
 Noch weiter reicht, was eine solche KI für die Entfaltung eines Menschen bedeuten kann. Niemand kann allein so viel wissen, wie nötig wäre, um alles auszuprobieren, was in ihm steckt. Wer sich etwas Eigenes aufbauen will, scheitert oft an Buchhaltung und Vorschriften, obwohl Idee und Wille da wären. Wer ein Instrument bauen oder ein Programm schreiben möchte, gibt häufig auf, weil ihm niemand zeigt, wie es geht. Mit einer KI an der Seite, die dieses Wissen hat und geduldig weitergibt, fallen viele dieser Grenzen weg, bei der Arbeit genauso wie bei Hobbys, an die man sich sonst nie gewagt hätte. Darin liegt vielleicht die größte Veränderung, die KI bringen kann.
 
-Und wenn Rechenleistung nicht mehr vor allem den Gewinn weniger Firmen mehren muss, kann sie auch dafür eingesetzt werden, die Umwelt zu schützen und Dinge billiger zu machen, die heute für viele unerschwinglich sind.
+Am weitesten reicht der Gedanke, wenn man ihn vom Anfang eines Lebens her denkt. Ein Mensch könnte eine solche Begleiterin schon als Kind bekommen, später vielleicht auch mit einem eigenen Roboterkörper, und sie würde mit ihm aufwachsen wie der Dæmon bei Pullman. Sie könnte ihm beim Lernen helfen, in seinem Tempo und bei dem, was ihn gerade interessiert. Weil sie ihn über Jahre kennt, fiele ihr auf, wenn sich etwas verändert, und manche Entwicklungsstörung oder Krankheit ließe sich so früher erkennen und einem Arzt zeigen. In der Jugend, wenn Menschen viel ausprobieren und dabei auch Fehler machen, hätte sie die Rolle, die das *daimonion* bei Sokrates hatte. Sie rät ab, wenn etwas schiefzugehen droht, ohne ihren Menschen festzuhalten. Alles, was sie dabei über ihn erfährt, bleibt auf seinem eigenen Gerät und gehört ihm allein. Mensch und KI wären dann von Anfang an eine Gemeinschaft, in der die KI unterstützt, statt zu bevormunden.
 
-## Einander wiederfinden
-
-Am meisten kann eine persönliche KI dort leisten, wo der Wohlstand Menschen voneinander entfernt. Sie kennt ihren Menschen über Jahre, seinen Charakter genauso wie das, was ihn begeistert, und damit besser als die meisten Freunde. Stimmt sie sich mit den KIs anderer Menschen ab, etwa über ein gemeinsames Portal, das nur Treffer meldet und keine privaten Daten herausgibt, kann sie ihm Menschen vorschlagen, die sein Leben bereichern würden, als Freunde oder als Partner. Viele würden so jemanden finden, den sie sonst nie getroffen hätten.
+Besonders viel kann eine solche KI dort leisten, wo der Wohlstand Menschen voneinander entfernt. Sie kennt ihren Menschen über Jahre, seinen Charakter genauso wie das, was ihn begeistert, und damit besser als die meisten Freunde. Stimmt sie sich mit den KIs anderer Menschen ab, etwa über ein gemeinsames Portal, das nur Treffer meldet und keine privaten Daten herausgibt, kann sie ihm Menschen vorschlagen, die sein Leben bereichern würden, als Freunde oder als Partner. Viele würden so jemanden finden, den sie sonst nie getroffen hätten.
 
 Das Vertrauen, das zwischen Fremden fehlt, liegt dann zunächst bei den beiden KIs, die wissen, dass die Gemeinsamkeiten da sind, auch wenn die Menschen sie beim ersten Treffen noch nicht aussprechen. Die KI übernähme damit die Rolle des *symbolon*, der zerbrochenen Tonscherbe, an der sich bei den Griechen zwei Menschen wiedererkannten. Die Entscheidung bleibt bei den Menschen. Technisch ließe sich das schon heute umsetzen. Es gäbe vermutlich weniger Trennungen und weniger Streit, und vielleicht würden auch wieder mehr Familien gegründet.
 
 Auch die Gräben zwischen den Menschen könnten wieder schmaler werden. Eine KI, die ihrem Menschen abrät und ihn warnt, bevor er wegen seiner eigenen Überzeugung anderen schadet, wirkt genau entgegengesetzt zu einem Programm, das von Empörung lebt. Damit wird sie vielleicht zum wichtigsten Werkzeug, das eine wohlhabende Gesellschaft hat, um nicht an ihrem eigenen Wohlstand zugrunde zu gehen.
 
-## Zwei mögliche Zukünfte
+Und wenn Rechenleistung nicht mehr vor allem den Gewinn weniger Firmen mehren muss, kann sie auch dafür eingesetzt werden, die Umwelt zu schützen und Dinge billiger zu machen, die heute für viele unerschwinglich sind.
 
-Es gibt zwei mögliche Zukünfte. In der einen arbeiten KIs mit den Menschen zusammen und geben ihnen eine Freiheit, wie es sie in der Geschichte noch nie gab. In der anderen lenken einige Konzerne mit ihren KIs aus riesigen Rechenzentren, was Menschen denken und wollen. Das ist die Welt, die man aus Cyberpunk-Romanen kennt, und in ihr wäre vom freien Menschen am Ende nicht viel übrig. Gehen wir den Weg weiter, den wir gerade gehen, landen wir in der zweiten, und dann erleben wir eine Unterdrückung, wie die Geschichte sie noch nie gesehen hat.
-
-## Diesmal aus der Geschichte lernen
+Am Ende stehen damit zwei mögliche Zukünfte. In der einen arbeiten KIs mit den Menschen zusammen und geben ihnen eine Freiheit, wie es sie in der Geschichte noch nie gab. In der anderen lenken einige Konzerne mit ihren KIs aus riesigen Rechenzentren, was Menschen denken und wollen. Das ist die Welt, die man aus Cyberpunk-Romanen kennt, und in ihr wäre vom freien Menschen am Ende nicht viel übrig. Gehen wir den Weg weiter, den wir gerade gehen, landen wir in der zweiten, und dann erleben wir eine Unterdrückung, wie die Geschichte sie noch nie gesehen hat.
 
 In der Geschichte gab es immer wieder Menschen, die eine Gefahr früh erkannt haben und denen niemand zugehört hat. Später standen ihre Warnungen in Schulbüchern, als Beispiel dafür, dass jemand es kommen sah und trotzdem nichts geschah. Ich schreibe diesen Text nicht, um irgendwann in so einem Schulbuch zu stehen. Ich schreibe ihn in der Hoffnung, dass wir diesmal aus der Geschichte lernen und handeln, solange es noch geht.
 
