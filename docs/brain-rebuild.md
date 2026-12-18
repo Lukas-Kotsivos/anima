@@ -19,7 +19,7 @@
 | Cerebellum | prediction following the Marr-Albus model; on real data mean error 0.17 instead of 0.27 before | built |
 | Amygdala and emotions | a single emotion store with time levels from acute to character; neuromodulators act as regulators, not as emotions | built |
 | Hippocampus | experiences with an emotional stamp, learning novelty detector | built |
-| Hypothalamus | needs such as closeness, curiosity and rest as drives; reason to write on her own initiative | built |
+| Hypothalamus | needs such as closeness, curiosity and rest as drives; reason to write on Anima's own initiative | built |
 | Sleep | sleep pressure from unprocessed experiences and an inner clock; replay at night from which the small components learn | built |
 | Autobiographical memory | self-image from experience; changes only at night and only after several pieces of evidence | built |
 | Language memory | German and English dictionary from open word nets; everyday language as the main part, learned from conversations and reading | built |

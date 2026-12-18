@@ -21,7 +21,7 @@
 | Hipocampo | vivencias con sello emocional, detector de novedad que aprende | construido |
 | Hipotálamo | necesidades como cercanía, curiosidad y descanso como impulso; motivo para escribir por iniciativa propia | construido |
 | Sueño | presión de sueño a partir de vivencias sin procesar y un reloj interno; repetición nocturna de la que aprenden los pequeños componentes | construido |
-| Memoria autobiográfica | imagen de sí misma a partir de lo vivido; solo cambia de noche y tras varias pruebas | construido |
+| Memoria autobiográfica | autoimagen a partir de lo vivido; solo cambia de noche y tras varias pruebas | construido |
 | Memoria del lenguaje | diccionario alemán e inglés a partir de redes léxicas abiertas; el lenguaje coloquial como parte principal, aprendido de conversaciones y lecturas | construido |
 | Leer y hablar (izquierda) | significado mediante anclas en lugar de listas de palabras; el modelo de lenguaje formula a partir del paquete de pensamiento y no decide nada | construido |
 | Corteza auditiva | izquierda: palabras mediante reconocimiento de voz; derecha: tono y huella de voz sin modelo de lenguaje; se reconocen voces ajenas | construido; la audición procede del proyecto hermano [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing), conexión pendiente |

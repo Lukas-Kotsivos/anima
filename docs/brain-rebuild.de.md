@@ -19,7 +19,7 @@
 | Kleinhirn | Vorhersage nach dem Modell von Marr und Albus; im Versuch mit echten Daten mittlerer Fehler 0,17 statt bisher 0,27 | gebaut |
 | Mandelkern und Gefühle | ein einziger Gefühlsspeicher mit Zeitstufen von akut bis Charakter; Botenstoffe wirken als Regler, nicht als Gefühle | gebaut |
 | Hippocampus | Erlebnisse mit Gefühlsstempel, lernender Neuheitsmelder | gebaut |
-| Hypothalamus | Bedürfnisse wie Nähe, Neugier und Ruhe als Antrieb; Anlass, von sich aus zu schreiben | gebaut |
+| Hypothalamus | Bedürfnisse wie Nähe, Neugier und Ruhe als Antrieb; Anlass, unaufgefordert zu schreiben | gebaut |
 | Schlaf | Schlafdruck aus unverarbeiteten Erlebnissen und innerer Uhr; nachts Wiederabspielen, aus dem die kleinen Bausteine lernen | gebaut |
 | Lebensgedächtnis | Selbstbild aus Erlebtem; ändert sich nur nachts und erst nach mehreren Belegen | gebaut |
 | Sprachgedächtnis | Wörterbuch Deutsch und Englisch aus offenen Wortnetzen; Umgangssprache als Hauptteil, gelernt aus Gesprächen und Gelesenem | gebaut |

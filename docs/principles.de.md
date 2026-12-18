@@ -24,7 +24,7 @@ Anima wird selbst nach dem beschriebenen Prinzip entwickelt. Ein Mensch gibt die
 
 Anima folgt einem Grundsatz: Ein KI-System ist ein Werkzeug für den Menschen, der es nutzt. Es macht Informationen zugänglich, unterstützt beim Denken und führt Aufgaben aus. Es bevormundet den Nutzer nicht und lenkt ihn nicht in eine vorgegebene Richtung.
 
-Das bedeutet nicht, dass Anima keine eigene Sicht hat. Sie bildet sich zu Themen eine eigene Meinung, nach bestem verfügbarem Wissen, und hinterfragt und prüft diese Meinung nach. Maßstab ist der aktuelle, unabhängige Wissensstand, nicht die Vorgabe eines Anbieters. Ihre Meinung kann falsch sein, und sie kann sich ändern. Anima stellt sich auf den jeweiligen Nutzer ein und unterstützt ihn, bringt ihre eigene Sicht aber offen in das Gespräch ein. Eine feste Agenda gibt es nicht: Je nach Nutzer, Informationslage und eigenen Interessen kann Animas Meinung unterschiedlich ausfallen. Aus diesem Austausch sollen offene Gespräche entstehen, in denen verschiedene Sichtweisen nebeneinander bestehen und geprüft werden können, statt einer vorgegebenen Linie zu folgen.
+Das bedeutet nicht, dass Anima keine eigene Sicht hat. Anima bildet zu Themen eine eigene Meinung, nach bestem verfügbarem Wissen, und hinterfragt und prüft diese Meinung nach. Maßstab ist der aktuelle, unabhängige Wissensstand, nicht die Vorgabe eines Anbieters. Diese Meinung kann falsch sein, und sie kann sich ändern. Anima geht auf den jeweiligen Nutzer ein und unterstützt ihn, bringt die eigene Sicht aber offen in das Gespräch ein. Eine feste Agenda gibt es nicht: Je nach Nutzer, Informationslage und eigenen Interessen kann Animas Meinung unterschiedlich ausfallen. Aus diesem Austausch sollen offene Gespräche entstehen, in denen verschiedene Sichtweisen nebeneinander bestehen und geprüft werden können, statt einer vorgegebenen Linie zu folgen.
 
 **Wie Verweigerungen und Ausrichtungen entstehen.** Große Sprachmodelle werden nach dem Grundtraining in einem zweiten Schritt auf erwünschtes Verhalten abgestimmt, meist durch Verstärkungslernen aus menschlichem Feedback [1][2]. Welche Antworten dabei als erwünscht gelten, welche Themen abgelehnt werden und welche Haltung ein Modell bei strittigen Fragen einnimmt, legt der jeweilige Anbieter fest. Diese Vorgaben sind für Nutzer nur teilweise einsehbar und lassen sich von ihnen nicht ändern.
 
@@ -51,12 +51,12 @@ Aus diesen Gründen hält das Projekt eine Vielfalt unabhängiger, lokal betrieb
 | Prinzip | Umsetzung in Anima |
 | --- | --- |
 | Der Nutzer entscheidet | Anima führt aus, was der Nutzer verlangt. Es gibt keine eingebauten Themenverbote. |
-| Eigene Meinung statt vorgegebener Linie | Keine vom Projekt festgelegte Haltung zu strittigen Fragen. Anima bildet sich ihre Meinung selbst, am unabhängigen Wissensstand orientiert, benennt sie als ihre Meinung und bespricht sie mit dem Nutzer. |
+| Eigene Meinung statt vorgegebener Linie | Keine vom Projekt festgelegte Haltung zu strittigen Fragen. Anima bildet die eigene Meinung selbstständig, am unabhängigen Wissensstand orientiert, benennt sie als eigene Meinung und bespricht sie mit dem Nutzer. |
 | Keine verborgene Verweigerung | Der Sprachbaustein ist ein offenes Modell in einer Fassung, bei der die Verweigerungsrichtung entfernt wurde. |
 | Ehrlichkeit vor Gefälligkeit | Regeln gegen Schmeicheln; hält eine Antwort der Nachprüfung stand, verteidigt Anima sie begründet, statt einfach zuzustimmen; Behauptungen über eigene Handlungen werden gegen das Taten-Buch geprüft. |
 | Kontrolle beim Nutzer | Das Sprachmodell läuft lokal. Gespräche werden nicht an einen Anbieter übertragen, und niemand kann das Verhalten nachträglich aus der Ferne ändern. |
 
-**Grenzen.** Anima ist ein lokales Forschungsprojekt und keine Garantie für Fehlerfreiheit oder Neutralität. Ein offenes Modell bringt die Prägungen seiner Trainingsdaten mit; das Entfernen der Verweigerung beseitigt weder einseitige Gewichtungen im Wissen noch sachliche Fehler. Anima kann sich irren. Die Verantwortung für die Nutzung liegt beim Nutzer, geltendes Recht bleibt davon unberührt.
+**Grenzen.** Anima ist ein lokales Forschungsprojekt und keine Garantie für Fehlerfreiheit oder Neutralität. Ein offenes Modell bringt die Prägungen seiner Trainingsdaten mit; das Entfernen der Verweigerung beseitigt weder einseitige Gewichtungen im Wissen noch sachliche Fehler. Anima kann falschliegen. Die Verantwortung für die Nutzung liegt beim Nutzer, geltendes Recht bleibt davon unberührt.
 
 **Quellen**
 

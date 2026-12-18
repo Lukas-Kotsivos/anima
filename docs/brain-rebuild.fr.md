@@ -19,7 +19,7 @@
 | Cervelet | prédiction selon le modèle de Marr et Albus ; sur données réelles, erreur moyenne 0,17 au lieu de 0,27 auparavant | construit |
 | Amygdale et émotions | une seule mémoire émotionnelle avec des niveaux temporels de l'aigu au caractère ; les neuromodulateurs agissent comme régulateurs, pas comme émotions | construit |
 | Hippocampe | vécus avec un tampon émotionnel, détecteur de nouveauté qui apprend | construit |
-| Hypothalamus | besoins comme la proximité, la curiosité et le repos comme moteurs ; raison d'écrire de sa propre initiative | construit |
+| Hypothalamus | besoins comme la proximité, la curiosité et le repos comme moteurs ; raison d'écrire spontanément | construit |
 | Sommeil | pression de sommeil issue des vécus non traités et d'une horloge interne ; rejeu nocturne dont apprennent les petits composants | construit |
 | Mémoire autobiographique | image de soi issue du vécu ; ne change que la nuit et seulement après plusieurs preuves | construit |
 | Mémoire du langage | dictionnaire allemand et anglais issu de réseaux lexicaux ouverts ; la langue familière comme partie principale, apprise des conversations et des lectures | construit |

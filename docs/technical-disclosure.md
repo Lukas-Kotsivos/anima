@@ -1,9 +1,9 @@
 # Technical disclosure: a brain-modelled modular architecture for an artificial companion ("Anima")
 
 **Version 1.0, published 18 December 2026**
-**Author:** eltkeyyy (owner of github.com/eltkeyyy)
+**Author:** Lukas-Kotsivos (owner of github.com/Lukas-Kotsivos)
 **Licence:** CC BY-NC-SA 4.0 (this text and its figures). Program code in related repositories: PolyForm Noncommercial 1.0.0.
-**Related public repositories:** https://github.com/eltkeyyy/anima (documentation, public since 5 December 2026), https://github.com/eltkeyyy/true-hearing (auditory pathway, code, public since 15 December 2026).
+**Related public repositories:** https://github.com/Lukas-Kotsivos/anima (documentation, public since 5 December 2026), https://github.com/Lukas-Kotsivos/true-hearing (auditory pathway, code, public since 15 December 2026).
 
 **Purpose of this document.** This is a technical disclosure. It describes the architecture in enough detail that a person skilled in software engineering and computational neuroscience can build it, and it is published deliberately so that the described methods, systems and their variants are part of the public state of the art from the date above. It makes no claims of patent rights.
 
@@ -257,5 +257,5 @@ The following variants are expressly included in this disclosure:
 
 - [disclosure/brain-network-modules.txt](disclosure/brain-network-modules.txt): complete network description (English), every module with biological model, function, links, timing and literature source.
 - Figures: [disclosure/fig1-hemispheres.png](disclosure/fig1-hemispheres.png), [disclosure/fig2-module-and-link.png](disclosure/fig2-module-and-link.png), [disclosure/fig3-auditory-pathway.png](disclosure/fig3-auditory-pathway.png), [disclosure/fig4-emotion-and-thinking.png](disclosure/fig4-emotion-and-thinking.png).
-- Source code of the auditory pathway: https://github.com/eltkeyyy/true-hearing
+- Source code of the auditory pathway: https://github.com/Lukas-Kotsivos/true-hearing
 - Selected literature underlying the module models (full list per module in the annex): Kandel et al. 2021; Purves et al. 2018; Hickok and Poeppel 2007; Belin et al. 2000; Giraud and Poeppel 2012; Borg and Zakrisson 1975; Greenwood 1990; von Békésy 1960; Ringo et al. 1994; Tamminen et al. 2010; Fedorenko et al. 2024; Zatorre et al. 2002; Poeppel 2003; LeDoux 1996; Litovsky et al. 1999; Marslen-Wilson 1987; Craig 2009; Schultz et al. 1997; Mink 1996; Nambu et al. 2002; Stivers et al. 2009; Rasch and Born 2013; Hofer and Frahm 2006; Turner et al. 2023; Zou et al. 2023.
