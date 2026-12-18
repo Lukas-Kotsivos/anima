@@ -66,7 +66,7 @@ La página principal ofrece una visión general. Los detalles están en páginas
 | [Mediciones](docs/measurements.es.md) | sistema de prueba, resultados con método, direcciones emocionales, historial, política de modelos |
 | [Hoja de ruta](docs/roadmap.es.md) | etapas, próximos pasos, funciones planificadas |
 | [Concepto, principios y visión](docs/principles.es.md) | Homo symnoeticus, la IA como herramienta de las personas, un acompañante personal para cada persona |
-| [Divulgación técnica](docs/technical-disclosure.md) | descripción completa de la arquitectura publicada como estado de la técnica (inglés), con figuras y la red completa de módulos |
+| [Divulgación técnica](docs/technical-disclosure.md) | descripción completa de la arquitectura publicada como estado de la técnica (inglés), con figuras y la red completa de módulos; archivada en Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
 | [Registro de progreso](PROGRESS.es.md) | trabajo actual, problemas y soluciones con fecha; [entradas anteriores](docs/progress-archive.es.md) |
 
 ## Contribuciones

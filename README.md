@@ -66,7 +66,7 @@ The front page gives an overview. Details are on separate pages so that this pag
 | [Measurements](docs/measurements.md) | test system, results with method, emotion directions, development history, model policy |
 | [Roadmap](docs/roadmap.md) | stages, next steps, planned features |
 | [Concept, principles and vision](docs/principles.md) | Homo symnoeticus, AI as a tool for people, a personal companion for everyone |
-| [Technical disclosure](docs/technical-disclosure.md) | full architecture description published as prior art (English), with figures and the complete module network |
+| [Technical disclosure](docs/technical-disclosure.md) | full architecture description published as prior art (English), with figures and the complete module network; archived on Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
 | [Progress log](PROGRESS.md) | current work, problems and solutions with dates; [earlier entries](docs/progress-archive.md) |
 
 ## Contributions

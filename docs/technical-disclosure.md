@@ -3,6 +3,7 @@
 **Version 1.0, published 18 December 2026**
 **Author:** Lukas-Kotsivos (owner of github.com/Lukas-Kotsivos)
 **Licence:** CC BY-NC-SA 4.0 (this text and its figures). Program code in related repositories: PolyForm Noncommercial 1.0.0.
+**Archived version (v1.0, 18 December 2026):** Zenodo, DOI [10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) (all versions: [10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 **Related public repositories:** https://github.com/Lukas-Kotsivos/anima (documentation, public since 5 December 2026), https://github.com/Lukas-Kotsivos/true-hearing (auditory pathway, code, public since 15 December 2026).
 
 **Purpose of this document.** This is a technical disclosure. It describes the architecture in enough detail that a person skilled in software engineering and computational neuroscience can build it, and it is published deliberately so that the described methods, systems and their variants are part of the public state of the art from the date above. It makes no claims of patent rights.

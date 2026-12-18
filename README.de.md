@@ -66,7 +66,7 @@ Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, da
 | [Messwerte](docs/measurements.de.md) | Testsystem, Ergebnisse mit Messweise, Gefühlsrichtungen, Verlauf, Modellwahl |
 | [Fahrplan](docs/roadmap.de.md) | Stufen, nächste Schritte, geplante Funktionen |
 | [Konzept, Grundgedanken und Vision](docs/principles.de.md) | Homo symnoeticus, KI als Werkzeug des Menschen, ein persönlicher Begleiter für jeden Menschen |
-| [Technische Offenlegung](docs/technical-disclosure.md) | vollständige Beschreibung des Aufbaus, veröffentlicht als Stand der Technik (Englisch), mit Bildern und dem ganzen Bausteinnetz |
+| [Technische Offenlegung](docs/technical-disclosure.md) | vollständige Beschreibung des Aufbaus, veröffentlicht als Stand der Technik (Englisch), mit Bildern und dem ganzen Bausteinnetz; archiviert bei Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
 | [Arbeitsstand](PROGRESS.de.md) | aktuelle Arbeit, Probleme und Lösungen mit Datum; [ältere Einträge](docs/progress-archive.de.md) |
 
 ## Beiträge
