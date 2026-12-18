@@ -6,9 +6,23 @@
 
 Trabajo actual, problemas encontrados y cómo se resolvieron: [Registro de progreso](PROGRESS.es.md)
 
-Anima es un proyecto de investigación independiente sobre un personaje de IA persistente que funciona por completo en un único PC doméstico. Un modelo de lenguaje abierto se encarga del lenguaje. La memoria, el estado emocional, el comportamiento autónomo y la voz son componentes propios desarrollados a su alrededor. No necesita servicios en la nube. Desde mediados de diciembre de 2026, Anima se reconstruye paso a paso según el modelo del cerebro humano, en un banco de pruebas propio junto al sistema en funcionamiento (ver [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro)).
+Anima es un compañero personal para toda la vida: una IA que pertenece al usuario, funciona en su propio ordenador, ayuda a reconocer la manipulación y advierte en lugar de negarse. La decisión siempre la toma la persona. Anima se construye según el modelo del cerebro humano, zona por zona: percibir, sentir, recordar, sopesar y decidir ocurren en componentes propios, cada uno un cálculo inspirado en una parte concreta del cerebro. Un modelo de lenguaje solo asume el papel del área del lenguaje. No necesita servicios en la nube. La reconstrucción se realiza en un banco de pruebas propio junto al sistema en funcionamiento (ver [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro)).
+
+**Sitio web:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), con el mapa en vivo de la red cerebral, en inglés y alemán.
 
 El proyecto lo lleva a cabo un investigador independiente y se financia de forma privada. Detrás no hay ninguna empresa ni institución.
+
+## Red cerebral
+
+Cada parte del cerebro ya tiene su lugar en Anima. El mapa interactivo del [sitio web](https://lukas-kotsivos.github.io) muestra todos los componentes y conexiones y cuáles están construidos.
+
+*Estado a 18 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
+
+- **574 componentes**, 95 de ellos construidos. Las partes que existen a ambos lados del cerebro cuentan una vez por hemisferio; contando las partes del cerebro usadas como modelo, son 403.
+- **3.313 conexiones**, 235 de ellas construidas. 42 de estas son provisionales: hoy están cableadas de otra forma que en el cerebro y se sustituirán.
+- Todo lo demás está **preparado** como estructura: cada componente y cada conexión tiene su lugar, pero por ahora solo devuelve un valor de reposo.
+- **Dos hemisferios.** El modelo de lenguaje está solo a la izquierda. El hemisferio derecho no es un modelo de lenguaje a propósito; se ocupa del tono, la voz, la melodía y más adelante de los rostros.
+- Basado en 818 estudios y libros de texto; casi cada conexión del mapa indica su fuente. La arquitectura completa está publicada como estado de la técnica en la [divulgación técnica](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
 
 ## Por qué Anima
 
@@ -26,7 +40,7 @@ Anima explora la alternativa: una IA que pertenece al usuario, funciona en su pr
 - **Memoria con pruebas.** El programa lleva un registro de acciones: cada acción, como un archivo guardado, una página leída o una nota creada, se anota automáticamente con su hora, nunca por la propia Anima. Si en la conversación afirma haber hecho algo, un verificador en el procesador compara la afirmación con ese registro. Si falta la prueba, llega un aviso antes del siguiente mensaje y se corrige la afirmación. El diario, las notas, las acciones y las lecciones confirmadas se buscan por significado, no solo por palabras iguales. Las reglas derivadas de críticas confirmadas quedan en un libro de reglas permanente, cada mensaje lleva la hora ya calculada y al apagar se escribe un resumen para el siguiente arranque. *Implementado; aún sin probar en una conversación real.*
 - **Mensajes de voz y lectura en voz alta.** Hablar funciona como un mensaje de voz: grabar, detener, enviar. La grabación se divide en segmentos mientras aún está en curso; cada segmento recibe su hablante (huella de voz, varias personas por mensaje) y su texto, y el resultado parcial ya lo procesa el modelo de lenguaje por adelantado. Anima responde solo con texto, con un botón de reproducción en cada mensaje, o con texto y voz, frase a frase mientras todavía escribe. Reconocimiento y síntesis funcionan en el procesador; la GPU queda para el modelo de lenguaje. La conversación libre como una llamada telefónica está prevista para más adelante. El texto reconocido aparece ya durante la grabación en el campo de entrada; el usuario lo revisa y lo envía él mismo.
 - **El ordenador como cuerpo.** Cada pieza del PC tiene su propia tarea, y Anima percibe el estado real de la máquina como condición física.
-- **Construcción según el modelo del cerebro.** El modelo de lenguaje asume ya solo el papel de las áreas del lenguaje: lee y formula. Qué se va a decir lo deciden pequeños componentes propios inspirados en partes del cerebro como el cerebelo, los ganglios basales, el hipocampo y la amígdala. Un segundo hemisferio, el derecho, sin modelo de lenguaje, percibe la forma, el tono y lo nuevo. *Todas las partes construidas y cubiertas por pruebas automáticas; las pruebas en conversación real están en curso.*
+- **Construcción según el modelo del cerebro.** El modelo de lenguaje asume solo el papel de las áreas del lenguaje: lee y formula. Qué se va a decir lo deciden componentes propios inspirados en partes del cerebro como el cerebelo, los ganglios basales, el hipocampo y la amígdala. Un hemisferio derecho sin modelo de lenguaje percibe el tono, la voz y la melodía. *95 de 574 componentes construidos y cubiertos por pruebas automáticas, el resto preparado como estructura; ver [Red cerebral](#red-cerebral).*
 - **Hardware doméstico.** Desarrollado y probado en un PC con 32 GB de RAM y una tarjeta gráfica de 12 GB.
 
 ## Resultados actuales
@@ -53,7 +67,7 @@ Anima explora la alternativa: una IA que pertenece al usuario, funciona en su pr
 | Percepción | entrada de imágenes; música como concepto | imágenes integradas |
 | Sueño | cola de vivencias sin procesar que crece durante el día y se procesa durante el sueño; ciclos de sueño con fases; los sueños se guardan con su origen, nunca como hechos | construido; prueba en conversación real pendiente |
 | Pequeños modelos especializados | guardián del inglés; pequeño cabezal aprendido que decide antes de la primera palabra si consultar primero o responder directamente; dirección para una forma de hablar natural | guardián y cabezal integrados; forma de hablar en la reconstrucción |
-| Componentes cerebrales | reconstrucción según el modelo del cerebro, ver [más abajo](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro) | banco de pruebas; todas las partes construidas |
+| Componentes cerebrales | reconstrucción según el modelo del cerebro, ver [más abajo](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro) | banco de pruebas; 95 de 574 componentes construidos, el resto preparado como estructura |
 
 ## Documentación
 

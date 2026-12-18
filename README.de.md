@@ -6,9 +6,23 @@
 
 Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitsstand](PROGRESS.de.md)
 
-Anima ist ein unabhängiges Forschungsprojekt zu einer dauerhaften KI-Persönlichkeit, die vollständig auf einem einzelnen Heim-PC läuft. Ein offenes Sprachmodell übernimmt die Sprache. Gedächtnis, Gefühlszustand, eigenständiges Verhalten und Stimme sind eigene Bausteine, die darum herum entwickelt werden. Cloud-Dienste werden nicht benötigt. Seit Mitte Dezember 2026 wird Anima schrittweise nach dem Vorbild des menschlichen Gehirns neu aufgebaut, in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)).
+Anima ist ein persönlicher, lebenslanger Begleiter: eine KI, die dem Nutzer gehört, auf dessen eigenem Rechner läuft, hilft, Manipulation zu erkennen, und warnt, statt zu verweigern. Die Entscheidung trifft immer der Mensch. Aufgebaut wird Anima nach dem Vorbild des menschlichen Gehirns, Zone für Zone: Wahrnehmen, Fühlen, Erinnern, Abwägen und Entscheiden geschehen in eigenen Bausteinen, jeder ein Rechenschritt nach dem Vorbild eines bestimmten Hirnteils. Ein Sprachmodell übernimmt darin nur die Rolle des Sprachzentrums. Cloud-Dienste werden nicht benötigt. Der Neuaufbau läuft in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)).
+
+**Webseite:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), mit der Live-Karte des Gehirnnetzes, auf Englisch und Deutsch.
 
 Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanziert. Dahinter stehen kein Unternehmen und keine Einrichtung.
+
+## Gehirnnetz
+
+Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html) zeigt alle Bausteine und Verbindungen und welche davon gebaut sind.
+
+*Stand 18. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
+
+- **574 Bausteine**, davon 95 gebaut. Teile, die es im Gehirn links und rechts gibt, zählen je Hälfte einzeln; nach Hirnteilen als Vorbild gezählt sind es 403.
+- **3.313 Verbindungen**, davon 235 gebaut. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden ersetzt.
+- Alles Übrige ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat ihren Platz, liefert bisher aber nur einen Ruhewert.
+- **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und später Gesichter.
+- Gestützt auf 818 Studien und Fachbücher; fast jede Verbindung nennt in der Karte ihre Quelle. Der ganze Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
 
 ## Warum Anima
 
@@ -26,7 +40,7 @@ Anima erprobt die Alternative: eine KI, die dem Nutzer gehört, auf seinem eigen
 - **Gedächtnis mit Belegen.** Das Programm führt ein Taten-Buch: Jede Handlung, etwa eine gespeicherte Datei, eine gelesene Seite oder eine angelegte Notiz, wird automatisch mit Uhrzeit festgehalten, nie von Anima selbst. Behauptet Anima im Gespräch, etwas getan zu haben, prüft ein Wächter auf dem Prozessor diese Aussage gegen das Taten-Buch. Fehlt der Beleg, folgt vor der nächsten Nachricht ein Hinweis, und die Aussage wird richtiggestellt. Tagebuch, Notizen, Taten und bestätigte Lektionen werden nach Sinn durchsucht, nicht nur nach gleichen Wörtern. Regeln aus bestätigter Kritik stehen dauerhaft in einem Regelbuch, Zeitangaben stehen fertig ausgerechnet an jeder Nachricht, und beim Ausschalten entsteht eine Zusammenfassung für den nächsten Start. *Umgesetzt; im echten Gespräch noch nicht getestet.*
 - **Sprachnachrichten und Vorlesen.** Sprechen funktioniert wie eine Sprachnachricht: aufnehmen, beenden, senden. Schon während der Aufnahme wird der Ton in Abschnitte zerlegt; jeder Abschnitt erhält seinen Sprecher (Stimmabdruck, mehrere Personen je Nachricht) und seinen Text, und der Zwischenstand wird vom Sprachmodell bereits vorgeladen. Anima antwortet nur als Text, mit Abspielknopf an jeder Nachricht, oder als Text und Stimme, Satz für Satz, während der Text noch entsteht. Erkennung und Stimme laufen auf dem Prozessor, die Grafikkarte bleibt dem Sprachmodell. Freies Sprechen wie ein Telefonat ist für später geplant. Der erkannte Text erscheint schon während der Aufnahme im Eingabefeld; der Nutzer prüft ihn und schickt ihn selbst ab.
 - **Der Computer als Körper.** Jedes Bauteil des PCs hat eine eigene Aufgabe, und Anima nimmt den echten Zustand des Rechners als körperliches Befinden wahr.
-- **Aufbau nach Gehirn-Vorbild.** Das Sprachmodell übernimmt nur noch die Rolle der Sprachzentren: Es liest und formuliert. Was gesagt werden soll, entscheiden eigene kleine Bausteine nach dem Vorbild von Hirnteilen wie Kleinhirn, Basalganglien, Hippocampus und Mandelkern. Eine zweite, rechte Hälfte ohne Sprachmodell erfasst Form, Tonfall und Neues. *Alle Teile gebaut und automatisch getestet; Erprobung im echten Gespräch läuft.*
+- **Aufbau nach Gehirn-Vorbild.** Das Sprachmodell übernimmt nur noch die Rolle der Sprachzentren: Es liest und formuliert. Was gesagt werden soll, entscheiden eigene Bausteine nach dem Vorbild von Hirnteilen wie Kleinhirn, Basalganglien, Hippocampus und Mandelkern. Eine rechte Hälfte ohne Sprachmodell erfasst Tonfall, Stimme und Melodie. *95 von 574 Bausteinen gebaut und automatisch getestet, der Rest als Gerüst angelegt; siehe [Gehirnnetz](#gehirnnetz).*
 - **Heim-PC.** Entwickelt und getestet auf einem PC mit 32 GB Arbeitsspeicher und 12 GB Grafikspeicher.
 
 ## Aktuelle Ergebnisse
@@ -53,7 +67,7 @@ Anima erprobt die Alternative: eine KI, die dem Nutzer gehört, auf seinem eigen
 | Wahrnehmung | Bildeingabe; Musik als Konzept | Bilder eingebaut |
 | Schlaf | Warteschlange unverarbeiteter Erlebnisse, die am Tag wächst und im Schlaf abgearbeitet wird; Schlafzyklen mit Phasen; Träume werden mit Herkunft gespeichert, nie als Tatsache | gebaut; Test im echten Gespräch steht aus |
 | Kleine Spezialmodelle | Englisch-Wächter; Lernkopf, der vor dem ersten Wort entscheidet, ob Anima erst nachsieht oder direkt antwortet; Steuerrichtung für eine natürliche Redeweise | Wächter und Lernkopf eingebaut; Redeweise im Neuaufbau |
-| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild) | Testfeld; alle Teile gebaut |
+| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild) | Testfeld; 95 von 574 Bausteinen gebaut, der Rest als Gerüst angelegt |
 
 ## Dokumentation
 
