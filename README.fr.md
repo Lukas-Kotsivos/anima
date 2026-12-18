@@ -66,6 +66,7 @@ La page d'accueil donne une vue d'ensemble. Les détails se trouvent sur des pag
 | [Mesures](docs/measurements.fr.md) | système de test, résultats avec méthode, directions émotionnelles, historique, choix du modèle |
 | [Feuille de route](docs/roadmap.fr.md) | étapes, prochaines étapes, fonctions prévues |
 | [Concept, principes et vision](docs/principles.fr.md) | Homo symnoeticus, l'IA comme outil au service de l'humain, un compagnon personnel pour chaque personne |
+| [Divulgation technique](docs/technical-disclosure.md) | description complète de l’architecture publiée comme état de la technique (anglais), avec figures et le réseau complet des modules |
 | [Journal d'avancement](PROGRESS.fr.md) | travail en cours, problèmes et solutions datés ; [entrées antérieures](docs/progress-archive.fr.md) |
 
 ## Contributions
