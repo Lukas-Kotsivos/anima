@@ -12,7 +12,7 @@ Dernière mise à jour : 16 décembre 2026
 | --- | --- |
 | Reconstruction sur le modèle du cerveau dans le banc d'essai ([description](docs/brain-rebuild.fr.md#reconstruction-sur-le-modèle-du-cerveau)) | tous les composants construits, 230 tests automatiques ; 17 essais scénarisés le 15 déc. (premier mot le plus souvent 2,0 à 3,3 s) ; essais en conversation réelle en cours |
 | Directions émotionnelles pour la version plus petite du modèle dans le banc d'essai | à venir |
-| Audition et parole | raccordées dans le banc d'essai : signal de départ, qui parle, ton de la voix ([True Hearing](https://github.com/eltkeyyy/true-hearing)) ; voix environ 9 fois plus rapide que le temps réel ; premier mot en fonctionnement complet encore 11 à 23 s |
+| Audition et parole | raccordées dans le banc d'essai : signal de départ, qui parle, ton de la voix ([True Hearing](https://github.com/Lukas-Kotsivos/true-hearing)) ; voix environ 9 fois plus rapide que le temps réel ; premier mot en fonctionnement complet encore 11 à 23 s |
 | Mesure des nouvelles directions émotionnelles dans le système existant (élan, attachement à l'utilisateur, fatigue) | préparée |
 | Mode sommeil et vérification avant le premier mot : test en conversation réelle | construit, pas encore testé |
 | Messages vocaux avec un vrai microphone | à venir |

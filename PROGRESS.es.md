@@ -12,7 +12,7 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 | --- | --- |
 | Reconstrucción según el modelo del cerebro en el banco de pruebas ([descripción](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro)) | todos los componentes construidos, 230 pruebas automáticas; 17 ejecuciones guionizadas el 15 dic (primera palabra en general 2,0 a 3,3 s); pruebas en conversación real en curso |
 | Direcciones emocionales para la versión más pequeña del modelo en el banco de pruebas | pendiente |
-| Audición y habla | conectadas en el banco de pruebas: señal de inicio, quién habla, tono de voz ([True Hearing](https://github.com/eltkeyyy/true-hearing)); voz unas 9 veces más rápido que el tiempo real; primera palabra en funcionamiento completo aún 11 a 23 s |
+| Audición y habla | conectadas en el banco de pruebas: señal de inicio, quién habla, tono de voz ([True Hearing](https://github.com/Lukas-Kotsivos/true-hearing)); voz unas 9 veces más rápido que el tiempo real; primera palabra en funcionamiento completo aún 11 a 23 s |
 | Medición de las nuevas direcciones emocionales en el sistema existente (impulso, vínculo con el usuario, cansancio) | preparada |
 | Modo de sueño y consulta antes de la primera palabra: prueba en conversación real | construido, aún sin probar |
 | Mensajes de voz con un micrófono real | pendiente |

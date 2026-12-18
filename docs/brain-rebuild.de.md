@@ -24,7 +24,7 @@
 | Lebensgedächtnis | Selbstbild aus Erlebtem; ändert sich nur nachts und erst nach mehreren Belegen | gebaut |
 | Sprachgedächtnis | Wörterbuch Deutsch und Englisch aus offenen Wortnetzen; Umgangssprache als Hauptteil, gelernt aus Gesprächen und Gelesenem | gebaut |
 | Lesen und Sprechen (links) | Bedeutung über Anker statt Wortlisten; das Sprachmodell formuliert aus dem Gedankenpaket und entscheidet nichts | gebaut |
-| Hörrinde | links Wörter über eine Spracherkennung; rechts Tonfall und Stimmabdruck ohne Sprachmodell; fremde Stimmen werden erkannt | gebaut; das Hören kommt aus dem Schwesterprojekt [True Hearing](https://github.com/eltkeyyy/true-hearing), Anschluss offen |
+| Hörrinde | links Wörter über eine Spracherkennung; rechts Tonfall und Stimmabdruck ohne Sprachmodell; fremde Stimmen werden erkannt | gebaut; das Hören kommt aus dem Schwesterprojekt [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing), Anschluss offen |
 | Handeln | alle Werkzeuge des bestehenden Systems; getrennte Arbeitsplätze für Gespräch, Aufträge und freie Zeit sowie Selbstverbesserung | gebaut |
 | Sehen | Kamera mit Tiefenmessung und Mimik-Erkennung | geplant, erst mit Kamera |
 | Körpergefühl | Zustand des Körpers als eigener Sinn | vorgemerkt für einen späteren Roboterkörper |

@@ -7,7 +7,7 @@ Free for private individuals and research, not for commercial use.
 | Texts, documentation, images and the essay in [essay](essay/) | [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) |
 | Source code, if published in this repository or a sister project | [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) |
 
-Copyright © 2026 eltkeyyy (https://github.com/eltkeyyy). Essay: Lukas Thomas Kotsivos.
+Copyright © 2026 Lukas-Kotsivos (https://github.com/Lukas-Kotsivos). Essay: Lukas Thomas Kotsivos.
 
 The linked license texts are binding. The summaries below are for orientation only.
 

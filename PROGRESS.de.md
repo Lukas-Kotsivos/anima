@@ -12,7 +12,7 @@ Stand: 16. Dezember 2026
 | --- | --- |
 | Neuaufbau nach Gehirn-Vorbild im Testfeld ([Beschreibung](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)) | alle Bausteine gebaut, 230 automatische Tests; 17 vorgegebene Probeläufe am 15.12. (erstes Wort meist 2,0 bis 3,3 s); Erprobung im echten Gespräch läuft |
 | Gefühlsrichtungen für die kleinere Modellfassung im Testfeld | ausstehend |
-| Hören und Sprechen | im Testfeld angeschlossen: Startsignal, wer spricht, Tonfall ([True Hearing](https://github.com/eltkeyyy/true-hearing)); Stimme etwa 9-mal schneller als Echtzeit; erstes Wort im Gesamtbetrieb noch 11 bis 23 s |
+| Hören und Sprechen | im Testfeld angeschlossen: Startsignal, wer spricht, Tonfall ([True Hearing](https://github.com/Lukas-Kotsivos/true-hearing)); Stimme etwa 9-mal schneller als Echtzeit; erstes Wort im Gesamtbetrieb noch 11 bis 23 s |
 | Messung der neuen Gefühlsrichtungen im bestehenden System (Drang, Bindung an den Nutzer, Müdigkeit) | vorbereitet |
 | Schlafmodus und Nachsehen vor dem ersten Wort: Test im echten Gespräch | gebaut, noch nicht getestet |
 | Sprachnachrichten mit echtem Mikrofon | ausstehend |

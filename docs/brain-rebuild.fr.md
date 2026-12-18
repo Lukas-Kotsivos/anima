@@ -24,7 +24,7 @@
 | Mémoire autobiographique | image de soi issue du vécu ; ne change que la nuit et seulement après plusieurs preuves | construit |
 | Mémoire du langage | dictionnaire allemand et anglais issu de réseaux lexicaux ouverts ; la langue familière comme partie principale, apprise des conversations et des lectures | construit |
 | Lire et parler (gauche) | sens par des ancres plutôt que par des listes de mots ; le modèle de langage formule à partir du paquet de pensée et ne décide rien | construit |
-| Cortex auditif | à gauche, les mots par reconnaissance vocale ; à droite, le ton et l'empreinte vocale sans modèle de langage ; les voix étrangères sont reconnues | construit ; l'audition vient du projet frère [True Hearing](https://github.com/eltkeyyy/true-hearing), raccordement à faire |
+| Cortex auditif | à gauche, les mots par reconnaissance vocale ; à droite, le ton et l'empreinte vocale sans modèle de langage ; les voix étrangères sont reconnues | construit ; l'audition vient du projet frère [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing), raccordement à faire |
 | Agir | tous les outils du système existant ; espaces de travail séparés pour la conversation, les tâches et le temps libre, et l'autocorrection | construit |
 | Vue | caméra avec mesure de profondeur et reconnaissance des expressions du visage | prévu, dès qu'une caméra est disponible |
 | Sens du corps | état du corps comme sens à part entière | réservé à un futur corps robotique |
