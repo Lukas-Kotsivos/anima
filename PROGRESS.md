@@ -12,7 +12,7 @@ Last updated: 16 December 2026
 | --- | --- |
 | Rebuild modelled on the brain in the test bed ([description](docs/brain-rebuild.md#rebuild-modelled-on-the-brain)) | all components built, 230 automated tests; 17 scripted test runs on 15 Dec (first word mostly 2.0 to 3.3 s); trials in real conversation under way |
 | Emotion directions for the smaller model version in the test bed | pending |
-| Hearing and speaking | connected in the test bed: start signal, who is speaking, tone of voice ([True Hearing](https://github.com/eltkeyyy/true-hearing)); voice about 9 times faster than real time; first word in full operation still 11 to 23 s |
+| Hearing and speaking | connected in the test bed: start signal, who is speaking, tone of voice ([True Hearing](https://github.com/Lukas-Kotsivos/true-hearing)); voice about 9 times faster than real time; first word in full operation still 11 to 23 s |
 | Measurement of the new emotion directions in the existing system (drive, attachment to the user, tiredness) | prepared |
 | Sleep mode and looking things up before the first word: real conversation test | built, not yet tested |
 | Voice messages with a real microphone | pending |

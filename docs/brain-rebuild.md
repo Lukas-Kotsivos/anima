@@ -24,7 +24,7 @@
 | Autobiographical memory | self-image from experience; changes only at night and only after several pieces of evidence | built |
 | Language memory | German and English dictionary from open word nets; everyday language as the main part, learned from conversations and reading | built |
 | Reading and speaking (left) | meaning through anchors instead of word lists; the language model phrases from the thought packet and decides nothing | built |
-| Auditory cortex | left: words through speech recognition; right: tone and voice print without a language model; unknown voices are recognised | built; hearing comes from the sister project [True Hearing](https://github.com/eltkeyyy/true-hearing), connection open |
+| Auditory cortex | left: words through speech recognition; right: tone and voice print without a language model; unknown voices are recognised | built; hearing comes from the sister project [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing), connection open |
 | Acting | all tools of the existing system; separate contexts for conversation, tasks and free time, and self-correction | built |
 | Vision | camera with depth sensing and facial expression recognition | planned, once a camera is available |
 | Body sense | state of the body as a sense of its own | reserved for a later robot body |

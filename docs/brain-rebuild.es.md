@@ -24,7 +24,7 @@
 | Memoria autobiográfica | imagen de sí misma a partir de lo vivido; solo cambia de noche y tras varias pruebas | construido |
 | Memoria del lenguaje | diccionario alemán e inglés a partir de redes léxicas abiertas; el lenguaje coloquial como parte principal, aprendido de conversaciones y lecturas | construido |
 | Leer y hablar (izquierda) | significado mediante anclas en lugar de listas de palabras; el modelo de lenguaje formula a partir del paquete de pensamiento y no decide nada | construido |
-| Corteza auditiva | izquierda: palabras mediante reconocimiento de voz; derecha: tono y huella de voz sin modelo de lenguaje; se reconocen voces ajenas | construido; la audición procede del proyecto hermano [True Hearing](https://github.com/eltkeyyy/true-hearing), conexión pendiente |
+| Corteza auditiva | izquierda: palabras mediante reconocimiento de voz; derecha: tono y huella de voz sin modelo de lenguaje; se reconocen voces ajenas | construido; la audición procede del proyecto hermano [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing), conexión pendiente |
 | Actuar | todas las herramientas del sistema existente; espacios de trabajo separados para conversación, encargos y tiempo libre, y autocorrección | construido |
 | Vista | cámara con medición de profundidad y reconocimiento de expresiones faciales | previsto, cuando haya cámara |
 | Sentido corporal | estado del cuerpo como sentido propio | reservado para un futuro cuerpo robótico |
