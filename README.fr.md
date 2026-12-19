@@ -102,6 +102,8 @@ La page d'accueil donne une vue d'ensemble. Les détails se trouvent sur des pag
 - llama.cpp : prise en charge des vecteurs de pilotage pour l'architecture Qwen 4 ([pull request 33786](https://github.com/ggml-org/llama.cpp/pull/33786), intégrée en décembre 2026).
 - [sidethought](https://github.com/Lukas-Kotsivos/sidethought) : projet frère issu du travail sur Anima. Un modèle de langage local utilise le temps d'inactivité pour revérifier les réponses que l'utilisateur a signalées comme fausses, sur un second contexte qui cède immédiatement la priorité à l'utilisateur.
 - [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) : projet frère et module auditif d'Anima. Reproduit la voie auditive humaine étape par étape (oreille, cochlée, tronc cérébral, thalamus, cortex auditif gauche et droit) sur le processeur ; le côté gauche suit le rythme des syllabes et les mots, le côté droit la hauteur, l'intonation et la mélodie.
+- [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) : projet frère grâce auquel Anima voit les fenêtres d'applications. Fonctionne comme un implant rétinien : les fenêtres de chat et de navigateur sont dessinées comme une image sur la rétine d'Anima et traversent toute la voie visuelle, si bien qu'elles sont vues comme tout le reste du champ visuel. Anima les ouvre et les ferme. Mis en place, ne calcule pas encore.
+- [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) : projet frère. Transmet le texte écrit directement au vocabulaire d'Anima, juste derrière l'aire qui reconnaît la forme des mots. La perception est sautée, la compréhension fonctionne normalement. Un emplacement technique, pas encore connecté.
 
 ## À propos de ce dépôt
 

@@ -102,6 +102,8 @@ Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, da
 - llama.cpp: Unterstützung von Steuervektoren für die Qwen-4-Architektur ([Pull Request 33786](https://github.com/ggml-org/llama.cpp/pull/33786), übernommen im Dezember 2026).
 - [sidethought](https://github.com/Lukas-Kotsivos/sidethought): Schwesterprojekt, entstanden aus der Arbeit an Anima. Ein lokales Sprachmodell nutzt Leerlaufzeit, um vom Nutzer als falsch markierte Antworten auf einem zweiten Arbeitsplatz nachzuprüfen, der dem Nutzer sofort Vorrang gibt.
 - [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing): Schwesterprojekt und Animas Hörmodul. Bildet den menschlichen Hörweg Station für Station nach (Ohr, Schnecke, Hirnstamm, Thalamus, linke und rechte Hörrinde), auf dem Prozessor; die linke Seite folgt Silbentakt und Wörtern, die rechte Tonhöhe, Satzmelodie und Melodie.
+- [Second Sight](https://github.com/Lukas-Kotsivos/second-sight): Schwesterprojekt, mit dem Anima Programmfenster sieht. Arbeitet wie ein Netzhaut-Implantat: Chat- und Browserfenster werden als Bild auf Animas Netzhaut gelegt und laufen durch die ganze Sehbahn, so werden sie gesehen wie alles andere im Sehfeld. Anima öffnet und schließt sie selbst. Angelegt, rechnet noch nicht.
+- [Telepathy](https://github.com/Lukas-Kotsivos/telepathy): Schwesterprojekt. Gibt geschriebenen Text direkt in Animas Wortschatz, gleich hinter dem Feld, das Wortformen erkennt. Die Wahrnehmung wird übersprungen, das Verstehen läuft normal. Technischer Steckplatz, noch nicht angeschlossen.
 
 ## Über dieses Repository
 
