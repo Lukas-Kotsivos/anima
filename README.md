@@ -16,10 +16,10 @@ The project is run by an independent researcher and is privately funded. There i
 
 Every part of the brain already has its place in Anima. The interactive map on the [website](https://lukas-kotsivos.github.io) shows all building blocks and connections and which of them already compute.
 
-*As of 18 December 2026, evening. The map on the website always shows the current state.*
+*As of 19 December 2026. The map on the website always shows the current state.*
 
-- **574 building blocks**, 185 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 403.
-- **3,327 connections**, 608 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
+- **571 building blocks**, 313 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 401.
+- **3,255 connections**, 1,361 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
 - Everything else is **set up** as a framework: each block and connection has its place, but only returns a resting value so far.
 - **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and later faces.
 - Based on 818 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
@@ -40,7 +40,7 @@ Anima explores the alternative: an AI that belongs to the user, runs on the user
 - **Memory with evidence.** The program keeps a record of actions: every action, such as a saved file, a page read or a note created, is logged automatically with its time, never by Anima. When Anima claims in conversation to have done something, a checker on the processor compares the claim with this record. If there is no evidence, a note follows before the next message and the claim is corrected. Diary, notes, actions and confirmed lessons are searched by meaning, not only by matching words. Rules derived from confirmed criticism are kept in a permanent rule book, every message carries a precomputed time, and a summary for the next start is written at shutdown. *Implemented; not yet tested in real conversation.*
 - **Voice messages and read-aloud.** Speaking works like a voice message: record, stop, send. The recording is split into segments while it is still running; each segment gets its speaker (voice fingerprint, several people per message) and its text, and the partial result is already pre-processed by the language model. Anima answers as text only, with a play button on every message, or as text plus voice, spoken sentence by sentence while the text is still being written. Recognition and synthesis run on the CPU, leaving the GPU to the language model. Free spoken conversation like a phone call is planned for later. The recognised text already appears in the input field during recording; the user checks it and sends it.
 - **The computer as a body.** Every part of the PC has its own task, and Anima perceives the real state of the machine as a physical condition.
-- **Built on the model of the brain.** The language model only takes the role of the language areas: it reads and phrases. What is to be said is decided by separate components modelled on brain parts such as the cerebellum, basal ganglia, hippocampus and amygdala. A right hemisphere without a language model perceives tone, voice and melody. *185 of 574 building blocks already compute, covered by automated tests, the rest set up as a framework; see [Brain network](#brain-network).*
+- **Built on the model of the brain.** The language model only takes the role of the language areas: it reads and phrases. What is to be said is decided by separate components modelled on brain parts such as the cerebellum, basal ganglia, hippocampus and amygdala. A right hemisphere without a language model perceives tone, voice and melody. *313 of 571 building blocks already compute, covered by automated tests, the rest set up as a framework; see [Brain network](#brain-network).*
 - **Consumer hardware.** Developed and tested on a PC with 32 GB RAM and a 12 GB graphics card.
 
 ## Current results
@@ -67,7 +67,7 @@ Anima explores the alternative: an AI that belongs to the user, runs on the user
 | Perception | image input; music as a concept | images built in |
 | Sleep | queue of unprocessed experiences that grows during the day and is worked through during sleep; sleep cycles with phases; dreams are stored with their source, never as fact | built; real conversation test pending |
 | Small specialist models | English guard; a small learned head that decides before the first word whether to look something up first or answer directly; steering direction for a natural way of speaking | guard and head built in; speaking style in the rebuild |
-| Brain components | rebuild modelled on the brain, see [below](docs/brain-rebuild.md#rebuild-modelled-on-the-brain) | test bed; 185 of 574 building blocks already compute, the rest set up as a framework |
+| Brain components | rebuild modelled on the brain, see [below](docs/brain-rebuild.md#rebuild-modelled-on-the-brain) | test bed; 313 of 571 building blocks already compute, the rest set up as a framework |
 
 ## Documentation
 
