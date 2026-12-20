@@ -96,7 +96,7 @@ xychart-beta
 | 04.12.2026 | Qwen 4 35B-A3B, vectores de dirección para Qwen 4 añadidos a llama.cpp, espacios de trabajo separados para conversación y tiempo libre | 36 a 44 tokens/s; vuelta del tiempo libre 1,8 s en lugar de 21 s; 19 direcciones emocionales medidas |
 | 04.12.2026 | primera integración de Qwen 4 en el sistema completo, diez situaciones cotidianas (por ejemplo entusiasmo ignorado, elogio, silencio largo) | mediana 25,1 tokens/s en conversación; bloqueos de hasta 51 s antes del primer token detectados y corregidos |
 | 05.12.2026 | contribución a llama.cpp aceptada | |
-| 06.12.2026 | espacio de trabajo propio para la autocorrección, mensajes de voz y lectura en voz alta, memoria con pruebas, impulso y vínculo con el usuario | mediana 28,9 tokens/s y primer token mediana 1,1 s en conversación; herramienta de memoria usada en 4 de 51 respuestas antes de la reforma de la memoria; mensajes de voz 8 de 8, memoria 29 de 29 pruebas automáticas |
+| 06.12.2026 | espacio de trabajo propio para la autocorrección, mensajes de voz y lectura en voz alta, memoria con pruebas | mediana 28,9 tokens/s y primer token mediana 1,1 s en conversación; herramienta de memoria usada en 4 de 51 respuestas antes de la reforma de la memoria; mensajes de voz 8 de 8, memoria 29 de 29 pruebas automáticas |
 | 07.12.2026 | modo de sueño: cola de vivencias sin procesar, ciclos de sueño, sueños con origen | calibrado con datos reales |
 | 08.12.2026 | motor de inferencia Strata; primeros componentes inspirados en el cerebro en el sistema existente | 69 a 70 tokens/s (programa de prueba); primer token 0,2 a 0,9 s |
 | 09.12.2026 | ejes de protección: una emoción fuerte ya no pasa por alto una pregunta | menos monólogo, ninguna respuesta vacía en la prueba global |

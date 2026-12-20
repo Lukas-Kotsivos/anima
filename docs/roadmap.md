@@ -13,7 +13,7 @@
 - try the rebuild in real conversation and compare it with the current system
 - measure emotion directions for the smaller model version
 - choose better speech recognition for hearing
-- test sleep mode and looking things up before the first word in real conversation; measure the emotion directions drive, attachment to the user and tiredness
+- test sleep mode and looking things up before the first word in real conversation; measure the emotion direction tiredness
 - test of voice messages with a real microphone, then free conversation like a phone call
 - temperature and power sensors, automatic switch to a smaller model under overload
 - version for other PCs and graphics cards (see below)

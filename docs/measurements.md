@@ -96,7 +96,7 @@ xychart-beta
 | 4 Dec 2026 | Qwen 4 35B-A3B, steering vectors for Qwen 4 added to llama.cpp, separate contexts for conversation and idle time | 36 to 44 tokens/s; return from idle time 1.8 s instead of 21 s; 19 emotion directions measured |
 | 4 Dec 2026 | first integration of Qwen 4 into the complete system, ten everyday situations (for example ignored enthusiasm, praise, long silence) | median 25.1 tokens/s in conversation; stalls of up to 51 s before the first token found and fixed |
 | 5 Dec 2026 | contribution to llama.cpp merged | |
-| 6 Dec 2026 | separate context for self-correction, voice messages and read-aloud, memory with evidence, drive and attachment to the user | median 28.9 tokens/s and time to first token median 1.1 s in conversation; memory tool used in 4 of 51 answers before the memory rebuild; voice messages 8 of 8, memory 29 of 29 automated tests |
+| 6 Dec 2026 | separate context for self-correction, voice messages and read-aloud, memory with evidence | median 28.9 tokens/s and time to first token median 1.1 s in conversation; memory tool used in 4 of 51 answers before the memory rebuild; voice messages 8 of 8, memory 29 of 29 automated tests |
 | 7 Dec 2026 | sleep mode: queue of unprocessed experiences, sleep cycles, dreams with source | calibrated on real data |
 | 8 Dec 2026 | Strata inference engine; first brain-inspired components in the existing system | 69 to 70 tokens/s (test program); first token 0.2 to 0.9 s |
 | 9 Dec 2026 | protective axes: a strong emotion no longer drowns out a question | less monologue, no empty answers in the overall test |

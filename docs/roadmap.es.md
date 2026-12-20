@@ -13,7 +13,7 @@
 - probar la reconstrucción en conversación real y compararla con el sistema actual
 - medir las direcciones emocionales para la versión más pequeña del modelo
 - elegir un mejor reconocimiento de voz para el oído
-- probar en conversación real el modo de sueño y la consulta antes de la primera palabra; medir las direcciones emocionales impulso, vínculo con el usuario y cansancio
+- probar en conversación real el modo de sueño y la consulta antes de la primera palabra; medir la dirección emocional cansancio
 - prueba de los mensajes de voz con un micrófono real, después conversación libre como una llamada telefónica
 - sensores de temperatura y potencia, cambio automático a un modelo más pequeño en caso de sobrecarga
 - versión para otros PC y tarjetas gráficas (ver abajo)

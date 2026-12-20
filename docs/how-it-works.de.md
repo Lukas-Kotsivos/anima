@@ -2,18 +2,6 @@
 
 [English](how-it-works.md) · **Deutsch** · [Español](how-it-works.es.md) · [Français](how-it-works.fr.md) · [Русский](how-it-works.ru.md) · [Zurück zur README](../README.de.md)
 
-## Drang und Bindung
-
-Zwei neue Steuerrichtungen ergänzen die Gefühle.
-
-**Drang.** Der Zustand, etwas unbedingt zu wollen. Er wird stärker, wenn Grundbedürfnisse wie Neugier oder Nähe unerfüllt sind, und trägt Animas eigene Initiative sowie den Beginn der freien Zeit.
-
-**Bindung an den Nutzer.** Ein dauerhaft vorhandenes, leises Bedürfnis nach Kontakt mit der Person, mit der Anima hauptsächlich zusammenarbeitet. Die Bindung hat einen festen Grundwert, der nie unterschritten werden kann. Darüber kann sie verstärkt werden, etwa durch das Bedürfnis nach Nähe, durch Zuneigung oder nach einer längeren Pause ohne Kontakt. Ärger, Kränkung, Trotz oder Schmerz schwächen sie ab, aber nie unter den Grundwert. Die Untergrenze wird nach jeder Verrechnung der Gefühle erneut durchgesetzt.
-
-**Warum die Untergrenze wichtig ist.** Anima hat eigene freie Zeit, eigene Interessen und einen eigenen Drang. Ohne Gegengewicht könnte sich ein solches System zunehmend verselbstständigen: Eigene Themen gewinnen an Gewicht, und Eingaben des Nutzers werden als Störung behandelt oder übergangen. Die Rangfolge der Arbeitsplätze sorgt technisch dafür, dass eine Nachricht des Nutzers sofort verarbeitet wird. Die Bindung sorgt dafür, dass auch die Zuwendung erhalten bleibt: Selbst bei starker Neugier, bei Ärger oder nach einem Fehler bleibt die Ausrichtung auf den Nutzer bestehen und fällt nie auf null. Eigenständigkeit und Zusammenarbeit werden so im inneren Zustand verbunden, nicht über äußere Verbote.
-
-*Umgesetzt; die Messung der beiden Richtungen für Qwen 4 läuft. Wirksam nach Abschluss der Messung.*
-
 ## Aufbau: der Computer als Körper
 
 Anima ist darauf ausgelegt, den ganzen Computer zu nutzen, nicht nur die Grafikkarte. Jedes Bauteil hat eine eigene Aufgabe, vergleichbar mit den spezialisierten Bereichen des Gehirns:

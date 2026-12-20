@@ -2,18 +2,6 @@
 
 [English](how-it-works.md) · [Deutsch](how-it-works.de.md) · [Español](how-it-works.es.md) · **Français** · [Русский](how-it-works.ru.md) · [Retour au README](../README.fr.md)
 
-## Élan et attachement
-
-Deux nouvelles directions de pilotage complètent les émotions.
-
-**Élan.** L'état de vouloir absolument quelque chose. Il augmente lorsque des besoins fondamentaux comme la curiosité ou la proximité ne sont pas satisfaits, et porte l'initiative propre d'Anima ainsi que le début du temps libre.
-
-**Attachement à l'utilisateur.** Un besoin permanent et discret de contact avec la personne avec qui Anima travaille principalement. L'attachement possède une valeur de base fixe en dessous de laquelle il ne peut jamais descendre. Au-dessus, il peut être renforcé, par exemple par le besoin de proximité, par l'affection ou après une longue pause sans contact. La colère, la vexation, l'obstination ou la douleur l'affaiblissent, mais jamais en dessous de la valeur de base. Le plancher est de nouveau appliqué après chaque mise à jour de l'état émotionnel.
-
-**Pourquoi le plancher est important.** Anima dispose de temps libre, d'intérêts et d'un élan propres. Sans contrepoids, un tel système pourrait s'autonomiser de plus en plus : les sujets propres prennent du poids et les saisies de l'utilisateur sont traitées comme une gêne ou ignorées. L'ordre des espaces de travail garantit techniquement qu'un message de l'utilisateur est traité immédiatement. L'attachement garantit que l'attention est elle aussi préservée : même en cas de forte curiosité, de colère ou après une erreur, l'orientation vers l'utilisateur demeure et ne tombe jamais à zéro. Autonomie et coopération sont ainsi liées dans l'état interne, et non par des interdictions externes.
-
-*Implémenté ; la mesure des deux directions pour Qwen 4 est en cours. Actif une fois la mesure terminée.*
-
 ## Architecture : l'ordinateur comme corps
 
 Anima est conçue pour utiliser tout l'ordinateur, pas seulement la carte graphique. Chaque composant a sa propre tâche, de manière comparable aux régions spécialisées du cerveau :

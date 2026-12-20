@@ -96,7 +96,7 @@ xychart-beta
 | 04.12.2026 | Qwen 4 35B-A3B, Steuervektoren für Qwen 4 in llama.cpp ergänzt, getrennte Arbeitsplätze für Gespräch und freie Zeit | 36 bis 44 Wortteile/s; Rückkehr aus der freien Zeit 1,8 s statt 21 s; 19 Gefühlsrichtungen gemessen |
 | 04.12.2026 | erster Einbau von Qwen 4 in das Gesamtsystem, zehn Alltagssituationen (zum Beispiel übergangene Begeisterung, Lob, lange Stille) | Median 25,1 Wortteile/s im Gespräch; Hänger bis 51 s vor dem ersten Wort gefunden und behoben |
 | 05.12.2026 | Beitrag zu llama.cpp übernommen | |
-| 06.12.2026 | eigener Arbeitsplatz für Selbstverbesserung, Sprachnachrichten und Vorlesen, Gedächtnis mit Belegen, Drang und Bindung an den Nutzer | Median 28,9 Wortteile/s und erstes Wort Median 1,1 s im Gespräch; Erinnerungswerkzeug vor dem Gedächtnisumbau in 4 von 51 Antworten genutzt; Sprachnachrichten 8 von 8, Gedächtnis 29 von 29 automatischen Tests |
+| 06.12.2026 | eigener Arbeitsplatz für Selbstverbesserung, Sprachnachrichten und Vorlesen, Gedächtnis mit Belegen | Median 28,9 Wortteile/s und erstes Wort Median 1,1 s im Gespräch; Erinnerungswerkzeug vor dem Gedächtnisumbau in 4 von 51 Antworten genutzt; Sprachnachrichten 8 von 8, Gedächtnis 29 von 29 automatischen Tests |
 | 07.12.2026 | Schlafmodus: Warteschlange unverarbeiteter Erlebnisse, Schlafzyklen, Träume mit Herkunft | an echten Daten geeicht |
 | 08.12.2026 | Rechenprogramm Strata; erste Bausteine nach Gehirn-Vorbild im bestehenden System | 69 bis 70 Wortteile/s (Testprogramm); erstes Wort 0,2 bis 0,9 s |
 | 09.12.2026 | Schutzachsen: Ein starkes Gefühl überhört keine Frage mehr | weniger Monolog, keine leeren Antworten im Gesamttest |

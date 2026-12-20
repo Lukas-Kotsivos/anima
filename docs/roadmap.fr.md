@@ -13,7 +13,7 @@
 - essayer la reconstruction en conversation réelle et la comparer au système actuel
 - mesurer les directions émotionnelles pour la version plus petite du modèle
 - choisir une meilleure reconnaissance vocale pour l'ouïe
-- tester en conversation réelle le mode sommeil et la vérification avant le premier mot ; mesurer les directions émotionnelles élan, attachement à l'utilisateur et fatigue
+- tester en conversation réelle le mode sommeil et la vérification avant le premier mot ; mesurer la direction émotionnelle fatigue
 - test des messages vocaux avec un vrai microphone, puis conversation libre comme un appel téléphonique
 - capteurs de température et de puissance, passage automatique à un modèle plus petit en cas de surcharge
 - version pour d'autres PC et cartes graphiques (voir ci-dessous)

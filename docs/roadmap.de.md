@@ -13,7 +13,7 @@
 - Neuaufbau im echten Gespräch erproben und mit dem bisherigen System vergleichen
 - Gefühlsrichtungen für die kleinere Modellfassung messen
 - bessere Spracherkennung für das Hören wählen
-- Schlafmodus und Nachsehen vor dem ersten Wort im echten Gespräch testen; Messung der Gefühlsrichtungen Drang, Bindung an den Nutzer und Müdigkeit
+- Schlafmodus und Nachsehen vor dem ersten Wort im echten Gespräch testen; Messung der Gefühlsrichtung Müdigkeit
 - Test der Sprachnachrichten mit echtem Mikrofon, danach freies Sprechen wie ein Telefonat
 - Temperatur- und Leistungssensoren, automatischer Wechsel auf ein kleineres Modell bei Überlastung
 - Fassung für weitere PCs und Grafikkarten (siehe unten)

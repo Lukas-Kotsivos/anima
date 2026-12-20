@@ -2,18 +2,6 @@
 
 [English](how-it-works.md) · [Deutsch](how-it-works.de.md) · **Español** · [Français](how-it-works.fr.md) · [Русский](how-it-works.ru.md) · [Volver al README](../README.es.md)
 
-## Impulso y vínculo
-
-Dos nuevas direcciones de control amplían las emociones.
-
-**Impulso.** El estado de desear algo con urgencia. Aumenta cuando necesidades básicas como la curiosidad o la cercanía no están cubiertas, y sostiene la iniciativa propia de Anima y el inicio del tiempo libre.
-
-**Vínculo con el usuario.** Una necesidad permanente y discreta de contacto con la persona con la que Anima trabaja principalmente. El vínculo tiene un valor base fijo que nunca puede quedar por debajo. Por encima de él puede reforzarse, por ejemplo por la necesidad de cercanía, por el afecto o tras una pausa larga sin contacto. El enfado, la ofensa, la obstinación o el dolor lo debilitan, pero nunca por debajo del valor base. El límite inferior se vuelve a aplicar tras cada actualización del estado emocional.
-
-**Por qué importa el límite inferior.** Anima tiene tiempo libre propio, intereses propios y un impulso propio. Sin un contrapeso, un sistema así podría independizarse cada vez más: los temas propios ganan peso y las entradas del usuario se tratan como una molestia o se ignoran. El orden de los espacios de trabajo garantiza técnicamente que un mensaje del usuario se procese de inmediato. El vínculo garantiza que también se mantenga la atención: incluso con mucha curiosidad, con enfado o tras un error, la orientación hacia el usuario permanece y nunca cae a cero. Así, la autonomía y la colaboración quedan unidas en el estado interno, no mediante prohibiciones externas.
-
-*Implementado; la medición de ambas direcciones para Qwen 4 está en curso. Activo cuando termine la medición.*
-
 ## Arquitectura: el ordenador como cuerpo
 
 Anima está diseñada para usar todo el ordenador, no solo la tarjeta gráfica. Cada pieza tiene su propia tarea, de forma comparable a las regiones especializadas del cerebro:

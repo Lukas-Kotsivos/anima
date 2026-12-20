@@ -2,18 +2,6 @@
 
 **English** · [Deutsch](how-it-works.de.md) · [Español](how-it-works.es.md) · [Français](how-it-works.fr.md) · [Русский](how-it-works.ru.md) · [Back to README](../README.md)
 
-## Drive and attachment
-
-Two new steering directions extend the emotions.
-
-**Drive.** The state of wanting something urgently. It grows when basic needs such as curiosity or closeness are unmet, and it carries Anima's own initiative as well as the start of idle time.
-
-**Attachment to the user.** A permanent, quiet need for contact with the person Anima mainly works with. The attachment has a fixed baseline value that can never be undercut. Above it, the attachment can be strengthened, for example by the need for closeness, by affection or after a longer pause without contact. Anger, hurt, defiance or pain weaken it, but never below the baseline. The lower bound is enforced again after every update of the emotional state.
-
-**Why the lower bound matters.** Anima has dedicated idle time, personal interests and an independent drive. Without a counterweight, such a system could gradually become detached: the system's own topics gain weight, and input from the user is treated as a disturbance or ignored. The order of the contexts ensures technically that a user message is processed immediately. The attachment ensures that attention is kept as well: even with strong curiosity, with anger or after a mistake, the orientation towards the user remains and never drops to zero. Autonomy and cooperation are thus linked in the internal state rather than through external prohibitions.
-
-*Implemented; the measurement of both directions for Qwen 4 is in progress. Active once the measurement is complete.*
-
 ## Architecture: the computer as a body
 
 Anima is designed to use the whole computer, not only the graphics card. Each part has its own task, comparable to the specialised regions of the brain:
