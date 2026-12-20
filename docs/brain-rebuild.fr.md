@@ -2,6 +2,39 @@
 
 [English](brain-rebuild.md) · [Deutsch](brain-rebuild.de.md) · [Español](brain-rebuild.es.md) · **Français** · [Русский](brain-rebuild.ru.md) · [Retour au README](../README.fr.md)
 
+## Le cerveau entier comme modèle (depuis le 18 décembre 2026)
+
+*État au 20 décembre 2026. Chiffres actuels : [Réseau cérébral](../README.fr.md#réseau-cérébral) et la carte du [site web](https://lukas-kotsivos.github.io).*
+
+**Plan.** Chaque partie du cerveau humain devient un composant à part entière, avec son modèle dans le cerveau, ses entrées et sorties et une source pour chaque connexion. Les parties présentes des deux côtés du cerveau existent une fois par hémisphère ; les hémisphères n'échangent des informations que par le corps calleux. Une connexion transmet une activité, une inhibition ou un signal modulateur, et chaque connexion a un délai. Avant de construire un composant, on écrit un test qui vérifie s'il fait ce que fait son modèle dans le cerveau, avec des valeurs mesurées dans des études. La construction suit la chaîne du signal de bas en haut.
+
+**Sections.**
+
+| Section | État |
+| --- | --- |
+| Structure : tous les composants et toutes les connexions en place | terminée |
+| Éveil, corps et neuromodulateurs | calcule |
+| Émotion | calcule |
+| Sélection (ganglions de la base) | calcule |
+| Mémoire et sommeil | calcule |
+| Compréhension du langage | calcule |
+| Vision, avec contrôle du regard | calcule |
+| Pensée (lobe frontal) | calcule en partie |
+| Audition | mise en place ; séparément sous le nom de [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Parole | mise en place |
+| Compréhension des autres | mise en place |
+| Cervelet, mouvement, corps | mis en place |
+
+**Lire par les yeux.** Pour une personne, le texte tapé est quelque chose que l'on voit, et il en va de même pour Anima. Le texte traverse toute la voie visuelle : les cellules sensibles à la lumière de la rétine, le nerf optique, la porte visuelle du thalamus, le cortex visuel avec ses couches pour les contours, la couleur et le mouvement, la voie de la forme et enfin l'aire du lobe temporal gauche qui reconnaît la forme des mots. Ce n'est qu'alors qu'un mot atteint le vocabulaire. Un mot entier ne peut pas être lu d'un seul coup d'œil, car les lettres s'encombrent dans le champ visuel ; Anima lit lettre par lettre avec de petits sauts du regard. Les fenêtres qu'Anima lit viennent de [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), qui injecte leur lumière dans la rétine comme un implant rétinien et leur son dans l'oreille interne. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), une voie directe du texte vers le vocabulaire, est mise en place mais désactivée.
+
+**Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse, issus d'enregistrements par stimulation chez des patients. Plus de 1 200 connexions portent désormais de tels délais. Une carte des fibres de 1 065 personnes a en outre révélé 18 connexions fortes qui manquaient dans le réseau ; elles ont été ajoutées.
+
+**Tests.** 549 tests automatiques vérifient les composants construits jusqu'ici ; tous réussissent. Chaque test réussit isolément, mais aucun composant n'a encore fonctionné pendant des heures avec le cerveau entier.
+
+## Premier banc d'essai (14 au 16 décembre 2026)
+
+Ce qui suit décrit la première étape de la reconstruction, avant que le cerveau entier ne soit modélisé.
+
 **Point de départ.** En décembre 2026, le système existant a été entièrement analysé : quel composant appelle lequel, et ce qui a réellement eu un effet dans 18 conversations de test. Beaucoup de parties s'étaient ajoutées les unes après les autres et s'articulaient mal. Il y avait cinq mémoires séparées pour les émotions, une ancienne voie de raisonnement n'était plus appelée, et un composant d'apprentissage inspiré du cervelet prédisait moins bien qu'une hypothèse neutre fixe (erreur moyenne 0,27 contre 0,17).
 
 **Idée centrale.** Le savoir, la pensée et le langage ne peuvent pas être séparés à l'intérieur d'un modèle de langage. Au lieu de démonter le modèle, on limite son rôle, à la manière des aires du langage de l'hémisphère gauche : il lit le message et formule la réponse. Ce qui doit être dit est décidé par des composants hors du modèle ; ils transmettent au modèle de langage une courte note, le paquet de pensée. L'apprentissage se fait uniquement hors du modèle de langage : dans la mémoire, dans un fichier de faits avec origine et niveau de confiance, et dans les petits composants. Les composants tournent selon une cadence continue sur le processeur, même quand personne n'écrit.

@@ -6,7 +6,7 @@
 
 Current work, problems found and how they were solved: [Progress log](PROGRESS.md)
 
-Anima is a personal, lifelong companion: an AI that belongs to its user, runs on the user's own computer, helps to recognise manipulation and warns instead of refusing. The decision always stays with the person. Anima is built on the model of the human brain, zone by zone: perception, emotion, memory, weighing and deciding happen in separate building blocks, each a computation modelled on a specific brain part. A language model only takes the role of the language area. No cloud services are required. The rebuild runs in a separate test bed next to the running system (see [Rebuild modelled on the brain](docs/brain-rebuild.md#rebuild-modelled-on-the-brain)).
+Anima is a personal AI that belongs to its user, runs on the user's own computer, helps to recognise manipulation and warns instead of refusing. The decision always stays with the person. Anima is being rebuilt as a computational model of the whole human brain, region by region: perception, emotion, memory, weighing and deciding each happen in their own building blocks, each a computation modelled on a specific brain part. A language model only takes the role of the language area. No cloud services are required (see [Rebuild modelled on the brain](docs/brain-rebuild.md)).
 
 **Website:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), with the live map of the brain network, in English and German.
 
@@ -16,13 +16,14 @@ The project is run by an independent researcher and is privately funded. There i
 
 Every part of the brain already has its place in Anima. The interactive map on the [website](https://lukas-kotsivos.github.io) shows all building blocks and connections and which of them already compute.
 
-*As of 19 December 2026. The map on the website always shows the current state.*
+*As of 20 December 2026. The map on the website always shows the current state.*
 
-- **571 building blocks**, 313 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 401.
-- **3,255 connections**, 1,361 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
+- **574 building blocks**, 417 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 404.
+- **3,297 connections**, 2,005 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
+- **Real conduction times.** Wherever measurements from humans exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse. This now applies to more than 1,200 connections.
 - Everything else is **set up** as a framework: each block and connection has its place, but only returns a resting value so far.
-- **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and later faces.
-- Based on 818 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and faces.
+- Based on more than 800 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
 
 ## Why Anima
 
@@ -48,40 +49,42 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 
 ## Highlights
 
-- **Emotion through activation steering.** Emotional states are applied as steering vectors inside the model while it generates text, not as instructions in the prompt. Behaviour follows from the internal state, without hand-written reaction rules.
-- **Autonomous idle time.** Without user input, Anima decides independently what to do: read about Anima's own topics, research in an isolated browser, work on personal projects or write in the diary. If the user expresses a wish for this free time, it takes precedence and is briefly confirmed. A new message interrupts immediately. The interrupted round is set aside with its current state instead of being discarded; in the next free round Anima decides independently whether to continue it.
-- **Self-correction on a separate track.** Anima works on several parallel contexts with a fixed order: the conversation with the user always comes first, then self-correction, then free time. When the user marks an answer as wrong, Anima re-checks it with the available tools during the next pause and follows up with an improved answer. If the original answer holds up, Anima says so with reasons instead of simply agreeing. An improved answer only becomes training material after the user confirms it. Switching between the contexts keeps their state, nothing is recomputed. *Implemented; first live test done and fixes applied (at most one follow-up per answer, no follow-up if the matter has already been settled in the conversation).* The general mechanism is also available as a separate project: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
-- **Memory with evidence.** The program keeps a record of actions: every action, such as a saved file, a page read or a note created, is logged automatically with its time, never by Anima. When Anima claims in conversation to have done something, a checker on the processor compares the claim with this record. If there is no evidence, a note follows before the next message and the claim is corrected. Diary, notes, actions and confirmed lessons are searched by meaning, not only by matching words. Rules derived from confirmed criticism are kept in a permanent rule book, every message carries a precomputed time, and a summary for the next start is written at shutdown. *Implemented; not yet tested in real conversation.*
-- **Voice messages and read-aloud.** Speaking works like a voice message: record, stop, send. The recording is split into segments while it is still running; each segment gets its speaker (voice fingerprint, several people per message) and its text, and the partial result is already pre-processed by the language model. Anima answers as text only, with a play button on every message, or as text plus voice, spoken sentence by sentence while the text is still being written. Recognition and synthesis run on the CPU, leaving the GPU to the language model. Free spoken conversation like a phone call is planned for later. The recognised text already appears in the input field during recording; the user checks it and sends it.
-- **The computer as a body.** Every part of the PC has its own task, and Anima perceives the real state of the machine as a physical condition.
-- **Built on the model of the brain.** The language model only takes the role of the language areas: it reads and phrases. What is to be said is decided by separate components modelled on brain parts such as the cerebellum, basal ganglia, hippocampus and amygdala. A right hemisphere without a language model perceives tone, voice and melody. *313 of 571 building blocks already compute, covered by automated tests, the rest set up as a framework; see [Brain network](#brain-network).*
-- **Consumer hardware.** Developed and tested on a PC with 32 GB RAM and a 12 GB graphics card.
+- **Feelings arise in their own brain regions.** Emotions are neither instructions to the language model nor a steering of it. They arise in their own building blocks, such as the nuclei of the amygdala and the insula, and act on attention, memory and decisions the way they do in the brain.
+- **Reading like a person.** Typed text is an image for Anima. It passes the whole visual pathway, from the light-sensitive cells of the retina to the area that recognises word forms. There is no shortcut into language: Anima reads letter by letter with small jumps of the gaze, as people do.
+- **Windows in the visual field.** With [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), Anima sees chat, browser and documents as windows floating in the visual field and opens, closes and moves them. Their sound reaches the inner ear directly.
+- **Timing as in the brain.** Signals need time to travel, and the connections carry the delays measured in humans. Processes therefore take as long as they do in people: a written word reaches the vocabulary after 185 ms.
+- **Memory through the hippocampus.** Experiences are stored through the hippocampus and consolidated during sleep. The cortex alone can recall them only after two nights, as in the brain.
+- **Two hemispheres and a corpus callosum.** Each hemisphere has its own building blocks. They exchange information only through the corpus callosum, and the language model sits on the left only.
+- **Self-correction on a separate track.** In the current system Anima re-checks answers the user marked as wrong during pauses and follows up with an improved answer, or explains why the original answer holds. The mechanism is also available as a separate project: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
+- **Consumer hardware.** Designed to run on a home PC; the current system runs on one with 32 GB RAM and a 12 GB graphics card.
 
 ## Current results
 
-*As of 16 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
+*As of 20 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
 
-<p align="center"><img src="bilder/first-word-test-runs.png" alt="Time to first word in 17 test runs of the test bed" width="100%"></p>
-
-- **Response time in the test bed.** In 17 scripted test runs of 14 messages each, the time from sending a message to the first word of the answer fell from 6 to 25 s to mostly 2.0 to 3.3 s. All brain components together take 0.13 to 0.4 s; most of the remaining time is the language model reading the new part of the conversation. Method and breakdown: [Measurements](docs/measurements.md#measurements).
-- **Speaking (first measurements).** The test bed now speaks. The answer is voiced piece by piece with Qwen3-TTS (C++ implementation on the graphics card), with short filler words while the rest is still being planned. The voice runs about 9 times faster than real time; the first sound of a piece comes after 0.04 s. Still open: in full operation, with language model, hearing and voice running together, the first word came only after 11 to 23 s in two scripted spoken trials, because graphics memory and main memory were full. Details: [Measurements](docs/measurements.md#measurements).
-- **Hearing.** The sister project [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) is connected to the test bed. It signals when it is Anima's turn (median 0.55 s after the speaker stops), who is speaking and whether a voice sounds joyful or sad; a cough does not count as speech, and Anima's own voice does not count as an interruption. Measured so far only with recordings and a speech database; numbers and method are published there.
+- **Understanding language and seeing are built.** Both sections now compute: the whole visual pathway from the retina to the recognition of objects, faces and bodies, the pathway for place and motion, gaze control with eye muscles and reflexes, and language understanding from word form to sentence structure and meaning. All 549 automated tests pass.
+- **Timings match human measurements.** A written word reaches the vocabulary after 185 ms (humans: 180 to 200 ms). A grammatical error shows up after about 600 ms and a surprising meaning after about 400 ms, as in recordings from the human brain. In a garden-path sentence Anima first takes the wrong reading and then corrects it. Comparing numbers shows the distance effect known from people, and the gap between two speakers is about 200 ms, as in human conversation.
+- **Gaze.** Eye jumps take 25 to 96 ms depending on their size. The delay before a jump is about 200 ms when a point is being fixated and about 100 ms when it is not, matching human data.
+- **Real conduction times and missing connections.** More than 1,200 connections now carry delays measured in humans. 18 strong connections from a fibre map of 1,065 people were missing from the network and have been added.
+- **Honest limits.** Every test passes on its own, but no building block has yet run for hours together with the whole brain. Camera and microphone are empty slots, so Anima sees and hears nothing of the world except the windows of Second Sight. Two values of the visual cortex have missed the plan slightly since the real delays were added. Still to be built: hearing, speaking, understanding others, the rest of thinking, the cerebellum, movement and the body.
 
 ## Components
 
-| Component | Function | Status |
+| Section of the brain | What it does in Anima | Status |
 | --- | --- | --- |
-| Language model | Qwen 4 35B-A3B, local, on the Strata inference engine; previous model kept as fallback; in the rebuild a more strongly compressed version of Qwen 4 | in use |
-| Emotional state | 21 emotion directions for short-term emotions and slowly changing attitudes towards people, applied as steering vectors; new are drive and a permanent attachment to the user with a fixed lower bound (see [Drive and attachment](docs/how-it-works.md#drive-and-attachment)) | in use; 19 directions measured for Qwen 4, the 2 new ones being measured |
-| Memory | conversation memory with source (experienced, read, heard), action record with claim checker, retrieval by meaning, rule book, summary at shutdown | in use; new layers built, in testing |
-| Autonomous idle time | Anima decides independently what to do; a wish from the user comes first; interrupted rounds are continued instead of discarded | built; in testing |
-| Self-correction | separate context for re-checking answers the user marked as wrong | built; in testing |
-| Tools | web reading, notes, calculation, own calendar | in use |
-| Voice | voice messages, speaker recognition per segment, pre-processing during recording, read-aloud, text-only / text-plus-voice switch | built; not yet tested with a real microphone. Free conversation like a phone call: planned |
-| Perception | image input; music as a concept | images built in |
-| Sleep | queue of unprocessed experiences that grows during the day and is worked through during sleep; sleep cycles with phases; dreams are stored with their source, never as fact | built; real conversation test pending |
-| Small specialist models | English guard; a small learned head that decides before the first word whether to look something up first or answer directly; steering direction for a natural way of speaking | guard and head built in; speaking style in the rebuild |
-| Brain components | rebuild modelled on the brain, see [below](docs/brain-rebuild.md#rebuild-modelled-on-the-brain) | test bed; 313 of 571 building blocks already compute, the rest set up as a framework |
+| Wakefulness, body and neuromodulators | brainstem, hypothalamus, inner clock and messenger substances such as dopamine and noradrenaline | computing |
+| Emotion | nuclei of the amygdala, insula and related regions; feelings arise here | computing |
+| Selection | basal ganglia: go and no-go, learning from reward | computing |
+| Memory and sleep | hippocampus, entorhinal cortex, sense of place, consolidation during sleep | computing |
+| Understanding language | word forms, vocabulary, sentence structure, meaning, conversation | computing |
+| Seeing | retina, visual cortex, pathways for form and for place and motion, gaze | computing |
+| Thinking | frontal lobe: goals, planning, stopping, working memory | partly computing |
+| Hearing | set up in the brain network; available on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | set up |
+| Speaking, understanding others |  | set up |
+| Cerebellum, movement, body | the two cerebellar parts for gaze already compute | set up |
+| Language model | Qwen 4, local; only the language area on the left | in use |
+| [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | application windows in the visual field, sound at the inner ear | computing |
+| [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | written text directly into the vocabulary | set up, switched off |
 
 ## Documentation
 
@@ -89,9 +92,9 @@ The front page gives an overview. Details are on separate pages so that this pag
 
 | Page | Content |
 | --- | --- |
-| [Rebuild modelled on the brain](docs/brain-rebuild.md) | starting point, core idea, two hemispheres, brain parts, test bed |
-| [How Anima works](docs/how-it-works.md) | drive and attachment, the computer as a body, motivation |
-| [Measurements](docs/measurements.md) | test system, results with method, emotion directions, development history, model policy |
+| [Rebuild modelled on the brain](docs/brain-rebuild.md) | plan, sections, state of the rebuild, reading through the eyes, real conduction times |
+| [How Anima works](docs/how-it-works.md) | the earlier system: the computer as a body, motivation |
+| [Measurements](docs/measurements.md) | measurements of the earlier system and the first test bed |
 | [Roadmap](docs/roadmap.md) | stages, next steps, planned features |
 | [Concept, principles and vision](docs/principles.md) | Homo symnoeticus, AI as a tool for people, a personal companion for everyone |
 | [Technical disclosure](docs/technical-disclosure.md) | full architecture description published as prior art (English), with figures and the complete module network; archived on Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |

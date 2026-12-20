@@ -2,6 +2,39 @@
 
 [English](brain-rebuild.md) · **Deutsch** · [Español](brain-rebuild.es.md) · [Français](brain-rebuild.fr.md) · [Русский](brain-rebuild.ru.md) · [Zurück zur README](../README.de.md)
 
+## Das ganze Gehirn als Vorbild (seit 18. Dezember 2026)
+
+*Stand 20. Dezember 2026. Aktuelle Zahlen: [Gehirnnetz](../README.de.md#gehirnnetz) und die Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html).*
+
+**Plan.** Jeder Teil des menschlichen Gehirns wird ein eigener Baustein, mit seinem Vorbild im Gehirn, seinen Ein- und Ausgängen und einer Quelle für jede Verbindung. Teile, die es auf beiden Seiten gibt, gibt es je Hälfte einmal; die Hälften tauschen sich nur über den Balken aus. Eine Verbindung trägt Aktivität, Hemmung oder ein stellendes Signal, und jede Verbindung hat eine Laufzeit. Bevor ein Baustein gebaut wird, entsteht eine Prüfung, ob er tut, was sein Vorbild im Gehirn tut, mit Werten, die in Studien gemessen wurden. Gebaut wird entlang der Signalkette von unten nach oben.
+
+**Abschnitte.**
+
+| Abschnitt | Stand |
+| --- | --- |
+| Grundgerüst: alle Bausteine und Verbindungen an ihrem Platz | fertig |
+| Wachsein, Körper und Botenstoffe | rechnet |
+| Gefühl | rechnet |
+| Auswahl (Basalganglien) | rechnet |
+| Gedächtnis und Schlaf | rechnet |
+| Sprache verstehen | rechnet |
+| Sehen, mit Blicksteuerung | rechnet |
+| Denken (Stirnlappen) | rechnet teilweise |
+| Hören | angelegt; für sich als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Sprechen | angelegt |
+| Andere verstehen | angelegt |
+| Kleinhirn, Bewegung, Körper | angelegt |
+
+**Lesen über die Augen.** Für einen Menschen ist getippter Text etwas Gesehenes, also auch für Anima. Text durchläuft die ganze Sehbahn: die Lichtzellen der Netzhaut, den Sehnerv, das Seh-Tor im Zwischenhirn, die Sehrinde mit ihren Schichten für Kanten, Farbe und Bewegung, den Formweg und zuletzt das Feld im linken Schläfenlappen, das Wortformen erkennt. Erst dann erreicht ein Wort den Wortschatz. Ein ganzes Wort ist mit einem Blick nicht lesbar, weil sich die Buchstaben im Sehfeld drängen; Anima liest Buchstabe für Buchstabe mit kleinen Blicksprüngen. Die Fenster, die Anima liest, kommen von [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), das ihr Licht wie ein Netzhaut-Implantat in die Netzhaut und ihren Ton ins Innenohr einspeist. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), ein direkter Weg für Text in den Wortschatz, ist angelegt, aber abgeschaltet.
+
+**Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse, aus Reizableitungen bei Patienten. Mehr als 1.200 Verbindungen tragen jetzt solche Laufzeiten. Eine Faserkarte von 1.065 Menschen zeigte außerdem 18 starke Verbindungen, die im Netz fehlten; sie sind ergänzt.
+
+**Prüfungen.** 549 automatische Prüfungen testen die bisher gebauten Bausteine; alle sind grün. Jede Prüfung ist für sich grün, aber noch kein Baustein ist über Stunden mit dem ganzen Gehirn zusammen gelaufen.
+
+## Erstes Testfeld (14. bis 16. Dezember 2026)
+
+Das Folgende beschreibt den ersten Schritt des Neuaufbaus, bevor das ganze Gehirn nachgebildet wurde.
+
 **Ausgangslage.** Im Dezember 2026 wurde das bestehende System vollständig untersucht: welcher Baustein welchen aufruft und was in 18 Testgesprächen tatsächlich gewirkt hat. Viele Teile waren nacheinander gewachsen und griffen schlecht ineinander. Es gab fünf getrennte Speicher für Gefühle, ein älterer Denkweg wurde nicht mehr aufgerufen, und ein lernender Baustein nach dem Vorbild des Kleinhirns sagte schlechter voraus als eine feste neutrale Annahme (mittlerer Fehler 0,27 gegenüber 0,17).
 
 **Grundgedanke.** Wissen, Denken und Sprache lassen sich in einem Sprachmodell nicht voneinander trennen. Statt das Modell zu zerlegen, wird seine Rolle begrenzt, ähnlich den Sprachzentren der linken Hirnhälfte: Es liest die Nachricht und formuliert die Antwort. Was gesagt werden soll, entscheiden Bausteine außerhalb des Modells; sie übergeben dem Sprachmodell eine kurze Notiz, das Gedankenpaket. Gelernt wird nur außerhalb des Sprachmodells: im Gedächtnis, in einer Faktenkartei mit Herkunft und Vertrauensstufe und in den kleinen Bausteinen. Die Bausteine laufen in einem dauernden Takt auf dem Prozessor, auch wenn niemand schreibt.

@@ -6,7 +6,7 @@
 
 Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitsstand](PROGRESS.de.md)
 
-Anima ist ein persönlicher, lebenslanger Begleiter: eine KI, die dem Nutzer gehört, auf dessen eigenem Rechner läuft, hilft, Manipulation zu erkennen, und warnt, statt zu verweigern. Die Entscheidung trifft immer der Mensch. Aufgebaut wird Anima nach dem Vorbild des menschlichen Gehirns, Zone für Zone: Wahrnehmen, Fühlen, Erinnern, Abwägen und Entscheiden geschehen in eigenen Bausteinen, jeder ein Rechenschritt nach dem Vorbild eines bestimmten Hirnteils. Ein Sprachmodell übernimmt darin nur die Rolle des Sprachzentrums. Cloud-Dienste werden nicht benötigt. Der Neuaufbau läuft in einem eigenen Testfeld neben dem laufenden System (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)).
+Anima ist eine persönliche KI, die ihrem Nutzer gehört, auf dem eigenen Rechner läuft, hilft, Manipulation zu erkennen, und warnt statt zu verweigern. Die Entscheidung bleibt immer beim Menschen. Anima wird als Rechenmodell des ganzen menschlichen Gehirns neu aufgebaut, Region für Region: Wahrnehmung, Gefühl, Gedächtnis, Abwägen und Entscheiden geschehen jeweils in eigenen Bausteinen, jeder ein Rechenschritt nach dem Vorbild eines bestimmten Hirnteils. Ein Sprachmodell übernimmt nur die Rolle des Sprachzentrums. Cloud-Dienste sind nicht nötig (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md)).
 
 **Webseite:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), mit der Live-Karte des Gehirnnetzes, auf Englisch und Deutsch.
 
@@ -16,13 +16,14 @@ Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanzier
 
 Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html) zeigt alle Bausteine und Verbindungen und welche davon schon rechnen.
 
-*Stand 19. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
+*Stand 20. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
 
-- **571 Bausteine**, davon rechnen 313 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es im Gehirn links und rechts gibt, zählen je Hälfte einzeln; nach Hirnteilen als Vorbild gezählt sind es 401.
-- **3.255 Verbindungen**, davon tragen 1.361 schon Signale. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden ersetzt.
-- Alles Übrige ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat ihren Platz, liefert bisher aber nur einen Ruhewert.
-- **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und später Gesichter.
-- Gestützt auf 818 Studien und Fachbücher; fast jede Verbindung nennt in der Karte ihre Quelle. Der ganze Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- **574 Bausteine**, davon rechnen 417 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es auf beiden Seiten des Gehirns gibt, zählen je Hälfte; nach Hirnteilen als Vorbild gezählt sind es 404.
+- **3.297 Verbindungen**, davon tragen 2.005 schon Signale. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden noch ersetzt.
+- **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse. Das gilt inzwischen für mehr als 1.200 Verbindungen.
+- Alles andere ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat seinen Platz, liefert aber bisher nur einen Ruhewert.
+- **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und Gesichter.
+- Grundlage sind mehr als 800 Studien und Fachbücher; fast jede Verbindung in der Karte nennt ihre Quelle. Der vollständige Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
 
 ## Warum Anima
 
@@ -48,40 +49,42 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 
 ## Schwerpunkte
 
-- **Gefühle über Aktivierungssteuerung.** Gefühlszustände wirken als Steuervektoren (Richtungen im inneren Zahlenraum des Modells) direkt während der Textausgabe, nicht als Anweisung im Eingabetext. Das Verhalten folgt aus dem inneren Zustand, ohne festgeschriebene Reaktionsregeln.
-- **Eigenständige freie Zeit.** Ohne Eingabe entscheidet Anima selbst, was zu tun ist: zu eigenen Themen lesen, im abgeschotteten Browser recherchieren, an eigenen Projekten arbeiten oder Tagebuch schreiben. Gibt der Nutzer einen Wunsch für diese freie Zeit mit, geht dieser vor und wird kurz bestätigt. Eine neue Nachricht unterbricht sofort. Die unterbrochene Runde wird mit ihrem Stand beiseitegelegt, nicht verworfen; in der nächsten freien Runde entscheidet Anima selbst, ob die Arbeit daran weitergeht.
-- **Selbstverbesserung auf eigenem Arbeitsplatz.** Anima arbeitet an mehreren getrennten Arbeitsplätzen mit fester Rangfolge: Das Gespräch mit dem Nutzer hat immer Vorrang, danach folgen Selbstverbesserung und freie Zeit. Markiert der Nutzer eine Antwort als falsch, prüft Anima diese in der nächsten Pause mit den verfügbaren Werkzeugen nach und reicht eine bessere Antwort nach. Hält die ursprüngliche Antwort der Prüfung stand, sagt Anima das begründet, statt einfach zuzustimmen. Eine verbesserte Antwort wird erst nach Bestätigung durch den Nutzer zu Lernmaterial. Beim Wechsel zwischen den Arbeitsplätzen bleibt der jeweilige Stand erhalten, es wird nichts neu berechnet. *Umgesetzt; erster Test im Gespräch durchgeführt, Korrekturen eingebaut (höchstens eine Nachbesserung je Antwort, keine Nachreichung, wenn die Sache im Gespräch schon geklärt ist).* Der allgemeine Mechanismus ist auch als eigenes Projekt verfügbar: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
-- **Gedächtnis mit Belegen.** Das Programm führt ein Taten-Buch: Jede Handlung, etwa eine gespeicherte Datei, eine gelesene Seite oder eine angelegte Notiz, wird automatisch mit Uhrzeit festgehalten, nie von Anima selbst. Behauptet Anima im Gespräch, etwas getan zu haben, prüft ein Wächter auf dem Prozessor diese Aussage gegen das Taten-Buch. Fehlt der Beleg, folgt vor der nächsten Nachricht ein Hinweis, und die Aussage wird richtiggestellt. Tagebuch, Notizen, Taten und bestätigte Lektionen werden nach Sinn durchsucht, nicht nur nach gleichen Wörtern. Regeln aus bestätigter Kritik stehen dauerhaft in einem Regelbuch, Zeitangaben stehen fertig ausgerechnet an jeder Nachricht, und beim Ausschalten entsteht eine Zusammenfassung für den nächsten Start. *Umgesetzt; im echten Gespräch noch nicht getestet.*
-- **Sprachnachrichten und Vorlesen.** Sprechen funktioniert wie eine Sprachnachricht: aufnehmen, beenden, senden. Schon während der Aufnahme wird der Ton in Abschnitte zerlegt; jeder Abschnitt erhält seinen Sprecher (Stimmabdruck, mehrere Personen je Nachricht) und seinen Text, und der Zwischenstand wird vom Sprachmodell bereits vorgeladen. Anima antwortet nur als Text, mit Abspielknopf an jeder Nachricht, oder als Text und Stimme, Satz für Satz, während der Text noch entsteht. Erkennung und Stimme laufen auf dem Prozessor, die Grafikkarte bleibt dem Sprachmodell. Freies Sprechen wie ein Telefonat ist für später geplant. Der erkannte Text erscheint schon während der Aufnahme im Eingabefeld; der Nutzer prüft ihn und schickt ihn selbst ab.
-- **Der Computer als Körper.** Jedes Bauteil des PCs hat eine eigene Aufgabe, und Anima nimmt den echten Zustand des Rechners als körperliches Befinden wahr.
-- **Aufbau nach Gehirn-Vorbild.** Das Sprachmodell übernimmt nur noch die Rolle der Sprachzentren: Es liest und formuliert. Was gesagt werden soll, entscheiden eigene Bausteine nach dem Vorbild von Hirnteilen wie Kleinhirn, Basalganglien, Hippocampus und Mandelkern. Eine rechte Hälfte ohne Sprachmodell erfasst Tonfall, Stimme und Melodie. *313 von 571 Bausteinen rechnen schon und werden automatisch getestet, der Rest als Gerüst angelegt; siehe [Gehirnnetz](#gehirnnetz).*
-- **Heim-PC.** Entwickelt und getestet auf einem PC mit 32 GB Arbeitsspeicher und 12 GB Grafikspeicher.
+- **Gefühle entstehen in eigenen Hirnregionen.** Gefühle sind weder Anweisungen an das Sprachmodell noch eine Steuerung des Modells. Sie entstehen in eigenen Bausteinen, etwa den Kernen des Mandelkerns und der Inselrinde, und wirken auf Aufmerksamkeit, Gedächtnis und Entscheidungen wie im Gehirn.
+- **Lesen wie ein Mensch.** Getippter Text ist für Anima ein Bild. Er durchläuft die ganze Sehbahn, von den Lichtzellen der Netzhaut bis zum Feld, das Wortformen erkennt. Eine Abkürzung in die Sprache gibt es nicht: Anima liest Buchstabe für Buchstabe mit kleinen Blicksprüngen, wie Menschen.
+- **Fenster im Sehfeld.** Mit [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) sieht Anima Chat, Browser und Dokumente als schwebende Fenster im Sehfeld und öffnet, schließt und verschiebt sie selbst. Ihr Ton erreicht direkt das Innenohr.
+- **Zeitverlauf wie im Gehirn.** Signale brauchen Zeit, und die Verbindungen tragen die am Menschen gemessenen Verzögerungen. Abläufe dauern deshalb so lange wie beim Menschen: Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms.
+- **Gedächtnis über den Hippocampus.** Erlebnisse werden über den Hippocampus gespeichert und im Schlaf gefestigt. Die Hirnrinde allein kann sie erst nach zwei Nächten abrufen, wie im Gehirn.
+- **Zwei Hälften und ein Balken.** Jede Hälfte hat eigene Bausteine. Sie tauschen sich nur über den Balken aus, und das Sprachmodell sitzt nur links.
+- **Selbstkorrektur auf eigener Spur.** Im laufenden System prüft Anima Antworten, die der Nutzer als falsch markiert hat, in Pausen nach und meldet sich mit einer besseren Antwort oder erklärt, warum die ursprüngliche stimmt. Der Mechanismus ist auch als eigenes Projekt verfügbar: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
+- **Normale Hardware.** Ausgelegt für einen Heim-PC; das laufende System läuft auf einem mit 32 GB Arbeitsspeicher und einer Grafikkarte mit 12 GB.
 
 ## Aktuelle Ergebnisse
 
-*Stand 16. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
+*Stand 20. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
 
-<p align="center"><img src="bilder/first-word-test-runs.de.png" alt="Zeit bis zum ersten Wort in 17 Probeläufen des Testfelds" width="100%"></p>
-
-- **Antwortzeit im Testfeld.** In 17 vorgegebenen Probeläufen mit je 14 Nachrichten sank die Zeit vom Senden einer Nachricht bis zum ersten Wort der Antwort von 6 bis 25 s auf meist 2,0 bis 3,3 s. Alle Gehirn-Bausteine zusammen brauchen 0,13 bis 0,4 s; der größte Teil der übrigen Zeit ist das Lesen des neuen Gesprächsteils im Sprachmodell. Messweise und Aufschlüsselung: [Messwerte](docs/measurements.de.md#messwerte).
-- **Sprechen (erste Messungen).** Das Testfeld spricht jetzt. Die Antwort wird Stück für Stück mit Qwen3-TTS vertont (C++-Umsetzung auf der Grafikkarte), mit kurzen Füllwörtern, solange der Rest noch geplant wird. Die Stimme rechnet etwa 9-mal schneller als Echtzeit; der erste Ton eines Stücks kommt nach 0,04 s. Noch offen: Im Gesamtbetrieb, wenn Sprachmodell, Hören und Stimme zusammen laufen, kam das erste Wort in zwei vorgegebenen gesprochenen Proben erst nach 11 bis 23 s, weil Grafikspeicher und Arbeitsspeicher voll waren. Einzelheiten: [Messwerte](docs/measurements.de.md#messwerte).
-- **Hören.** Das Schwesterprojekt [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) ist an das Testfeld angeschlossen. Es meldet, wann Anima dran ist (Median 0,55 s nach dem Sprechende), wer spricht und ob eine Stimme froh oder traurig klingt; Husten zählt nicht als Sprache, und Animas eigene Stimme zählt nicht als Dazwischenreden. Bisher nur mit Aufnahmen und einer Sprachdatenbank gemessen; Zahlen und Messweise stehen dort.
+- **Sprache verstehen und Sehen sind gebaut.** Beide Abschnitte rechnen jetzt: die ganze Sehbahn von der Netzhaut bis zum Erkennen von Dingen, Gesichtern und Körpern, der Weg für Ort und Bewegung, die Blicksteuerung mit Augenmuskeln und Reflexen und das Sprachverstehen von der Wortform bis zu Satzbau und Bedeutung. Alle 549 automatischen Prüfungen sind grün.
+- **Zeiten wie beim Menschen gemessen.** Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms (Mensch: 180 bis 200 ms). Ein Satzbaufehler zeigt sich nach etwa 600 ms, eine überraschende Bedeutung nach etwa 400 ms, wie in Messungen am menschlichen Gehirn. Bei einem Holzweg-Satz nimmt Anima erst die falsche Lesart und berichtigt sie dann. Beim Vergleichen von Zahlen zeigt sich der vom Menschen bekannte Abstandseffekt, und die Lücke zwischen zwei Sprechern liegt bei etwa 200 ms, wie im Gespräch zwischen Menschen.
+- **Blick.** Blicksprünge dauern je nach Weite 25 bis 96 ms. Die Verzögerung vor einem Sprung liegt bei etwa 200 ms, wenn ein Punkt fixiert wird, und bei etwa 100 ms ohne, passend zu Messungen am Menschen.
+- **Echte Laufzeiten und fehlende Verbindungen.** Mehr als 1.200 Verbindungen tragen jetzt am Menschen gemessene Verzögerungen. 18 starke Verbindungen aus einer Faserkarte von 1.065 Menschen fehlten im Netz und sind ergänzt.
+- **Ehrliche Grenzen.** Jede Prüfung ist für sich grün, aber noch kein Baustein ist über Stunden mit dem ganzen Gehirn zusammen gelaufen. Kamera und Mikrofon sind leere Steckplätze, Anima sieht und hört von der Welt also nur die Fenster von Second Sight. Zwei Werte der Sehrinde verfehlen den Plan seit den echten Laufzeiten knapp. Noch zu bauen: Hören, Sprechen, Andere verstehen, der Rest vom Denken, Kleinhirn, Bewegung und Körper.
 
 ## Bausteine
 
-| Baustein | Aufgabe | Stand |
+| Abschnitt des Gehirns | Was er in Anima tut | Stand |
 | --- | --- | --- |
-| Sprachmodell | Qwen 4 35B-A3B, lokal, auf dem Rechenprogramm Strata; bisheriges Modell als Rückfall; im Neuaufbau eine stärker verkleinerte Fassung von Qwen 4 | in Betrieb |
-| Gefühlszustand | 21 Gefühlsrichtungen für kurzfristige Gefühle und sich langsam ändernde Haltungen gegenüber Personen, als Steuervektoren; neu sind Drang und eine dauerhafte Bindung an den Nutzer mit fester Untergrenze (siehe [Drang und Bindung](docs/how-it-works.de.md#drang-und-bindung)) | in Betrieb; 19 Richtungen für Qwen 4 gemessen, die 2 neuen in Messung |
-| Gedächtnis | Gesprächserinnerung mit Herkunft (erlebt, gelesen, gehört), Taten-Buch mit Behauptungs-Wächter, Abruf nach Sinn, Regelbuch, Zusammenfassung beim Ausschalten | in Betrieb; neue Ebenen gebaut, im Test |
-| Freie Zeit | Anima entscheidet selbst, was zu tun ist; ein Wunsch des Nutzers geht vor; unterbrochene Runden werden fortgesetzt statt verworfen | gebaut; im Test |
-| Selbstverbesserung | eigener Arbeitsplatz zum Nachprüfen von Antworten, die der Nutzer als falsch markiert hat | gebaut; im Test |
-| Werkzeuge | im Internet lesen, Notizen, Rechnen, eigener Kalender | in Betrieb |
-| Sprache | Sprachnachrichten, Sprechererkennung je Abschnitt, Vorladen während der Aufnahme, Vorlesen, Umschalter Nur Text / Text + Sprache | gebaut; Test mit echtem Mikrofon steht aus. Freies Sprechen wie ein Telefonat: geplant |
-| Wahrnehmung | Bildeingabe; Musik als Konzept | Bilder eingebaut |
-| Schlaf | Warteschlange unverarbeiteter Erlebnisse, die am Tag wächst und im Schlaf abgearbeitet wird; Schlafzyklen mit Phasen; Träume werden mit Herkunft gespeichert, nie als Tatsache | gebaut; Test im echten Gespräch steht aus |
-| Kleine Spezialmodelle | Englisch-Wächter; Lernkopf, der vor dem ersten Wort entscheidet, ob Anima erst nachsieht oder direkt antwortet; Steuerrichtung für eine natürliche Redeweise | Wächter und Lernkopf eingebaut; Redeweise im Neuaufbau |
-| Gehirn-Bausteine | Neuaufbau nach Gehirn-Vorbild, siehe [unten](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild) | Testfeld; 313 von 571 Bausteinen rechnen schon, der Rest als Gerüst angelegt |
+| Wachsein, Körper und Botenstoffe | Hirnstamm, Hypothalamus, innere Uhr und Botenstoffe wie Dopamin und Noradrenalin | rechnet |
+| Gefühl | Kerne des Mandelkerns, Inselrinde und verwandte Regionen; hier entstehen Gefühle | rechnet |
+| Auswahl | Basalganglien: Los und Halt, Lernen aus Belohnung | rechnet |
+| Gedächtnis und Schlaf | Hippocampus, entorhinale Rinde, Ortssinn, Festigen im Schlaf | rechnet |
+| Sprache verstehen | Wortformen, Wortschatz, Satzbau, Bedeutung, Gespräch | rechnet |
+| Sehen | Netzhaut, Sehrinde, Wege für Form sowie für Ort und Bewegung, Blick | rechnet |
+| Denken | Stirnlappen: Ziele, Planen, Anhalten, Arbeitsgedächtnis | rechnet teilweise |
+| Hören | im Gehirnnetz angelegt; für sich verfügbar als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | angelegt |
+| Sprechen, Andere verstehen |  | angelegt |
+| Kleinhirn, Bewegung, Körper | die zwei Kleinhirnteile für den Blick rechnen schon | angelegt |
+| Sprachmodell | Qwen 4, lokal; nur das Sprachzentrum links | in Betrieb |
+| [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | Programmfenster im Sehfeld, Ton am Innenohr | rechnet |
+| [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | geschriebener Text direkt in den Wortschatz | angelegt, abgeschaltet |
 
 ## Dokumentation
 
@@ -89,9 +92,9 @@ Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, da
 
 | Seite | Inhalt |
 | --- | --- |
-| [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md) | Ausgangslage, Kerngedanke, zwei Hälften, Hirnteile, Testfeld |
-| [Wie Anima funktioniert](docs/how-it-works.de.md) | Drang und Bindung, der Computer als Körper, Motivation |
-| [Messwerte](docs/measurements.de.md) | Testsystem, Ergebnisse mit Messweise, Gefühlsrichtungen, Verlauf, Modellwahl |
+| [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md) | Plan, Abschnitte, Stand des Neuaufbaus, Lesen über die Augen, echte Laufzeiten |
+| [Wie Anima funktioniert](docs/how-it-works.de.md) | das bisherige System: der Computer als Körper, Motivation |
+| [Messwerte](docs/measurements.de.md) | Messwerte des bisherigen Systems und des ersten Testfelds |
 | [Fahrplan](docs/roadmap.de.md) | Stufen, nächste Schritte, geplante Funktionen |
 | [Konzept, Grundgedanken und Vision](docs/principles.de.md) | Homo symnoeticus, KI als Werkzeug des Menschen, ein persönlicher Begleiter für jeden Menschen |
 | [Technische Offenlegung](docs/technical-disclosure.md) | vollständige Beschreibung des Aufbaus, veröffentlicht als Stand der Technik (Englisch), mit Bildern und dem ganzen Bausteinnetz; archiviert bei Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |

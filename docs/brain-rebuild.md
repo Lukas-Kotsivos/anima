@@ -2,6 +2,39 @@
 
 **English** · [Deutsch](brain-rebuild.de.md) · [Español](brain-rebuild.es.md) · [Français](brain-rebuild.fr.md) · [Русский](brain-rebuild.ru.md) · [Back to README](../README.md)
 
+## The whole brain as a model (since 18 December 2026)
+
+*As of 20 December 2026. Current figures: [Brain network](../README.md#brain-network) and the map on the [website](https://lukas-kotsivos.github.io).*
+
+**Plan.** Every part of the human brain becomes its own building block, with its model in the brain, its inputs and outputs and a source for each connection. Parts that exist on both sides of the brain exist once per hemisphere; the hemispheres exchange information only through the corpus callosum. A connection carries activity, inhibition or a modulating signal, and each connection has a delay. Before a block is built, a test is written that checks whether it does what its model does in the brain, using values measured in studies. The build follows the signal chain from the bottom up.
+
+**Sections.**
+
+| Section | State |
+| --- | --- |
+| Framework: all building blocks and connections in place | done |
+| Wakefulness, body and neuromodulators | computing |
+| Emotion | computing |
+| Selection (basal ganglia) | computing |
+| Memory and sleep | computing |
+| Understanding language | computing |
+| Seeing, with gaze control | computing |
+| Thinking (frontal lobe) | partly computing |
+| Hearing | set up; on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Speaking | set up |
+| Understanding others | set up |
+| Cerebellum, movement, body | set up |
+
+**Reading through the eyes.** For a person, typed text is something seen, so it is for Anima too. Text passes the whole visual pathway: the light-sensitive cells of the retina, the optic nerve, the visual gate in the thalamus, the visual cortex with its layers for edges, colour and motion, the form pathway and finally the area in the left temporal lobe that recognises word forms. Only then does a word reach the vocabulary. A whole word cannot be read in one glance, because letters crowd each other in the visual field; Anima reads letter by letter with small jumps of the gaze. The windows that Anima reads come from [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), which feeds their light into the retina like a retinal implant and their sound into the inner ear. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), a direct route for text into the vocabulary, is set up but switched off.
+
+**Real conduction times.** Wherever human measurements exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse, taken from stimulation recordings in patients. More than 1,200 connections now carry such delays. A fibre map of 1,065 people also showed 18 strong connections that were missing from the network; they have been added.
+
+**Tests.** 549 automated tests check the blocks built so far; all of them pass. Every test passes on its own, but no block has yet run for hours together with the whole brain.
+
+## First test bed (14 to 16 December 2026)
+
+The following describes the first step of the rebuild, before the whole brain was modelled.
+
 **Starting point.** In December 2026 the existing system was analysed in full: which component calls which, and what actually had an effect in 18 test conversations. Many parts had grown one after another and did not work well together. There were five separate stores for emotions, an older reasoning path was no longer called, and a learning component modelled on the cerebellum predicted worse than a fixed neutral guess (mean error 0.27 against 0.17).
 
 **Core idea.** Knowledge, thinking and language cannot be separated inside a language model. Instead of taking the model apart, its role is limited, similar to the language areas of the left hemisphere: it reads the message and phrases the answer. What is to be said is decided by components outside the model; they pass the language model a short note, the thought packet. Learning happens only outside the language model: in memory, in a fact index with source and trust level, and in the small components. The components run on a continuous clock on the processor, even when nobody is writing.

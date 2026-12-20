@@ -6,7 +6,7 @@
 
 Trabajo actual, problemas encontrados y cómo se resolvieron: [Registro de progreso](PROGRESS.es.md)
 
-Anima es un compañero personal para toda la vida: una IA que pertenece al usuario, funciona en su propio ordenador, ayuda a reconocer la manipulación y advierte en lugar de negarse. La decisión siempre la toma la persona. Anima se construye según el modelo del cerebro humano, zona por zona: percibir, sentir, recordar, sopesar y decidir ocurren en componentes propios, cada uno un cálculo inspirado en una parte concreta del cerebro. Un modelo de lenguaje solo asume el papel del área del lenguaje. No necesita servicios en la nube. La reconstrucción se realiza en un banco de pruebas propio junto al sistema en funcionamiento (ver [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro)).
+Anima es una IA personal que pertenece a su usuario, funciona en su propio ordenador, ayuda a reconocer la manipulación y advierte en lugar de negarse. La decisión siempre queda en manos de la persona. Anima se está reconstruyendo como un modelo computacional de todo el cerebro humano, región por región: la percepción, la emoción, la memoria, la ponderación y la decisión ocurren cada una en sus propios componentes, cada uno un cálculo basado en una parte concreta del cerebro. Un modelo de lenguaje solo asume el papel del área del lenguaje. No se necesitan servicios en la nube (véase [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md)).
 
 **Sitio web:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), con el mapa en vivo de la red cerebral, en inglés y alemán.
 
@@ -16,13 +16,14 @@ El proyecto lo lleva a cabo un investigador independiente y se financia de forma
 
 Cada parte del cerebro ya tiene su lugar en Anima. El mapa interactivo del [sitio web](https://lukas-kotsivos.github.io) muestra todos los componentes y conexiones y cuáles ya calculan.
 
-*Estado a 19 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
+*Estado: 20 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
 
-- **571 componentes**, 313 de ellos ya calculan: su propio cálculo funciona y se prueba, pero aún no están conectados con todo aquello con lo que trabajan en el cerebro. Ninguna parte está terminada todavía. Las partes que existen a ambos lados del cerebro cuentan una vez por hemisferio; contando las partes del cerebro usadas como modelo, son 401.
-- **3.255 conexiones**, 1.361 de ellas ya transmiten señales. 42 de estas son provisionales: hoy están cableadas de otra forma que en el cerebro y se sustituirán.
-- Todo lo demás está **preparado** como estructura: cada componente y cada conexión tiene su lugar, pero por ahora solo devuelve un valor de reposo.
-- **Dos hemisferios.** El modelo de lenguaje está solo a la izquierda. El hemisferio derecho no es un modelo de lenguaje a propósito; se ocupa del tono, la voz, la melodía y más adelante de los rostros.
-- Basado en 818 estudios y libros de texto; casi cada conexión del mapa indica su fuente. La arquitectura completa está publicada como estado de la técnica en la [divulgación técnica](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- **574 componentes**, 417 de ellos ya calculan: su propio cálculo funciona y se prueba, pero aún no están conectados con todo aquello con lo que trabajan en el cerebro. Ninguna parte está terminada todavía. Las partes que existen en ambos lados del cerebro cuentan una vez por hemisferio; contadas por las partes del cerebro que sirven de modelo, son 404.
+- **3.297 conexiones**, 2.005 de ellas ya transmiten señales. 42 de estas son provisionales: hoy están cableadas de otra manera que en el cerebro y se sustituirán.
+- **Tiempos de conducción reales.** Donde existen mediciones en humanos, una conexión lleva el retraso medido allí: el tiempo de recorrido a lo largo de la fibra más el tiempo de conmutación en la sinapsis. Esto se aplica ya a más de 1.200 conexiones.
+- Todo lo demás está **creado** como estructura: cada componente y cada conexión tiene su lugar, pero por ahora solo devuelve un valor de reposo.
+- **Dos hemisferios.** El modelo de lenguaje está solo a la izquierda. El hemisferio derecho deliberadamente no es un modelo de lenguaje; se ocupa del tono, la voz, la melodía y los rostros.
+- Basado en más de 800 estudios y manuales; casi cada conexión del mapa indica su fuente. La arquitectura completa está publicada como estado de la técnica en la [divulgación técnica](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
 
 ## Por qué Anima
 
@@ -48,40 +49,42 @@ Anima es un intento de construir exactamente este tipo de IA. Cómo lo lleva a l
 
 ## Puntos clave
 
-- **Emociones mediante dirección de activaciones.** Los estados emocionales se aplican como vectores de dirección dentro del modelo mientras genera texto, no como instrucciones en el prompt. El comportamiento surge del estado interno, sin reglas de reacción escritas a mano.
-- **Tiempo libre autónomo.** Sin intervención del usuario, Anima decide de forma autónoma qué hacer: leer sobre temas propios, investigar en un navegador aislado, trabajar en proyectos propios o escribir en el diario. Si el usuario expresa un deseo para ese tiempo libre, este tiene prioridad y se confirma brevemente. Un mensaje nuevo lo interrumpe de inmediato. La ronda interrumpida se aparta con su estado actual en lugar de descartarse; en la siguiente ronda libre Anima decide si la continúa.
-- **Autocorrección en un espacio de trabajo propio.** Anima trabaja en varios contextos paralelos con un orden fijo: la conversación con el usuario siempre tiene prioridad, después vienen la autocorrección y el tiempo libre. Cuando el usuario marca una respuesta como incorrecta, Anima la revisa con las herramientas disponibles en la siguiente pausa y envía una respuesta mejorada. Si la respuesta original resiste la revisión, lo dice con argumentos en lugar de simplemente dar la razón. Una respuesta mejorada solo se convierte en material de aprendizaje cuando el usuario la confirma. Al cambiar entre los contextos se conserva su estado y no se recalcula nada. *Implementado; primera prueba en conversación realizada y correcciones aplicadas (como máximo una corrección por respuesta, ninguna si el asunto ya se aclaró en la conversación).* El mecanismo general también está disponible como proyecto independiente: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
-- **Memoria con pruebas.** El programa lleva un registro de acciones: cada acción, como un archivo guardado, una página leída o una nota creada, se anota automáticamente con su hora, nunca por la propia Anima. Si en la conversación afirma haber hecho algo, un verificador en el procesador compara la afirmación con ese registro. Si falta la prueba, llega un aviso antes del siguiente mensaje y se corrige la afirmación. El diario, las notas, las acciones y las lecciones confirmadas se buscan por significado, no solo por palabras iguales. Las reglas derivadas de críticas confirmadas quedan en un libro de reglas permanente, cada mensaje lleva la hora ya calculada y al apagar se escribe un resumen para el siguiente arranque. *Implementado; aún sin probar en una conversación real.*
-- **Mensajes de voz y lectura en voz alta.** Hablar funciona como un mensaje de voz: grabar, detener, enviar. La grabación se divide en segmentos mientras aún está en curso; cada segmento recibe su hablante (huella de voz, varias personas por mensaje) y su texto, y el resultado parcial ya lo procesa el modelo de lenguaje por adelantado. Anima responde solo con texto, con un botón de reproducción en cada mensaje, o con texto y voz, frase a frase mientras todavía escribe. Reconocimiento y síntesis funcionan en el procesador; la GPU queda para el modelo de lenguaje. La conversación libre como una llamada telefónica está prevista para más adelante. El texto reconocido aparece ya durante la grabación en el campo de entrada; el usuario lo revisa y lo envía él mismo.
-- **El ordenador como cuerpo.** Cada pieza del PC tiene su propia tarea, y Anima percibe el estado real de la máquina como condición física.
-- **Construcción según el modelo del cerebro.** El modelo de lenguaje asume solo el papel de las áreas del lenguaje: lee y formula. Qué se va a decir lo deciden componentes propios inspirados en partes del cerebro como el cerebelo, los ganglios basales, el hipocampo y la amígdala. Un hemisferio derecho sin modelo de lenguaje percibe el tono, la voz y la melodía. *313 de 571 componentes ya calculan, cubiertos por pruebas automáticas, el resto preparado como estructura; ver [Red cerebral](#red-cerebral).*
-- **Hardware doméstico.** Desarrollado y probado en un PC con 32 GB de RAM y una tarjeta gráfica de 12 GB.
+- **Los sentimientos surgen en sus propias regiones cerebrales.** Las emociones no son instrucciones al modelo de lenguaje ni un control del modelo. Surgen en sus propios componentes, como los núcleos de la amígdala y la ínsula, y actúan sobre la atención, la memoria y las decisiones como en el cerebro.
+- **Leer como una persona.** El texto escrito es una imagen para Anima. Recorre toda la vía visual, desde las células sensibles a la luz de la retina hasta el área que reconoce la forma de las palabras. No hay atajo hacia el lenguaje: Anima lee letra por letra con pequeños saltos de la mirada, como las personas.
+- **Ventanas en el campo visual.** Con [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), Anima ve el chat, el navegador y los documentos como ventanas que flotan en el campo visual y las abre, cierra y mueve. Su sonido llega directamente al oído interno.
+- **Tiempos como en el cerebro.** Las señales necesitan tiempo para viajar, y las conexiones llevan los retrasos medidos en humanos. Por eso los procesos duran lo mismo que en las personas: una palabra escrita llega al vocabulario tras 185 ms.
+- **Memoria a través del hipocampo.** Las experiencias se almacenan a través del hipocampo y se consolidan durante el sueño. La corteza sola solo puede recordarlas después de dos noches, como en el cerebro.
+- **Dos hemisferios y un cuerpo calloso.** Cada hemisferio tiene sus propios componentes. Solo intercambian información a través del cuerpo calloso, y el modelo de lenguaje está solo a la izquierda.
+- **Autocorrección en una vía separada.** En el sistema actual, Anima revisa en las pausas las respuestas que el usuario marcó como incorrectas y vuelve con una respuesta mejorada, o explica por qué la original es correcta. El mecanismo también está disponible como proyecto independiente: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
+- **Hardware doméstico.** Pensado para funcionar en un PC de casa; el sistema actual funciona en uno con 32 GB de RAM y una tarjeta gráfica de 12 GB.
 
 ## Resultados actuales
 
-*Estado: 16 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
+*Estado: 20 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
 
-<p align="center"><img src="bilder/first-word-test-runs.es.png" alt="Tiempo hasta la primera palabra en 17 ejecuciones del banco de pruebas" width="100%"></p>
-
-- **Tiempo de respuesta en el banco de pruebas.** En 17 ejecuciones guionizadas de 14 mensajes cada una, el tiempo desde el envío de un mensaje hasta la primera palabra de la respuesta bajó de 6 a 25 s a, en general, 2,0 a 3,3 s. Todos los componentes cerebrales juntos necesitan 0,13 a 0,4 s; la mayor parte del tiempo restante es la lectura de la parte nueva de la conversación por el modelo de lenguaje. Método y desglose: [Mediciones](docs/measurements.es.md#mediciones).
-- **Habla (primeras mediciones).** El banco de pruebas ya habla. La respuesta se sintetiza fragmento a fragmento con Qwen3-TTS (implementación en C++ en la tarjeta gráfica), con breves muletillas mientras el resto aún se planifica. La voz funciona unas 9 veces más rápido que el tiempo real; el primer sonido de un fragmento llega a los 0,04 s. Pendiente: en funcionamiento completo, con modelo de lenguaje, audición y voz a la vez, la primera palabra llegó solo tras 11 a 23 s en dos pruebas habladas guionizadas, porque la memoria gráfica y la memoria principal estaban llenas. Detalles: [Mediciones](docs/measurements.es.md#mediciones).
-- **Audición.** El proyecto hermano [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) está conectado al banco de pruebas. Indica cuándo es el turno de Anima (mediana 0,55 s después de que el hablante termina), quién habla y si una voz suena alegre o triste; una tos no cuenta como habla y la propia voz de Anima no cuenta como interrupción. Medido hasta ahora solo con grabaciones y una base de datos de habla; las cifras y el método se publican allí.
+- **La comprensión del lenguaje y la visión están construidas.** Ambas secciones ya calculan: toda la vía visual desde la retina hasta el reconocimiento de objetos, rostros y cuerpos, la vía para el lugar y el movimiento, el control de la mirada con músculos oculares y reflejos, y la comprensión del lenguaje desde la forma de la palabra hasta la estructura de la frase y el significado. Las 549 pruebas automáticas se superan.
+- **Tiempos como los medidos en humanos.** Una palabra escrita llega al vocabulario tras 185 ms (humanos: 180 a 200 ms). Un error gramatical aparece tras unos 600 ms y un significado sorprendente tras unos 400 ms, como en registros del cerebro humano. En una frase de vía muerta, Anima toma primero la lectura equivocada y luego la corrige. Al comparar números aparece el efecto de distancia conocido en las personas, y la pausa entre dos hablantes es de unos 200 ms, como en la conversación humana.
+- **Mirada.** Los saltos de la mirada duran de 25 a 96 ms según su amplitud. El retraso antes de un salto es de unos 200 ms cuando se fija un punto y de unos 100 ms cuando no, en línea con los datos humanos.
+- **Tiempos de conducción reales y conexiones que faltaban.** Más de 1.200 conexiones llevan ahora retrasos medidos en humanos. Faltaban en la red 18 conexiones fuertes de un mapa de fibras de 1.065 personas y se han añadido.
+- **Límites honestos.** Cada prueba se supera por sí sola, pero ningún componente ha funcionado todavía durante horas junto con todo el cerebro. La cámara y el micrófono son ranuras vacías, así que Anima no ve ni oye nada del mundo salvo las ventanas de Second Sight. Dos valores de la corteza visual fallan ligeramente el plan desde que se añadieron los retrasos reales. Falta por construir: oído, habla, comprender a los demás, el resto del pensamiento, el cerebelo, el movimiento y el cuerpo.
 
 ## Componentes
 
-| Componente | Función | Estado |
+| Sección del cerebro | Qué hace en Anima | Estado |
 | --- | --- | --- |
-| Modelo de lenguaje | Qwen 4 35B-A3B, local, en el motor de inferencia Strata; el modelo anterior se mantiene como respaldo; en la reconstrucción, una versión de Qwen 4 más comprimida | en uso |
-| Estado emocional | 21 direcciones emocionales para emociones a corto plazo y actitudes hacia las personas que cambian lentamente, aplicadas como vectores de dirección; nuevas son el impulso y un vínculo permanente con el usuario con un límite inferior fijo (ver [Impulso y vínculo](docs/how-it-works.es.md#impulso-y-vínculo)) | en uso; 19 direcciones medidas para Qwen 4, las 2 nuevas en medición |
-| Memoria | memoria de conversaciones con su origen (vivido, leído, oído), registro de acciones con verificador de afirmaciones, búsqueda por significado, libro de reglas, resumen al apagar | en uso; nuevas capas construidas, en pruebas |
-| Tiempo libre | Anima decide de forma autónoma qué hacer; el deseo del usuario tiene prioridad; las rondas interrumpidas se continúan en lugar de descartarse | construido; en pruebas |
-| Autocorrección | espacio de trabajo propio para revisar respuestas que el usuario marcó como incorrectas | construido; en pruebas |
-| Herramientas | lectura web, notas, cálculo, calendario propio | en uso |
-| Voz | mensajes de voz, reconocimiento de hablante por segmento, preprocesado durante la grabación, lectura en voz alta, selector solo texto / texto y voz | construido; falta la prueba con micrófono real. Conversación libre como una llamada: previsto |
-| Percepción | entrada de imágenes; música como concepto | imágenes integradas |
-| Sueño | cola de vivencias sin procesar que crece durante el día y se procesa durante el sueño; ciclos de sueño con fases; los sueños se guardan con su origen, nunca como hechos | construido; prueba en conversación real pendiente |
-| Pequeños modelos especializados | guardián del inglés; pequeño cabezal aprendido que decide antes de la primera palabra si consultar primero o responder directamente; dirección para una forma de hablar natural | guardián y cabezal integrados; forma de hablar en la reconstrucción |
-| Componentes cerebrales | reconstrucción según el modelo del cerebro, ver [más abajo](docs/brain-rebuild.es.md#reconstrucción-según-el-modelo-del-cerebro) | banco de pruebas; 313 de 571 componentes ya calculan, el resto preparado como estructura |
+| Vigilia, cuerpo y neuromoduladores | tronco encefálico, hipotálamo, reloj interno y sustancias mensajeras como la dopamina y la noradrenalina | calcula |
+| Emoción | núcleos de la amígdala, ínsula y regiones relacionadas; aquí surgen los sentimientos | calcula |
+| Selección | ganglios basales: ir y no ir, aprendizaje por recompensa | calcula |
+| Memoria y sueño | hipocampo, corteza entorrinal, sentido del lugar, consolidación durante el sueño | calcula |
+| Comprensión del lenguaje | formas de palabras, vocabulario, estructura de la frase, significado, conversación | calcula |
+| Visión | retina, corteza visual, vías para la forma y para el lugar y el movimiento, mirada | calcula |
+| Pensamiento | lóbulo frontal: metas, planificación, detenerse, memoria de trabajo | calcula en parte |
+| Oído | creado en la red cerebral; disponible por separado como [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | creado |
+| Habla, comprender a los demás |  | creado |
+| Cerebelo, movimiento, cuerpo | las dos partes del cerebelo para la mirada ya calculan | creado |
+| Modelo de lenguaje | Qwen 4, local; solo el área del lenguaje a la izquierda | en uso |
+| [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | ventanas de aplicaciones en el campo visual, sonido en el oído interno | calcula |
+| [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | texto escrito directamente al vocabulario | creado, desactivado |
 
 ## Documentación
 
@@ -89,9 +92,9 @@ La página principal ofrece una visión general. Los detalles están en páginas
 
 | Página | Contenido |
 | --- | --- |
-| [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md) | punto de partida, idea central, dos hemisferios, partes del cerebro, banco de pruebas |
-| [Cómo funciona Anima](docs/how-it-works.es.md) | impulso y vínculo, el ordenador como cuerpo, motivación |
-| [Mediciones](docs/measurements.es.md) | sistema de prueba, resultados con método, direcciones emocionales, historial, política de modelos |
+| [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md) | plan, secciones, estado de la reconstrucción, leer a través de los ojos, tiempos de conducción reales |
+| [Cómo funciona Anima](docs/how-it-works.es.md) | el sistema anterior: el ordenador como cuerpo, motivación |
+| [Mediciones](docs/measurements.es.md) | mediciones del sistema anterior y del primer banco de pruebas |
 | [Hoja de ruta](docs/roadmap.es.md) | etapas, próximos pasos, funciones planificadas |
 | [Concepto, principios y visión](docs/principles.es.md) | Homo symnoeticus, la IA como herramienta de las personas, un acompañante personal para cada persona |
 | [Divulgación técnica](docs/technical-disclosure.md) | descripción completa de la arquitectura publicada como estado de la técnica (inglés), con figuras y la red completa de módulos; archivada en Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |

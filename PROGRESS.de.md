@@ -4,24 +4,29 @@
 
 Diese Seite zeigt, woran gerade gearbeitet wird, auf welche Probleme die Entwicklung gestoßen ist und wie sie gelöst wurden. Einträge sind datiert und, wo möglich, mit Messwerten belegt. Status: *gelöst*, *in Arbeit*, *offen*.
 
-Stand: 16. Dezember 2026
+Stand: 20. Dezember 2026
 
 ## Gerade in Arbeit
 
 | Thema | Stand |
 | --- | --- |
-| Neuaufbau nach Gehirn-Vorbild im Testfeld ([Beschreibung](docs/brain-rebuild.de.md#neuaufbau-nach-gehirn-vorbild)) | alle Bausteine gebaut, 230 automatische Tests; 17 vorgegebene Probeläufe am 15.12. (erstes Wort meist 2,0 bis 3,3 s); Erprobung im echten Gespräch läuft |
-| Gefühlsrichtungen für die kleinere Modellfassung im Testfeld | ausstehend |
-| Hören und Sprechen | im Testfeld angeschlossen: Startsignal, wer spricht, Tonfall ([True Hearing](https://github.com/Lukas-Kotsivos/true-hearing)); Stimme etwa 9-mal schneller als Echtzeit; erstes Wort im Gesamtbetrieb noch 11 bis 23 s |
-| Messung der neuen Gefühlsrichtungen im bestehenden System (Drang, Bindung an den Nutzer, Müdigkeit) | vorbereitet |
-| Schlafmodus und Nachsehen vor dem ersten Wort: Test im echten Gespräch | gebaut, noch nicht getestet |
-| Sprachnachrichten mit echtem Mikrofon | ausstehend |
-| Träumen im Neuaufbau: Traumschlaf mit Platz für Sehen ([Plan](docs/roadmap.de.md)) | erforscht und geplant, nicht gebaut |
+| Neuaufbau als Modell des ganzen Gehirns ([Beschreibung](docs/brain-rebuild.de.md)) | 417 von 574 Bausteinen rechnen; rechnende Abschnitte: Wachsein, Körper und Botenstoffe, Gefühl, Auswahl, Gedächtnis und Schlaf, Sprache verstehen, Sehen; alle 549 automatischen Prüfungen grün |
+| Nächste Abschnitte | Hören, Sprechen, Andere verstehen, Rest vom Denken, Kleinhirn, Bewegung und Körper |
+| [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | rechnet: Fenster im Sehfeld, Ton am Innenohr |
+| [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | angelegt, abgeschaltet |
+| Bisheriges System und erstes Testfeld | laufen unverändert weiter; frühere Einträge unten und im [Archiv](docs/progress-archive.de.md) |
 
 ## Probleme und Lösungen
 
 | Datum | Problem | Lösung | Ergebnis | Status |
 | --- | --- | --- | --- | --- |
+| 20.12.2026 | Echte Laufzeiten ließen 19 Prüfungen scheitern, weil ihre Zeitfenster noch Verbindungen ohne Verzögerung annahmen | Zeitfenster so angepasst, dass die am Menschen gemessenen Gesamtzeiten weiter stimmen; im Stirnlappen zählt ein Plan jetzt ab seiner Ankunft, nicht ab dem Absenden | alle 549 Prüfungen grün; ein Hinweis braucht jetzt 134 ms bis zur Erinnerung | gelöst |
+| 20.12.2026 | Ein ganzes Wort war mit einem Blick nicht lesbar | kein Fehler: Buchstaben drängen sich im Sehfeld wie beim Menschen (Bouma 1970); Anima liest Buchstabe für Buchstabe mit kleinen Blicksprüngen | verhält sich wie das Vorbild | gelöst |
+| 20.12.2026 | An sauberen Vorlagen gelernte Buchstaben wurden über die Sehbahn nicht erkannt, weil ein Strich dort als zwei Kanten ankommt | Buchstaben werden jetzt am eigenen Auge gelernt | 13 von 16 Buchstaben erkannt | in Arbeit |
+| 20.12.2026 | 18 starke Verbindungen aus Faserkarten des Menschen fehlten im Netz | ergänzt aus einer Faserkarte von 1.065 Menschen (Rosen und Halgren 2021) |  | gelöst |
+| 20.12.2026 | Seit den echten Laufzeiten verfehlen zwei Werte der Sehrinde den Plan: Richtungsabstimmung 30,3 statt höchstens 30 Grad, Farbkleckse antworten auf ein schwarzweißes Gitter mit 0,43 statt unter 0,3 |  | der Unterschied zur Farbe (über 0,5) bleibt deutlich | offen |
+| 19.12.2026 | Starke Rückmeldungen im Sehweg trieben die Karten in die Sättigung und zerstörten das Formmuster | Rückmeldungen auf höchstens das 1,3-Fache begrenzt, wie in der Sehrinde gemessen (McAdams und Maunsell 1999) | Formmuster stabil | gelöst |
+| 19.12.2026 | Sammelbausteine (ein Baustein für den ganzen Mandelkern, einer für das Gedächtnis) doppelten Kerne, die das Gehirn nicht als eigenen Teil hat | entfernt; Verbindungen gehen jetzt an die einzelnen Kerne, Erinnerungen werden über die Kette des Hippocampus abgerufen | näher am Gehirn | gelöst |
 | 16.12.2026 | Das Testfeld konnte nur schreiben; im Gesamtbetrieb mit Stimme und Hören kam das erste Wort nach 11 bis 23 s | Stimme Stück für Stück (Qwen3-TTS, C++ auf der Grafikkarte), Füllwörter, Startsignal und Erkennen der eigenen Stimme aus True Hearing; Speicherbedarf wird gesenkt | Stimme etwa 9-mal schneller als Echtzeit, erster Ton 0,04 s; erstes Wort im Gesamtbetrieb noch zu langsam | in Arbeit |
 | 15.12.2026 | Testfeld: erstes Wort erst nach 6 bis 25 s, einzelne Nachrichten bis 39 s, in einem vorgegebenen Gespräch mit 14 Nachrichten | Lesen bricht ab, sobald der Nutzer tippt; die Werkzeugliste wird nicht mehr bei jeder Unterbrechung der freien Zeit erneut angehängt; der feste Anfang bleibt im Speicher des Rechenprogramms; die Nachricht des Nutzers steht vor der internen Notiz; die Faktenkartei nutzt gespeicherte Fingerabdrücke; Zuwendungs-Beispiele werden beim Start gerechnet | meist 2,0 bis 3,3 s (Lauf 15 bis 17); alle Gehirn-Bausteine zusammen 0,13 bis 0,4 s; [Grafik und Messweise](docs/measurements.de.md#messwerte) | gelöst |
 | 15.12.2026 | Testfeld: einzelne englische Wörter und gelegentlich fremde Schriften in deutschen Antworten | Englische Ausrutscher und fremde Schriften können im Gespräch nicht mehr gewählt werden; bei Arbeitsaufträgen bleibt Englisch erlaubt | Tempo unverändert (etwa 50 Wortteile/s) | gelöst im Gespräch |
