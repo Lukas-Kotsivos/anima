@@ -23,7 +23,7 @@ Chaque partie du cerveau a déjà sa place dans Anima. La carte interactive du [
 - **Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse. Cela concerne désormais plus de 1 200 connexions.
 - Tout le reste est **mis en place** comme structure : chaque composant et chaque connexion a sa place, mais ne renvoie pour l'instant qu'une valeur de repos.
 - **Deux hémisphères.** Le modèle de langage se trouve uniquement à gauche. L'hémisphère droit n'est délibérément pas un modèle de langage ; il s'occupe du ton, de la voix, de la mélodie et des visages.
-- Fondé sur plus de 800 études et manuels ; presque chaque connexion de la carte indique sa source. L'architecture complète est publiée comme état de la technique dans la [divulgation technique](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- Fondé sur plus de 800 études et manuels ; presque chaque connexion de la carte indique sa source. L'architecture complète est publiée comme état de la technique dans la [divulgation technique](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Pourquoi Anima
 
@@ -97,7 +97,7 @@ La page d'accueil donne une vue d'ensemble. Les détails se trouvent sur des pag
 | [Mesures](docs/measurements.fr.md) | mesures du système précédent et du premier banc d'essai |
 | [Feuille de route](docs/roadmap.fr.md) | étapes, prochaines étapes, fonctions prévues |
 | [Concept, principes et vision](docs/principles.fr.md) | Homo symnoeticus, l'IA comme outil au service de l'humain, un compagnon personnel pour chaque personne |
-| [Divulgation technique](docs/technical-disclosure.md) | description complète de l’architecture publiée comme état de la technique (anglais), avec figures et le réseau complet des modules; archivée sur Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
+| [Divulgation technique](docs/technical-disclosure.md) | description complète de l’architecture publiée comme état de la technique (anglais), avec figures et le réseau complet des modules; archivée sur Zenodo: [DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133) |
 | [Journal d'avancement](PROGRESS.fr.md) | travail en cours, problèmes et solutions datés ; [entrées antérieures](docs/progress-archive.fr.md) |
 
 ## Contributions

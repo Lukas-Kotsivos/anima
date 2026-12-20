@@ -23,7 +23,7 @@ Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte au
 - **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse. Das gilt inzwischen für mehr als 1.200 Verbindungen.
 - Alles andere ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat seinen Platz, liefert aber bisher nur einen Ruhewert.
 - **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und Gesichter.
-- Grundlage sind mehr als 800 Studien und Fachbücher; fast jede Verbindung in der Karte nennt ihre Quelle. Der vollständige Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- Grundlage sind mehr als 800 Studien und Fachbücher; fast jede Verbindung in der Karte nennt ihre Quelle. Der vollständige Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Warum Anima
 
@@ -97,7 +97,7 @@ Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, da
 | [Messwerte](docs/measurements.de.md) | Messwerte des bisherigen Systems und des ersten Testfelds |
 | [Fahrplan](docs/roadmap.de.md) | Stufen, nächste Schritte, geplante Funktionen |
 | [Konzept, Grundgedanken und Vision](docs/principles.de.md) | Homo symnoeticus, KI als Werkzeug des Menschen, ein persönlicher Begleiter für jeden Menschen |
-| [Technische Offenlegung](docs/technical-disclosure.md) | vollständige Beschreibung des Aufbaus, veröffentlicht als Stand der Technik (Englisch), mit Bildern und dem ganzen Bausteinnetz; archiviert bei Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
+| [Technische Offenlegung](docs/technical-disclosure.md) | vollständige Beschreibung des Aufbaus, veröffentlicht als Stand der Technik (Englisch), mit Bildern und dem ganzen Bausteinnetz; archiviert bei Zenodo: [DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133) |
 | [Arbeitsstand](PROGRESS.de.md) | aktuelle Arbeit, Probleme und Lösungen mit Datum; [ältere Einträge](docs/progress-archive.de.md) |
 
 ## Beiträge

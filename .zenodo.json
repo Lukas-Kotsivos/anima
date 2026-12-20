@@ -2,10 +2,45 @@
   "title": "Anima: a brain-modelled modular architecture for an artificial companion. Technical disclosure",
   "upload_type": "publication",
   "publication_type": "technicalnote",
-  "description": "<p>Technical disclosure, published as prior art. Describes a software architecture in which an artificial companion is built as a network of separate modules, one per part of the human brain (403 brain-part models, 574 running modules, 3,313 named links), with two hemispheres connected only through commissure modules, a common link format with clocks, conduction delays and resting-value slots, a single network description file, a language model restricted to the role of the speech area, a six-stage auditory pathway, emotion formation from amygdala, hypothalamus, hormones, insula and prefrontal regulation, and a basal-ganglia thinking loop, together with build procedure, distribution over several computers and variants. Main text: docs/technical-disclosure.md; annex: docs/disclosure/.</p>",
-  "creators": [{"name": "Kotsivos, Lukas"}],
+  "description": "<p>Technical disclosure, published as prior art. Describes a software architecture in which an artificial companion is built as a network of separate modules, one per part of the human brain (404 brain-part models, 574 running modules, 3,297 named links, plus two technical add-ons), with two hemispheres connected only through commissure modules, a common link format with clocks, conduction delays taken from human measurements and resting-value slots, a single network description file, a language model restricted to the role of the speech area, a six-stage auditory pathway, vision and reading through a modelled visual pathway from retina to the visual word form area, a retinal window add-on anchored in world coordinates and a switched-off direct text slot with origin tagging, emotion formation from amygdala, hypothalamus, hormones, insula and prefrontal regulation, and a basal-ganglia thinking loop, together with build procedure, distribution over several computers and variants. Version 1.1 (20 December 2026) extends version 1.0 (18 December 2026). Main text: docs/technical-disclosure.md; annex: docs/disclosure/.</p>",
+  "creators": [
+    {
+      "name": "Kotsivos, Lukas"
+    }
+  ],
   "license": "cc-by-nc-sa-4.0",
-  "keywords": ["prior art", "technical disclosure", "brain-inspired architecture", "computational neuroscience", "auditory pathway", "emotion model", "basal ganglia", "corpus callosum", "artificial companion"],
-  "related_identifiers": [{"identifier": "https://github.com/Lukas-Kotsivos/true-hearing", "relation": "isSupplementedBy", "resource_type": "software"}],
-  "language": "eng"
+  "keywords": [
+    "prior art",
+    "technical disclosure",
+    "brain-inspired architecture",
+    "computational neuroscience",
+    "auditory pathway",
+    "emotion model",
+    "basal ganglia",
+    "corpus callosum",
+    "artificial companion",
+    "visual pathway",
+    "reading",
+    "retina",
+    "conduction delay"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Lukas-Kotsivos/true-hearing",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Lukas-Kotsivos/second-sight",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/Lukas-Kotsivos/telepathy",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-other"
+    }
+  ],
+  "language": "eng",
+  "version": "1.1"
 }

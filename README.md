@@ -23,7 +23,7 @@ Every part of the brain already has its place in Anima. The interactive map on t
 - **Real conduction times.** Wherever measurements from humans exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse. This now applies to more than 1,200 connections.
 - Everything else is **set up** as a framework: each block and connection has its place, but only returns a resting value so far.
 - **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and faces.
-- Based on more than 800 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134)).
+- Based on more than 800 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Why Anima
 
@@ -97,7 +97,7 @@ The front page gives an overview. Details are on separate pages so that this pag
 | [Measurements](docs/measurements.md) | measurements of the earlier system and the first test bed |
 | [Roadmap](docs/roadmap.md) | stages, next steps, planned features |
 | [Concept, principles and vision](docs/principles.md) | Homo symnoeticus, AI as a tool for people, a personal companion for everyone |
-| [Technical disclosure](docs/technical-disclosure.md) | full architecture description published as prior art (English), with figures and the complete module network; archived on Zenodo: [DOI 10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134) |
+| [Technical disclosure](docs/technical-disclosure.md) | full architecture description published as prior art (English), with figures and the complete module network; archived on Zenodo: [DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133) |
 | [Progress log](PROGRESS.md) | current work, problems and solutions with dates; [earlier entries](docs/progress-archive.md) |
 
 ## Contributions
