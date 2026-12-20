@@ -19,7 +19,7 @@ Chaque partie du cerveau a déjà sa place dans Anima. La carte interactive du [
 *État au 20 décembre 2026. La carte du site web montre toujours l'état actuel.*
 
 - **574 composants**, dont 417 calculent déjà : leur propre calcul fonctionne et est testé, mais ils ne sont pas encore reliés à tout ce avec quoi ils travaillent dans le cerveau. Aucune partie n'est encore terminée. Les parties présentes des deux côtés du cerveau comptent une fois par hémisphère ; comptées selon les parties du cerveau servant de modèle, il y en a 404.
-- **3 297 connexions**, dont 2 005 transmettent déjà des signaux. 42 d'entre elles sont provisoires : câblées aujourd'hui autrement que dans le cerveau, elles seront remplacées.
+- **3 297 connexions**, dont 2 047 transmettent déjà des signaux. 42 d'entre elles sont provisoires : câblées aujourd'hui autrement que dans le cerveau, elles seront remplacées.
 - **Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse. Cela concerne désormais plus de 1 200 connexions.
 - Tout le reste est **mis en place** comme structure : chaque composant et chaque connexion a sa place, mais ne renvoie pour l'instant qu'une valeur de repos.
 - **Deux hémisphères.** Le modèle de langage se trouve uniquement à gauche. L'hémisphère droit n'est délibérément pas un modèle de langage ; il s'occupe du ton, de la voix, de la mélodie et des visages.

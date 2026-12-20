@@ -19,7 +19,7 @@ Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte au
 *Stand 20. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
 
 - **574 Bausteine**, davon rechnen 417 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es auf beiden Seiten des Gehirns gibt, zählen je Hälfte; nach Hirnteilen als Vorbild gezählt sind es 404.
-- **3.297 Verbindungen**, davon tragen 2.005 schon Signale. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden noch ersetzt.
+- **3.297 Verbindungen**, davon tragen 2.047 schon Signale. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden noch ersetzt.
 - **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse. Das gilt inzwischen für mehr als 1.200 Verbindungen.
 - Alles andere ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat seinen Platz, liefert aber bisher nur einen Ruhewert.
 - **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und Gesichter.

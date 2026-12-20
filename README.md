@@ -19,7 +19,7 @@ Every part of the brain already has its place in Anima. The interactive map on t
 *As of 20 December 2026. The map on the website always shows the current state.*
 
 - **574 building blocks**, 417 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 404.
-- **3,297 connections**, 2,005 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
+- **3,297 connections**, 2,047 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
 - **Real conduction times.** Wherever measurements from humans exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse. This now applies to more than 1,200 connections.
 - Everything else is **set up** as a framework: each block and connection has its place, but only returns a resting value so far.
 - **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and faces.
