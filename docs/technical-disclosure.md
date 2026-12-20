@@ -3,7 +3,7 @@
 **Version 1.1, published 20 December 2026.** Replaces version 1.0 of 18 December 2026; everything disclosed in version 1.0 remains disclosed.
 **Author:** Lukas-Kotsivos (owner of github.com/Lukas-Kotsivos)
 **Licence:** CC BY-NC-SA 4.0 (this text and its figures). Program code in related repositories: PolyForm Noncommercial 1.0.0.
-**Archived versions:** Zenodo, all versions under DOI [10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133); version 1.0 (18 December 2026): DOI [10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134). The DOI of version 1.1 is listed on the Zenodo record.
+**Archived versions:** Zenodo, all versions under DOI [10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133); version 1.0 (18 December 2026): DOI [10.5281/zenodo.25372134](https://doi.org/10.5281/zenodo.25372134). Version 1.1 (20 December 2026): DOI [10.5281/zenodo.25460783](https://doi.org/10.5281/zenodo.25460783).
 **Related public repositories:** https://github.com/Lukas-Kotsivos/anima (documentation, public since 5 December 2026), https://github.com/Lukas-Kotsivos/true-hearing (auditory pathway, code, public since 15 December 2026), https://github.com/Lukas-Kotsivos/second-sight and https://github.com/Lukas-Kotsivos/telepathy (descriptions of the two add-ons in section 11).
 
 **Purpose of this document.** This is a technical disclosure. It describes the architecture in enough detail that a person skilled in software engineering and computational neuroscience can build it, and it is published deliberately so that the described methods, systems and their variants are part of the public state of the art from the date above. It makes no claims of patent rights.
