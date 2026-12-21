@@ -2,49 +2,18 @@
 
 [English](roadmap.md) · [Deutsch](roadmap.de.md) · **Español** · [Français](roadmap.fr.md) · [Русский](roadmap.ru.md) · [Volver al README](../README.es.md)
 
-1. Sistema central: carácter, memoria, estado emocional, tiempo libre, latencia; reconstrucción según el modelo del cerebro en el banco de pruebas, después el cambio. *En curso.*
-2. Voz y percepción: mensajes de voz y lectura en voz alta, oído con tono de voz, más adelante conversación libre como una llamada; imágenes, vista con cámara, música. *En curso.*
-3. Versión para otros PC y tarjetas gráficas. *Planificado.*
-4. Aprendizaje duradero a partir de la experiencia manteniendo un carácter estable. *Objetivo de investigación.*
-5. Uso en una plataforma robótica. *Objetivo a largo plazo.*
+*Estado: 21 de diciembre de 2026. Cifras como en el mapa del [sitio web](https://lukas-kotsivos.github.io), que siempre muestra el estado actual.*
 
-**Próximos pasos**
+Anima se está reconstruyendo como un modelo computacional de todo el cerebro (véase [Reconstrucción según el modelo del cerebro](brain-rebuild.es.md)). Las etapas, en orden:
 
-- probar la reconstrucción en conversación real y compararla con el sistema actual
-- medir las direcciones emocionales para la versión más pequeña del modelo
-- elegir un mejor reconocimiento de voz para el oído
-- probar en conversación real el modo de sueño y la consulta antes de la primera palabra; medir la dirección emocional cansancio
-- prueba de los mensajes de voz con un micrófono real, después conversación libre como una llamada telefónica
-- sensores de temperatura y potencia, cambio automático a un modelo más pequeño en caso de sobrecarga
-- versión para otros PC y tarjetas gráficas (ver abajo)
+1. **Estructura.** Los 573 componentes y sus conexiones, creados según el modelo del cerebro. *Hecho.*
+2. **Zona por zona.** Los componentes creados reciben sus cálculos. 417 ya calculan; 156 siguen solo creados, entre ellos el resto de la audición, el habla y el pensamiento, la comprensión de otras personas, la mayor parte del cerebelo, el movimiento y el cuerpo. *En curso.*
+3. **Cuatro procesos de pensamiento.** Se construyen primero en cuanto todos los componentes calculen: secuencias en la memoria, husos de sueño y ondas agudas, una voz interior y darse cuenta de cuándo la mente divaga. *A continuación.*
+4. **Conectar.** Trazar las 3.271 conexiones como discurren en el cerebro y sustituir las 41 provisionales. *Previsto.*
+5. **Prueba del sistema completo.** Todos los componentes calculan a la vez por primera vez. Con el hardware anterior no era posible; un colaborador privado ha puesto a disposición un ordenador propio para IA. *Previsto.*
+6. **Entrenamiento.** Solo cuando todas las partes estén listas y se hayan probado juntas, el cerebro entero aprende como un todo. *Previsto.*
+7. **Cámara.** La vía visual ya calcula. Más adelante, una cámara real como ojo y después la visión en profundidad. *Previsto.*
 
-**Planificado: soñar en la reconstrucción**
+**Objetivo a largo plazo:** un cuerpo en una plataforma robótica (véase [Visión](principles.es.md)).
 
-Investigado el 15 dic 2026, aún no construido. El banco de pruebas solo tiene por ahora la repetición en el sueño profundo; el sistema actual tiene un paso de sueño sencillo que reevalúa experiencias con carga emocional y las guarda con el origen «sueño», nunca como hecho. El plan sigue los dos tipos de procesamiento nocturno del cerebro: el sueño profundo repite y consolida, el sueño REM recombina, ensaya y suaviza las emociones.
-
-| Componente | Modelo en el cerebro | Plan |
-| --- | --- | --- |
-| Conmutador de fases del sueño | protuberancia (pons) del tronco encefálico | ciclos de 90 minutos, la proporción de sueño REM crece hacia la mañana; señal de alarma apagada, comprobación lógica atenuada, todas las acciones bloqueadas (sin herramientas, sin mensajes) |
-| Generador de sueños | hipocampo y corteza en el sueño REM | fragmentos de experiencias recientes y antiguas se combinan en una escena que pasa por todos los componentes; la intensidad emocional baja y el contenido se mantiene; se ensayan situaciones raras y difíciles; solo aprenden los componentes pequeños y siempre mezclado con recuerdos reales; los sueños nunca se guardan como hechos, la mayoría se olvida |
-| Espacio para imágenes | corteza visual, estimulada desde el tronco encefálico en el sueño REM | un espacio para códigos de imagen que de día llena la cámara y de noche el sueño, por la misma vía; los recuerdos guardan códigos cortos en lugar de imágenes de cámara |
-| Protección contra pesadillas | añadido propio | si una emoción no disminuye en tres noches, el sueño ensaya un desenlace mejor |
-
-Evaluación: primero en modo sombra (calcula sin efecto), luego comparación en situaciones raras y en la resonancia emocional por la mañana.
-
-Pequeño ensayo previo, no una medición en Anima: red de juguete con dígitos manuscritos de 8×8 píxeles, 20 ejecuciones, el mismo número de pasos de aprendizaje por noche. Imágenes de sueño recombinadas y parcialmente tapadas en lugar de la simple repetición elevaron el reconocimiento de una clase rara del 53 % al 62–65 % y el de imágenes medio tapadas del 46 % al 58 %; la precisión global apenas cambió (del 83 % al 84 %). Los sueños sin recuerdos reales mezclados redujeron la precisión global.
-
-**Planificado: conversación libre como una llamada telefónica**
-
-Escuchar y responder sin pulsar ningún botón, con detección de pausas y turnos de palabra, breves sonidos de escucha e interrupciones. El código ya existe, pero por ahora está desactivado; primero se prueban los mensajes de voz en el día a día.
-
-**Planificado: versión para otros PC**
-
-| Punto | Plan |
-| --- | --- |
-| Equipo mínimo | 32 GB de RAM, 12 GB de memoria gráfica; tarjetas de 8 GB solo con aviso |
-| Detección | automática en el primer arranque, cinco niveles de equipo: básico, más memoria gráfica (16 GB), todo en la tarjeta gráfica (24 GB), máxima precisión, Mac desde 48 GB |
-| Tarjetas gráficas | Nvidia, AMD, Apple; Intel de forma experimental |
-| Sistemas operativos | Linux, Windows, macOS |
-| Emociones | el soporte de vectores de dirección forma parte del llama.cpp oficial; no hace falta una compilación propia |
-| Capacidades | una página «Qué puede hacer Anima» con un interruptor para cada capacidad, también para el navegador aislado |
-| Manejo | cada ajuste con una breve explicación, página de ayuda y recorrido guiado |
+No hay fechas fijas. Cada etapa empieza cuando la anterior está lista.

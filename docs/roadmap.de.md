@@ -2,49 +2,18 @@
 
 [English](roadmap.md) · **Deutsch** · [Español](roadmap.es.md) · [Français](roadmap.fr.md) · [Русский](roadmap.ru.md) · [Zurück zur README](../README.de.md)
 
-1. Kernsystem: Charakter, Gedächtnis, Gefühlszustand, freie Zeit, Antwortzeit; Neuaufbau nach Gehirn-Vorbild im Testfeld, danach Umzug. *In Arbeit.*
-2. Stimme und Wahrnehmung: Sprachnachrichten und Vorlesen, Hören mit Tonfall, später freies Sprechen wie ein Telefonat; Bilder, Sehen mit Kamera, Musik. *In Arbeit.*
-3. Fassung für andere PCs und Grafikkarten. *Geplant.*
-4. Dauerhaftes Lernen aus Erfahrung bei stabilem Charakter. *Forschungsziel.*
-5. Einsatz auf einer Roboterplattform. *Langfristiges Ziel.*
+*Stand 21. Dezember 2026. Zahlen wie in der Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html), die immer den aktuellen Stand zeigt.*
 
-**Nächste Schritte**
+Anima wird als Rechenmodell des ganzen Gehirns neu aufgebaut (siehe [Neuaufbau nach Gehirn-Vorbild](brain-rebuild.de.md)). Die Stufen der Reihe nach:
 
-- Neuaufbau im echten Gespräch erproben und mit dem bisherigen System vergleichen
-- Gefühlsrichtungen für die kleinere Modellfassung messen
-- bessere Spracherkennung für das Hören wählen
-- Schlafmodus und Nachsehen vor dem ersten Wort im echten Gespräch testen; Messung der Gefühlsrichtung Müdigkeit
-- Test der Sprachnachrichten mit echtem Mikrofon, danach freies Sprechen wie ein Telefonat
-- Temperatur- und Leistungssensoren, automatischer Wechsel auf ein kleineres Modell bei Überlastung
-- Fassung für weitere PCs und Grafikkarten (siehe unten)
+1. **Gerüst.** Alle 573 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. *Erledigt.*
+2. **Zone für Zone.** Die angelegten Bausteine bekommen ihre Rechenschritte. 417 rechnen schon; 156 sind noch angelegt, darunter der Rest von Hören, Sprechen und Denken, das Verstehen anderer Menschen, der größte Teil des Kleinhirns, Bewegung und Körper. *Läuft gerade.*
+3. **Vier Denkabläufe.** Werden als Erstes gebaut, sobald alle Bausteine rechnen: Abfolgen im Gedächtnis, Schlafspindeln und Wellenstöße, eine innere Stimme und das Merken, wenn die Gedanken abschweifen. *Als Nächstes.*
+4. **Verbinden.** Alle 3.271 Verbindungen so legen wie im Gehirn und die 41 behelfsmäßigen ersetzen. *Geplant.*
+5. **Gesamttest.** Alle Bausteine rechnen zum ersten Mal gleichzeitig. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. *Geplant.*
+6. **Training.** Erst wenn alle Teile stehen und zusammen getestet sind, lernt das ganze Gehirn gemeinsam. *Geplant.*
+7. **Kamera.** Die Sehbahn rechnet schon. Eine echte Kamera als Auge kommt später, danach räumliches Sehen. *Geplant.*
 
-**Geplant: Träumen im Neuaufbau**
+**Langfristiges Ziel:** ein Körper auf einer Roboterplattform (siehe [Vision](principles.de.md)).
 
-Am 15.12.2026 erforscht, noch nicht gebaut. Das Testfeld hat bisher nur das Wiederabspielen im Tiefschlaf; das bestehende System hat einen einfachen Traumschritt, der gefühlsstarke Erlebnisse neu bewertet und mit der Herkunft „Traum“ speichert, nie als Tatsache. Der Plan folgt den zwei Arten nächtlicher Verarbeitung im Gehirn: Der Tiefschlaf spielt ab und festigt, der REM-Schlaf (Traumschlaf) mischt neu, übt und nimmt Gefühlen die Schärfe.
-
-| Teil | Vorbild im Gehirn | Plan |
-| --- | --- | --- |
-| Schlafphasen-Schalter | Brücke (Pons) im Hirnstamm | 90-Minuten-Zyklen, Anteil des Traumschlafs steigt zum Morgen; Alarm-Botenstoff aus, logische Prüfung gedämpft, alle Handlungen gesperrt (keine Werkzeuge, keine Nachrichten) |
-| Traumwerk | Hippocampus und Großhirnrinde im REM-Schlaf | Bruchstücke neuer und älterer Erlebnisse werden zu einer Szene gemischt und laufen durch alle Teile; die Schärfe von Gefühlen sinkt, der Inhalt bleibt; seltene und schwierige Lagen werden geübt; gelernt wird nur in den kleinen Teilen und immer gemischt mit echten Erinnerungen; Träume werden nie als Tatsache gespeichert, die meisten werden vergessen |
-| Platz für Bilder | Sehrinde, im REM-Schlaf vom Hirnstamm angestoßen | ein Platz für Bild-Codes, tagsüber von der Kamera und nachts vom Traum gefüllt, auf demselben Weg; Erinnerungen behalten kurze Codes statt Kamerabildern |
-| Albtraum-Schutz | eigene Ergänzung | sinkt ein Gefühl über drei Nächte nicht, übt der Traum einen besseren Ausgang |
-
-Auswertung: zuerst im Schattenbetrieb (rechnet ohne Wirkung), dann Vergleich bei seltenen Lagen und beim Gefühlsnachhall am Morgen.
-
-Kleiner Vorversuch, keine Messung an Anima: Spielzeugnetz mit handgeschriebenen Ziffern (8×8 Bildpunkte), 20 Läufe, gleich viele Lernschritte je Nacht. Gemischte, teilweise verdeckte Traumbilder statt bloßem Wiederabspielen hoben die Erkennung einer seltenen Klasse von 53 % auf 62 bis 65 % und die von halb verdeckten Bildern von 46 % auf 58 %; die Gesamtgenauigkeit änderte sich kaum (83 % auf 84 %). Träume ohne beigemischte echte Erinnerungen senkten die Gesamtgenauigkeit.
-
-**Geplant: freies Sprechen wie ein Telefonat**
-
-Zuhören und Antworten ohne Knopfdruck, mit Erkennung von Sprechpausen und Redezügen, kurzen Zuhörlauten und Unterbrechungen. Der Code dafür existiert bereits, ist aber bis auf Weiteres abgeschaltet; zuerst werden Sprachnachrichten im Alltag erprobt.
-
-**Geplant: Fassung für andere PCs**
-
-| Punkt | Plan |
-| --- | --- |
-| Mindestausstattung | 32 GB Arbeitsspeicher, 12 GB Grafikspeicher; Karten mit 8 GB nur mit Warnung |
-| Erkennung | automatisch beim ersten Start, fünf Ausstattungsstufen: Grundausstattung, mehr Grafikspeicher (16 GB), alles auf der Grafikkarte (24 GB), höchste Genauigkeit, Mac ab 48 GB |
-| Grafikkarten | Nvidia, AMD, Apple; Intel als Versuch |
-| Betriebssysteme | Linux, Windows, macOS |
-| Gefühle | die Steuervektor-Unterstützung ist Teil des offiziellen llama.cpp, ein eigener Sonderbau ist nicht nötig |
-| Fähigkeiten | eine Seite „Was Anima darf“ mit einem Schalter für jede Fähigkeit, auch für den abgeschotteten Browser |
-| Bedienung | jede Einstellung mit kurzer Erklärung, Hilfeseite und Rundgang |
+Feste Termine gibt es nicht. Jede Stufe beginnt, wenn die vorige so weit ist.
