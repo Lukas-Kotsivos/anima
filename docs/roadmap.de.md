@@ -2,17 +2,17 @@
 
 [English](roadmap.md) · **Deutsch** · [Español](roadmap.es.md) · [Français](roadmap.fr.md) · [Русский](roadmap.ru.md) · [Zurück zur README](../README.de.md)
 
-*Stand 21. Dezember 2026. Zahlen wie in der Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html), die immer den aktuellen Stand zeigt.*
+*Stand 22. Dezember 2026. Zahlen wie in der Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html), die immer den aktuellen Stand zeigt. Anima ist nicht fertig.*
 
 Anima wird als Rechenmodell des ganzen Gehirns neu aufgebaut (siehe [Neuaufbau nach Gehirn-Vorbild](brain-rebuild.de.md)). Die Stufen der Reihe nach:
 
-1. **Gerüst.** Alle 573 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. *Erledigt.*
-2. **Zone für Zone.** Die angelegten Bausteine bekommen ihre Rechenschritte. 417 rechnen schon; 156 sind noch angelegt, darunter der Rest von Hören, Sprechen und Denken, das Verstehen anderer Menschen, der größte Teil des Kleinhirns, Bewegung und Körper. *Läuft gerade.*
-3. **Vier Denkabläufe.** Werden als Erstes gebaut, sobald alle Bausteine rechnen: Abfolgen im Gedächtnis, Schlafspindeln und Wellenstöße, eine innere Stimme und das Merken, wenn die Gedanken abschweifen. *Als Nächstes.*
-4. **Verbinden.** Alle 3.271 Verbindungen so legen wie im Gehirn und die 41 behelfsmäßigen ersetzen. *Geplant.*
-5. **Gesamttest.** Alle Bausteine rechnen zum ersten Mal gleichzeitig. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. *Geplant.*
-6. **Training.** Erst wenn alle Teile stehen und zusammen getestet sind, lernt das ganze Gehirn gemeinsam. *Geplant.*
-7. **Kamera.** Die Sehbahn rechnet schon. Eine echte Kamera als Auge kommt später, danach räumliches Sehen. *Geplant.*
+1. **Gerüst.** 581 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. Riechen und Rückenmark kommen noch dazu. *Steht.*
+2. **Zone für Zone.** 568 Bausteine rechnen schon, 13 sind noch angelegt. Die meisten davon warten auf den neuen KI-Rechner. *Läuft gerade.*
+3. **Denkabläufe.** Abfolgen im Gedächtnis, Wellenstöße im Schlaf, innere Stimme und das Merken des Abschweifens. Einige Werte sind noch eingestellt statt gemessen. *Rechnen schon.*
+4. **Verbinden.** 2.777 von 3.333 Verbindungen tragen schon Signale. Die übrigen nutzen wie im Gehirn und die 41 behelfsmäßigen ersetzen. *Als Nächstes.*
+5. **Gesamttest.** Alle Bausteine rechnen zum ersten Mal gleichzeitig. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. *Kommt noch.*
+6. **Training.** Erst wenn alle Teile stehen und zusammen getestet sind, lernt das ganze Gehirn gemeinsam. *Kommt noch.*
+7. **Kamera.** Die Sehbahn rechnet schon. Eine echte Kamera als Auge kommt später, danach räumliches Sehen. *Kommt noch.*
 
 **Langfristiges Ziel:** ein Körper auf einer Roboterplattform (siehe [Vision](principles.de.md)).
 
