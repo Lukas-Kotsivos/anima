@@ -29,7 +29,7 @@
 
 **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse, aus Reizableitungen bei Patienten. Mehr als 1.200 Verbindungen tragen jetzt solche Laufzeiten. Eine Faserkarte von 1.065 Menschen zeigte außerdem 18 starke Verbindungen, die im Netz fehlten; sie sind ergänzt.
 
-**Prüfungen.** 826 automatische Prüfungen testen die bisher gebauten Bausteine; am 24. Dezember 2026 waren alle grün. Jede Prüfung ist für sich grün, aber noch kein Baustein ist über Stunden mit dem ganzen Gehirn zusammen gelaufen.
+**Prüfungen.** 872 automatische Prüfungen testen die bisher gebauten Bausteine; am 24. Dezember 2026 waren 870 grün. Die zwei übrigen betreffen das Wiedererkennen einer Person. Noch kein Baustein ist über Stunden mit dem ganzen Gehirn zusammen gelaufen.
 
 ## Erstes Testfeld (14. bis 16. Dezember 2026)
 

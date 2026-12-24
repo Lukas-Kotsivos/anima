@@ -8,10 +8,10 @@ Anima se está reconstruyendo como un modelo computacional de todo el cerebro (v
 
 ## Las grandes etapas
 
-1. **Estructura.** 610 componentes y sus conexiones, creados según el modelo del cerebro. Ahora también incluyen el olfato, el gusto, el equilibrio y la médula espinal. *En pie.*
-2. **Zona por zona.** 596 componentes ya calculan, 14 siguen solo creados. *En curso.*
+1. **Estructura.** 612 componentes y sus conexiones, creados según el modelo del cerebro. Ahora también incluyen el olfato, el gusto, el equilibrio y la médula espinal. *En pie.*
+2. **Zona por zona.** 607 componentes ya calculan, 5 siguen solo creados. *En curso.*
 3. **Pensamiento.** Secuencias en la memoria, ondas agudas durante el sueño, una voz interior y darse cuenta de cuándo la mente divaga. Algunos valores aún están fijados en lugar de medidos. *Ya calculan.*
-4. **Conectar.** 2.944 de 3.488 conexiones ya transmiten señales. Usar las demás como en el cerebro y sustituir las 41 provisionales. *A continuación.*
+4. **Conectar.** Las 3.476 conexiones se comprobaron una por una: se altera la señal y se observa si cambia el receptor. 2.317 tienen un efecto demostrado, 294 llegan pero aún no se usan, 46 están mudas y en 819 la prueba aún no pudo mostrar un efecto. Lo siguiente es cerrar los huecos. *En curso.*
 5. **Prueba del sistema completo.** El 24 de diciembre de 2026 todos los componentes funcionaron juntos por primera vez. Con el hardware anterior no era posible; un colaborador privado ha puesto a disposición un ordenador propio para IA. La primera prueba grande con cuatro mensajes está superada y seguirán otras. *Iniciada.*
 6. **Entrenamiento.** Algunas partes ya practican por separado: letras, caras, sonidos del habla. El cerebro entero aprende como un todo cuando todas las partes estén listas y se hayan probado juntas. *Pendiente.*
 7. **Cámara.** La vía visual ya calcula. Primero, Anima practica la visión en profundidad con pares de imágenes; después vendrá una cámara real como ojo. *Pendiente.*
@@ -29,7 +29,7 @@ No hay fechas fijas. Algunas etapas avanzan en paralelo.
 
 ## Lo que aún no funciona
 
-- **Entender frases habladas.** En la primera prueba con una voz sintética, de la pregunta alemana «Wie geht es dir?» (¿Cómo estás?) solo llegó «in es».
+- **Entender frases habladas.** En las pruebas, la pregunta alemana «Wie geht es dir?» (¿Cómo estás?) llega todavía como «wie gehts gehört». En la primera prueba solo llegó «in es».
 - **Hablar con claridad.** De seis frases habladas, una se entendió bien.
 - **Formar frases sin el modelo de lenguaje.** Hasta ahora el modelo de lenguaje redacta todas las respuestas.
 - **Reconocer a la misma persona.** En otra foto, la misma persona aún no se reconoce con seguridad.
@@ -53,22 +53,22 @@ Hoy todas las respuestas vienen del modelo de lenguaje. Que el centro del habla 
 
 El orden sigue al niño: primero oír, luego balbucear, luego palabras, luego frases. Cada etapa aporta lo que necesita la siguiente.
 
-1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas, variadas muchas veces en tono y timbre. Hasta ahora el oído solo conocía una voz y una frase.
+1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas y 27 lectores reales. Antes el oído solo conocía una voz y una frase.
    - Por qué: Los bebés se ajustan a los sonidos de su lengua entre los seis y los doce meses. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Próxima prueba: Una quinta voz que no formó parte de la práctica, con una frase no practicada. Las voces humanas reales vendrán después. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
+   - Próxima prueba: Voces desconocidas que no formaron parte de la práctica, con frases no practicadas. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
 2. **Voz propia** (*a continuación*). Anima balbucea, escucha el resultado y se acerca a una voz modelo.
    - Por qué: Los bebés oyentes forman sílabas claras en los primeros diez meses, los bebés sordos no. Oírse forma parte de aprender a hablar. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Próxima prueba: Un reconocedor de voz independiente escribe lo que entiende. Se cuentan las frases inteligibles.
 3. **Palabras** (*previsto*). Primero Anima repite palabras oídas, después elige por cuenta propia palabras adecuadas.
    - Por qué: Los niños comparan sus sonidos con lo oído hasta que coinciden. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Próxima prueba: Las palabras repetidas deben ser inteligibles y las elegidas deben encajar en la situación.
-4. **Frases propias** (*previsto*). El centro del habla propio solo memorizaba frases enteras del modelo de lenguaje y por eso callaba. Se está reconstruyendo para que intente frases palabra por palabra, primero por escrito. El modelo de lenguaje sirve de ejemplo, como los padres para un niño.
+4. **Frases propias** (*en curso*). El centro del habla propio ya forma frases palabra por palabra, primero por escrito. En los ejercicios salen las primeras frases propias; aún no forma parte del cerebro completo. El modelo de lenguaje sirve de ejemplo, como los padres para un niño.
    - Por qué: Las frases necesitan palabras y las palabras necesitan sonidos. Mientras la voz propia no se entienda, no sirve de modelo.
    - Próxima prueba: Una carrera: el centro del habla y el modelo de lenguaje reciben una y otra vez la misma pregunta, como mensaje, hablada y sobre un texto de un libro. Cuenta con qué frecuencia surge una frase propia, si tiene sentido, si encaja en el tema y cuánto tarda. Se permiten otras palabras. Preguntas ligeramente cambiadas muestran si Anima entiende o solo memoriza.
 
 ### Cinco señales de las que debe aprender el centro del habla
 
-Las cinco están en construcción, cada una en el lugar donde la describe la investigación del cerebro. Se discute si los errores del habla se notan sobre todo en el lóbulo temporal o en la corteza cingulada; por eso Anima recibe ambas vías.
+Las cinco están conectadas y se prueban fuera del cerebro completo, cada una en el lugar donde la describe la investigación del cerebro. Se discute si los errores del habla se notan sobre todo en el lóbulo temporal o en la corteza cingulada; por eso Anima recibe ambas vías.
 
 1. **Zona temporal posterior, junto a la corteza auditiva.** Compara la frase prevista con la oída y comunica la diferencia al centro del habla. ([Hickok, Houde, Rong 2011, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC3057382), [Roelofs 2020, Journal of Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473215))
 2. **Corteza cingulada anterior.** Nota cuando dos respuestas se contradicen. ([Nozari, Dell, Schwartz 2011, Cognitive Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135428); lugar supuesto)
@@ -80,15 +80,15 @@ Las cinco están en construcción, cada una en el lugar donde la describe la inv
 
 Todo lo relativo a la vista debe servir para todo el mundo visible, no solo para el texto.
 
-1. **Pensar ya durante la lectura** (*construido, en medición*). Decidir y formular empiezan mientras Anima aún lee. Hasta ahora iban uno tras otro y costaban unos tres segundos.
+1. **Pensar ya durante la lectura** (*construido, en medición*). Decidir y formular empiezan mientras Anima aún lee. Hasta ahora iban uno tras otro y costaban unos tres segundos. Junto con la lectura durante la escritura, la primera frase llegó a los 2,9 a 4,2 segundos en seis mensajes.
    - Por qué: Las personas planean su respuesta mientras aún se formula la pregunta. ([Bögels, Magyari, Levinson 2015, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525376/))
    - Próxima prueba: Los mismos mensajes antes y después, en el mismo ordenador.
-2. **Mostrar la respuesta por partes** (*construido, en medición*). La primera frase terminada aparece enseguida. La ventana de chat aún no la muestra.
+2. **Mostrar la respuesta por partes** (*construido, en medición*). La primera frase terminada aparece enseguida. No espera al resto.
    - Por qué: En una conversación cuenta cuándo empieza la respuesta, no cuándo termina.
    - Próxima prueba: Se miden por separado el tiempo hasta la primera palabra y hasta la respuesta completa.
-3. **Leer mientras alguien escribe** (*previsto*). Anima ve el mensaje mientras se escribe, también lo que se borra. Solo se responde después del envío, y esta lectura se puede desactivar.
+3. **Leer mientras alguien escribe** (*construido, en medición*). Anima ve el mensaje mientras se escribe, también lo que se borra. Solo se responde después del envío, y esta lectura se puede desactivar.
    - Por qué: Leer es la parte más larga de la espera. Así está casi hecha cuando se envía el mensaje.
-   - Próxima prueba: Tiempo desde el envío hasta la primera palabra. Calculado, aún no medido: de uno a dos segundos.
+   - Próxima prueba: Tiempo desde el envío hasta la primera frase, también en conversaciones largas.
 4. **Reconocer de qué tipo de texto se trata** (*previsto*). A un mensaje se responde, en un libro uno se sumerge.
    - Por qué: Las personas leen el mismo texto de otra manera según lo tomen por un relato o por una noticia. ([Zwaan 1994, J. Exp. Psychology: LMC](https://genreacrossborders.uwaterloo.ca/biblio/effect-genre-expectations-text-comprehension))
    - Próxima prueba: Mensajes y páginas de libro alternados: ¿responde Anima solo al mensaje?
@@ -104,4 +104,4 @@ Todo lo relativo a la vista debe servir para todo el mundo visible, no solo para
 
 ## Solo un experimento: tiempo cerebral más rápido
 
-Leer, pensar y decidir podrían ir hasta cuatro veces más rápido que en las personas. Sería una desviación deliberada del modelo. Se prueba aparte de la versión en uso y solo se adopta si Anima lee y decide con la misma seguridad.
+Leer, pensar y decidir podrían ir hasta cuatro veces más rápido que en las personas. Sería una desviación deliberada del modelo. Se prueba aparte de la versión en uso. En el primer experimento la respuesta llegó solo un 17 por ciento antes y Anima leyó mal algunas palabras. Así no se adoptará.

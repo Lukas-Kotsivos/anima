@@ -8,10 +8,10 @@ Anima is being rebuilt as a computational model of the whole brain (see [Rebuild
 
 ## The main stages
 
-1. **Framework.** 610 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
-2. **Zone by zone.** 596 blocks already compute, 14 are still set up. *In progress.*
+1. **Framework.** 612 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
+2. **Zone by zone.** 607 blocks already compute, 5 are only set up so far. *In progress.*
 3. **Thinking.** Sequences in memory, ripples during sleep, an inner voice and noticing when the mind wanders. Some values are still set rather than measured. *Computing.*
-4. **Connecting.** 2,944 of 3,488 connections already carry signals. Using the rest as in the brain and replacing the 41 provisional ones. *Next.*
+4. **Connecting.** All 3,476 connections were checked one by one: disturb the signal and see whether the receiver changes. 2,317 are proven to have an effect, 294 arrive but are not used yet, 46 are silent, and for 819 the test could not show an effect yet. The next step is closing the gaps. *In progress.*
 5. **Whole-system test.** On December 24, 2026, all blocks ran together for the first time. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. The first large test with four messages has been passed, more will follow. *Started.*
 6. **Training.** Single parts already practise on their own: letters, faces, speech sounds. The whole brain learns as one once all parts stand and have been tested together. *Still to come.*
 7. **Camera.** The visual pathway already computes. Anima first practises depth vision on image pairs; a real camera as the eye comes after that. *Still to come.*
@@ -29,7 +29,7 @@ There are no fixed dates. Some stages run side by side.
 
 ## What does not work yet
 
-- **Understanding spoken sentences.** In the first test with a synthetic voice, only “in es” came through of the German question “Wie geht es dir?” (How are you?).
+- **Understanding spoken sentences.** In tests, the German question “Wie geht es dir?” (How are you?) still arrives as “wie gehts gehört”. In the first test only “in es” came through.
 - **Speaking clearly.** Of six spoken sentences, one was clearly intelligible.
 - **Forming sentences without the language model.** So far the language model writes every reply.
 - **Recognizing the same person.** In a different photo, the same person is not yet reliably recognized.
@@ -53,22 +53,22 @@ Today every reply comes from the language model. That the speech centre will be 
 
 The order follows a child: first hearing, then babbling, then words, then sentences. Each stage provides what the next one needs.
 
-1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices, varied many times in pitch and timbre. Until now, hearing knew only one voice and one sentence.
+1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 27 real readers. Before that, hearing knew only one voice and one sentence.
    - Why: Babies tune in to the sounds of their language between six and twelve months of age. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Next test: A fifth voice that was not part of the practice, with a sentence that was not either. Real human voices come later. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
+   - Next test: Unfamiliar voices that were not part of the practice, with sentences that were not either. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
 2. **A voice** (*next*). Anima babbles, listens to the result and moves closer to a model voice.
    - Why: Hearing babies form clear syllables within the first ten months, deaf babies do not. Hearing one’s own voice is part of learning to speak. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Next test: An independent speech recognizer writes down what it understands. The intelligible sentences are counted.
 3. **Words** (*planned*). First Anima repeats words that were heard, then chooses fitting words independently.
    - Why: Children compare their sounds with what they have heard until the two match. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Repeated words have to be intelligible, chosen words have to fit the situation.
-4. **Sentences** (*planned*). Until now, Anima’s speech centre only memorized whole sentences from the language model and therefore stayed silent. It is being rebuilt to try sentences word by word, first in writing. The language model serves as the example, as parents do for a child.
+4. **Sentences** (*in progress*). Anima’s speech centre now builds sentences word by word, first in writing. Practice runs yield first sentences; it is not yet part of the whole brain. The language model serves as the example, as parents do for a child.
    - Why: Sentences need words, and words need sounds. As long as Anima’s voice is unintelligible, it is not used as a model.
    - Next test: A race: the speech centre and the language model get the same question again and again, as a message, spoken, and about a book passage. What counts is how often the speech centre produces a sentence, whether it makes sense and fits the topic, and how fast it arrives. Different wording is allowed. Slightly changed questions show whether Anima understands or only memorizes.
 
 ### Five kinds of feedback for the speech centre to learn from
 
-All five are being built, each at the place where brain research describes it. Whether speech errors are noticed mainly in the temporal lobe or in the cingulate cortex is debated, so Anima gets both.
+All five are connected and being tried out outside the whole brain, each at the place where brain research describes it. Whether speech errors are noticed mainly in the temporal lobe or in the cingulate cortex is debated, so Anima gets both.
 
 1. **Posterior temporal area, close to the auditory cortex.** Compares the intended with the heard sentence and reports the difference to the speech centre. ([Hickok, Houde, Rong 2011, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC3057382), [Roelofs 2020, Journal of Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473215))
 2. **Anterior cingulate cortex.** Notices when two replies contradict each other. ([Nozari, Dell, Schwartz 2011, Cognitive Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135428); presumed location)
@@ -80,15 +80,15 @@ All five are being built, each at the place where brain research describes it. W
 
 Everything that concerns vision has to work for the whole visible world, not only for text.
 
-1. **Thinking while still reading** (*built, being measured*). Deciding and phrasing begin while Anima is still reading. Until now they came one after the other and took about three seconds.
+1. **Thinking while still reading** (*built, being measured*). Deciding and phrasing begin while Anima is still reading. Until now they came one after the other and took about three seconds. Together with reading along, the first sentence came after 2.9 to 4.2 seconds with six messages.
    - Why: People already plan their answer while the question is still being asked. ([Bögels, Magyari, Levinson 2015, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525376/))
    - Next test: The same messages before and after, on the same computer.
-2. **Showing the reply piece by piece** (*built, being measured*). The first finished sentence appears at once. The chat window does not display it yet.
+2. **Showing the reply piece by piece** (*built, being measured*). The first finished sentence appears at once, without waiting for the rest.
    - Why: In conversation, what matters is when a reply begins, not when it ends.
    - Next test: Measured separately: time to the first word and to the whole reply.
-3. **Reading along while someone types** (*planned*). Anima sees the message while it is being written, including what gets deleted. The reply only comes after sending, and reading along can be switched off.
+3. **Reading along while someone types** (*built, being measured*). Anima sees the message while it is being written, including what gets deleted. The reply only comes after sending, and reading along can be switched off.
    - Why: Reading is the longest part of the wait. By reading along, it is almost done when the message is sent.
-   - Next test: Time from sending to the first word. Calculated, not yet measured: one to two seconds.
+   - Next test: Time from sending to the first sentence, in long conversations too.
 4. **Recognizing what kind of text it is** (*planned*). A message gets a reply, a book is something to get absorbed in.
    - Why: People read the same text differently depending on whether they take it for a story or a news report. ([Zwaan 1994, J. Exp. Psychology: LMC](https://genreacrossborders.uwaterloo.ca/biblio/effect-genre-expectations-text-comprehension))
    - Next test: Messages and book pages in turn: does Anima reply only to the message?
@@ -104,4 +104,4 @@ Everything that concerns vision has to work for the whole visible world, not onl
 
 ## Only an experiment: faster brain time
 
-Reading, thinking and deciding could run up to four times as fast as in humans. That would be a deliberate departure from the model. It is tested separately from the running version and adopted only if Anima reads and decides just as reliably with it.
+Reading, thinking and deciding could run up to four times as fast as in humans. That would be a deliberate departure from the model. It is tested separately from the running version. In the first experiment the reply came only 17 percent sooner, and Anima misread words. It will not be adopted like this.
