@@ -53,9 +53,9 @@ Aujourd’hui, toutes les réponses viennent du modèle de langage. Que le centr
 
 L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les mots, puis les phrases. Chaque étape apporte ce dont la suivante a besoin.
 
-1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur environ 750 phrases d’environ 200 voix synthétiques. Jusqu’ici, l’ouïe ne connaissait qu’une voix et une phrase.
+1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques, souvent modifiées en hauteur et en timbre. Jusqu’ici, l’ouïe ne connaissait qu’une voix et une phrase.
    - Pourquoi : Les bébés s’accordent aux sons de leur langue entre six et douze mois. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Prochain test : 37 voix absentes de l’exercice et une phrase non exercée. De vraies voix humaines viendront plus tard. Objectif : après un « Comment vas-tu ? » parlé, la réponse commence au bout d’une à deux secondes.
+   - Prochain test : Une cinquième voix absente de l’exercice, avec une phrase non exercée. De vraies voix humaines viendront plus tard. Objectif : après un « Comment vas-tu ? » parlé, la réponse commence au bout d’une à deux secondes.
 2. **Une voix propre** (*ensuite*). Anima babille, écoute le résultat et se rapproche d’une voix modèle.
    - Pourquoi : Les bébés entendants forment des syllabes claires dans les dix premiers mois, les bébés sourds non. S’entendre fait partie de l’apprentissage de la parole. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Prochain test : Une reconnaissance vocale indépendante écrit ce qu’elle comprend. Les phrases compréhensibles sont comptées.

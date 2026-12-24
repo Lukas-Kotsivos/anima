@@ -53,9 +53,9 @@ Today every reply comes from the language model. That the speech centre will be 
 
 The order follows a child: first hearing, then babbling, then words, then sentences. Each stage provides what the next one needs.
 
-1. **Hearing** (*in progress*). Anima practises speech sounds on about 750 sentences from about 200 synthetic voices. Until now, hearing knew only one voice and one sentence.
+1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices, varied many times in pitch and timbre. Until now, hearing knew only one voice and one sentence.
    - Why: Babies tune in to the sounds of their language between six and twelve months of age. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Next test: 37 voices that were not part of the practice, and a sentence that was not either. Real human voices come later. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
+   - Next test: A fifth voice that was not part of the practice, with a sentence that was not either. Real human voices come later. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
 2. **A voice** (*next*). Anima babbles, listens to the result and moves closer to a model voice.
    - Why: Hearing babies form clear syllables within the first ten months, deaf babies do not. Hearing one’s own voice is part of learning to speak. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Next test: An independent speech recognizer writes down what it understands. The intelligible sentences are counted.

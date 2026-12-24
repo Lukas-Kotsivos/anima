@@ -53,9 +53,9 @@ Heute kommen alle Antworten vom Sprachmodell. Dass das Sprachzentrum schneller i
 
 Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann Sätze. Jede Stufe liefert, was die nächste braucht.
 
-1. **Hören** (*läuft*). Anima übt Laute an rund 750 Sätzen von rund 200 künstlichen Stimmen. Bisher kannte das Gehör nur eine Stimme und einen Satz.
+1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen, die in Tonhöhe und Klang vielfach abgewandelt werden. Bisher kannte das Gehör nur eine Stimme und einen Satz.
    - Warum: Babys stellen sich zwischen sechs und zwölf Monaten auf die Laute ihrer Sprache ein. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Nächster Test: 37 Stimmen, die beim Üben nicht dabei waren, dazu ein ungeübter Satz. Echte Menschenstimmen folgen später. Ziel: Auf ein gesprochenes „Wie geht es dir?“ beginnt die Antwort nach ein bis zwei Sekunden.
+   - Nächster Test: Eine fünfte Stimme, die beim Üben nicht dabei war, mit einem ungeübten Satz. Echte Menschenstimmen folgen später. Ziel: Auf ein gesprochenes „Wie geht es dir?“ beginnt die Antwort nach ein bis zwei Sekunden.
 2. **Eigene Stimme** (*als Nächstes*). Anima brabbelt, hört sich dabei selbst und nähert sich einer Vorbildstimme an.
    - Warum: Hörende Babys bilden in den ersten zehn Monaten klare Silben, gehörlose nicht. Das eigene Hören gehört also zum Sprechenlernen. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Nächster Test: Eine unabhängige Spracherkennung schreibt auf, was sie versteht. Gezählt werden die verständlichen Sätze.

@@ -53,9 +53,9 @@ Hoy todas las respuestas vienen del modelo de lenguaje. Que el centro del habla 
 
 El orden sigue al niño: primero oír, luego balbucear, luego palabras, luego frases. Cada etapa aporta lo que necesita la siguiente.
 
-1. **Oír** (*en curso*). Anima practica los sonidos del habla con unas 750 frases de unas 200 voces sintéticas. Hasta ahora el oído solo conocía una voz y una frase.
+1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas, variadas muchas veces en tono y timbre. Hasta ahora el oído solo conocía una voz y una frase.
    - Por qué: Los bebés se ajustan a los sonidos de su lengua entre los seis y los doce meses. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
-   - Próxima prueba: 37 voces que no formaron parte de la práctica y una frase no practicada. Las voces humanas reales vendrán después. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
+   - Próxima prueba: Una quinta voz que no formó parte de la práctica, con una frase no practicada. Las voces humanas reales vendrán después. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
 2. **Voz propia** (*a continuación*). Anima balbucea, escucha el resultado y se acerca a una voz modelo.
    - Por qué: Los bebés oyentes forman sílabas claras en los primeros diez meses, los bebés sordos no. Oírse forma parte de aprender a hablar. ([Oller, Eilers 1988, Child Development](https://digitalcommons.memphis.edu/facpubs/15707))
    - Próxima prueba: Un reconocedor de voz independiente escribe lo que entiende. Se cuentan las frases inteligibles.
