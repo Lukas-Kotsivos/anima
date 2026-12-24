@@ -93,6 +93,7 @@ La página principal ofrece una visión general. Los detalles están en páginas
 | Página | Contenido |
 | --- | --- |
 | [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md) | plan, secciones, estado de la reconstrucción, leer a través de los ojos, tiempos de conducción reales |
+| [Cómo lee Anima](docs/how-anima-reads.md) | una frase desde el ojo hasta la respuesta, estación por estación, con imágenes, tiempos y errores medidos (en inglés) |
 | [Cómo funciona Anima](docs/how-it-works.es.md) | el sistema anterior: el ordenador como cuerpo, motivación |
 | [Mediciones](docs/measurements.es.md) | mediciones del sistema anterior y del primer banco de pruebas |
 | [Hoja de ruta](docs/roadmap.es.md) | etapas, próximos pasos, funciones planificadas |

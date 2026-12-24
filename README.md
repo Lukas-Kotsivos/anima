@@ -93,6 +93,7 @@ The front page gives an overview. Details are on separate pages so that this pag
 | Page | Content |
 | --- | --- |
 | [Rebuild modelled on the brain](docs/brain-rebuild.md) | plan, sections, state of the rebuild, reading through the eyes, real conduction times |
+| [How Anima reads](docs/how-anima-reads.md) | one sentence from the eye to the reply, station by station, with measured images, times and errors |
 | [How Anima works](docs/how-it-works.md) | the earlier system: the computer as a body, motivation |
 | [Measurements](docs/measurements.md) | measurements of the earlier system and the first test bed |
 | [Roadmap](docs/roadmap.md) | stages, next steps, planned features |

@@ -93,6 +93,7 @@ La page d'accueil donne une vue d'ensemble. Les détails se trouvent sur des pag
 | Page | Contenu |
 | --- | --- |
 | [Reconstruction sur le modèle du cerveau](docs/brain-rebuild.fr.md) | plan, sections, état de la reconstruction, lire par les yeux, temps de conduction réels |
+| [Comment Anima lit](docs/how-anima-reads.md) | une phrase de l’œil à la réponse, étape par étape, avec images, temps et erreurs mesurés (en anglais) |
 | [Comment fonctionne Anima](docs/how-it-works.fr.md) | le système précédent : l'ordinateur comme corps, motivation |
 | [Mesures](docs/measurements.fr.md) | mesures du système précédent et du premier banc d'essai |
 | [Feuille de route](docs/roadmap.fr.md) | étapes, prochaines étapes, fonctions prévues |

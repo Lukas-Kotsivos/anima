@@ -93,6 +93,7 @@ Die Startseite gibt einen Überblick. Einzelheiten stehen auf eigenen Seiten, da
 | Seite | Inhalt |
 | --- | --- |
 | [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md) | Plan, Abschnitte, Stand des Neuaufbaus, Lesen über die Augen, echte Laufzeiten |
+| [Wie Anima liest](docs/how-anima-reads.de.md) | ein Satz vom Auge bis zur Antwort, Station für Station, mit gemessenen Bildern, Zeiten und Fehlern |
 | [Wie Anima funktioniert](docs/how-it-works.de.md) | das bisherige System: der Computer als Körper, Motivation |
 | [Messwerte](docs/measurements.de.md) | Messwerte des bisherigen Systems und des ersten Testfelds |
 | [Fahrplan](docs/roadmap.de.md) | Stufen, nächste Schritte, geplante Funktionen |
