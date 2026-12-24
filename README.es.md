@@ -19,7 +19,7 @@ Cada parte del cerebro ya tiene su lugar en Anima. El mapa interactivo del [siti
 *Estado: 24 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
 
 - **612 componentes**, 607 de ellos ya calculan: su propio cálculo funciona y se prueba, pero aún no están conectados con todo aquello con lo que trabajan en el cerebro. Ninguna parte está terminada todavía. Las partes que existen en ambos lados del cerebro cuentan una vez por hemisferio; contadas por las partes del cerebro que sirven de modelo, son 421.
-- **3.476 conexiones**, comprobadas una por una el 24 de diciembre: se altera la señal y se observa si cambia el receptor. Esa tarde 2.317 tenían un efecto demostrado; desde entonces ya se usan unas 200 de las que no se usaban.
+- **3.477 conexiones**, comprobadas una por una en la noche del 24 de diciembre: se altera la señal y se observa si cambia el receptor. 2.489 tienen un efecto demostrado. Solo 84 siguen sin usarse; por la tarde eran 294.
 - **Tiempos de conducción reales.** Donde existen mediciones en humanos, una conexión lleva el retraso medido allí: el tiempo de recorrido a lo largo de la fibra más el tiempo de conmutación en la sinapsis. Esto se aplica ya a más de 1.200 conexiones.
 - Solo 5 componentes siguen únicamente **creados** y devuelven un valor de reposo: el rostro visible de Anima y cuatro partes técnicas.
 - **Dos hemisferios.** El modelo de lenguaje está solo a la izquierda. El hemisferio derecho deliberadamente no es un modelo de lenguaje; se ocupa del tono, la voz, la melodía y los rostros.
