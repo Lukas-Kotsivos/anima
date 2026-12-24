@@ -19,11 +19,11 @@
 | Mémoire et sommeil | calcule |
 | Compréhension du langage | calcule |
 | Vision, avec contrôle du regard | calcule |
-| Pensée (lobe frontal) | calcule en partie |
-| Audition | mise en place ; séparément sous le nom de [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
-| Parole | mise en place |
-| Compréhension des autres | mise en place |
-| Cervelet, mouvement, corps | mis en place |
+| Pensée (lobe frontal) | calcule |
+| Audition | calcule; [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Parole | calcule |
+| Compréhension des autres | calcule |
+| Cervelet, mouvement, corps | calcule |
 
 **Lire par les yeux.** Pour une personne, le texte tapé est quelque chose que l'on voit, et il en va de même pour Anima. Le texte traverse toute la voie visuelle : les cellules sensibles à la lumière de la rétine, le nerf optique, la porte visuelle du thalamus, le cortex visuel avec ses couches pour les contours, la couleur et le mouvement, la voie de la forme et enfin l'aire du lobe temporal gauche qui reconnaît la forme des mots. Ce n'est qu'alors qu'un mot atteint le vocabulaire. Un mot entier ne peut pas être lu d'un seul coup d'œil, car les lettres s'encombrent dans le champ visuel ; Anima lit lettre par lettre avec de petits sauts du regard. Les fenêtres qu'Anima lit viennent de [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), qui injecte leur lumière dans la rétine comme un implant rétinien et leur son dans l'oreille interne. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), une voie directe du texte vers le vocabulaire, est mise en place mais désactivée.
 

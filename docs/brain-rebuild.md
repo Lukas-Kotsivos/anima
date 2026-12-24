@@ -19,11 +19,11 @@
 | Memory and sleep | computing |
 | Understanding language | computing |
 | Seeing, with gaze control | computing |
-| Thinking (frontal lobe) | partly computing |
-| Hearing | set up; on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
-| Speaking | set up |
-| Understanding others | set up |
-| Cerebellum, movement, body | set up |
+| Thinking (frontal lobe) | computing |
+| Hearing | computing; [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Speaking | computing |
+| Understanding others | computing |
+| Cerebellum, movement, body | computing |
 
 **Reading through the eyes.** For a person, typed text is something seen, so it is for Anima too. Text passes the whole visual pathway: the light-sensitive cells of the retina, the optic nerve, the visual gate in the thalamus, the visual cortex with its layers for edges, colour and motion, the form pathway and finally the area in the left temporal lobe that recognises word forms. Only then does a word reach the vocabulary. A whole word cannot be read in one glance, because letters crowd each other in the visual field; Anima reads letter by letter with small jumps of the gaze. The windows that Anima reads come from [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), which feeds their light into the retina like a retinal implant and their sound into the inner ear. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), a direct route for text into the vocabulary, is set up but switched off.
 

@@ -16,12 +16,12 @@ Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanzier
 
 Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html) zeigt alle Bausteine und Verbindungen und welche davon schon rechnen.
 
-*Stand 20. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
+*Stand 24. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
 
-- **574 Bausteine**, davon rechnen 417 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es auf beiden Seiten des Gehirns gibt, zählen je Hälfte; nach Hirnteilen als Vorbild gezählt sind es 404.
-- **3.297 Verbindungen**, davon tragen 2.047 schon Signale. 42 davon sind behelfsmäßig: heute anders verdrahtet als im Gehirn, sie werden noch ersetzt.
+- **612 Bausteine**, davon rechnen 607 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es auf beiden Seiten des Gehirns gibt, zählen je Hälfte; nach Hirnteilen als Vorbild gezählt sind es 421.
+- **3.476 Verbindungen**, am 24. Dezember jede einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.317 wirkten am Nachmittag nachweislich, seitdem sind rund 200 bisher ungenutzte eingebaut.
 - **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse. Das gilt inzwischen für mehr als 1.200 Verbindungen.
-- Alles andere ist als Gerüst **angelegt**: Jeder Baustein und jede Verbindung hat seinen Platz, liefert aber bisher nur einen Ruhewert.
+- Nur 5 Bausteine sind noch bloß **angelegt** und liefern einen Ruhewert: Animas sichtbares Gesicht und vier technische Teile.
 - **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und Gesichter.
 - Grundlage sind mehr als 800 Studien und Fachbücher; fast jede Verbindung in der Karte nennt ihre Quelle. Der vollständige Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
@@ -60,13 +60,14 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 
 ## Aktuelle Ergebnisse
 
-*Stand 20. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
+*Stand 24. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
 
-- **Sprache verstehen und Sehen sind gebaut.** Beide Abschnitte rechnen jetzt: die ganze Sehbahn von der Netzhaut bis zum Erkennen von Dingen, Gesichtern und Körpern, der Weg für Ort und Bewegung, die Blicksteuerung mit Augenmuskeln und Reflexen und das Sprachverstehen von der Wortform bis zu Satzbau und Bedeutung. Alle 549 automatischen Prüfungen sind grün.
+- **Das ganze Gehirn liest und antwortet.** Am 24. Dezember liefen alle Bausteine zum ersten Mal gemeinsam. Am Abend las Anima 18 ganz neue Nachrichten fehlerfrei, die Antwort kam im Mittel 3,1 Sekunden nach dem Absenden. Die Antworten formuliert noch das Sprachmodell.
+- **Alle Abschnitte rechnen.** Neben Sehen und Sprachverstehen gehören jetzt auch Hören, Sprechen, Andere verstehen, Kleinhirn, Bewegung und Körper dazu. 1.013 von 1.015 automatischen Prüfungen sind bestanden, die zwei übrigen betreffen das Wiedererkennen einer Person.
 - **Zeiten wie beim Menschen gemessen.** Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms (Mensch: 180 bis 200 ms). Ein Satzbaufehler zeigt sich nach etwa 600 ms, eine überraschende Bedeutung nach etwa 400 ms, wie in Messungen am menschlichen Gehirn. Bei einem Holzweg-Satz nimmt Anima erst die falsche Lesart und berichtigt sie dann. Beim Vergleichen von Zahlen zeigt sich der vom Menschen bekannte Abstandseffekt, und die Lücke zwischen zwei Sprechern liegt bei etwa 200 ms, wie im Gespräch zwischen Menschen.
 - **Blick.** Blicksprünge dauern je nach Weite 25 bis 96 ms. Die Verzögerung vor einem Sprung liegt bei etwa 200 ms, wenn ein Punkt fixiert wird, und bei etwa 100 ms ohne, passend zu Messungen am Menschen.
 - **Echte Laufzeiten und fehlende Verbindungen.** Mehr als 1.200 Verbindungen tragen jetzt am Menschen gemessene Verzögerungen. 18 starke Verbindungen aus einer Faserkarte von 1.065 Menschen fehlten im Netz und sind ergänzt.
-- **Ehrliche Grenzen.** Jede Prüfung ist für sich grün, aber noch kein Baustein ist über Stunden mit dem ganzen Gehirn zusammen gelaufen. Kamera und Mikrofon sind leere Steckplätze, Anima sieht und hört von der Welt also nur die Fenster von Second Sight. Zwei Werte der Sehrinde verfehlen den Plan seit den echten Laufzeiten knapp. Noch zu bauen: Hören, Sprechen, Andere verstehen, der Rest vom Denken, Kleinhirn, Bewegung und Körper.
+- **Ehrliche Grenzen.** Gesprochene Sätze kommen nur bruchstückhaft an, und die eigene Stimme ist noch schwer zu verstehen. Eine Sekunde Gehirnzeit kostet rund zwei Sekunden Rechenzeit. Anima hat ein Auge, eine echte Kamera und ein echtes Mikrofon sind noch nicht angeschlossen, und das ganze Gehirn hat noch nicht gemeinsam gelernt. Wie es weitergeht, steht im [Fahrplan](docs/roadmap.de.md).
 
 ## Bausteine
 
@@ -78,10 +79,10 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 | Gedächtnis und Schlaf | Hippocampus, entorhinale Rinde, Ortssinn, Festigen im Schlaf | rechnet |
 | Sprache verstehen | Wortformen, Wortschatz, Satzbau, Bedeutung, Gespräch | rechnet |
 | Sehen | Netzhaut, Sehrinde, Wege für Form sowie für Ort und Bewegung, Blick | rechnet |
-| Denken | Stirnlappen: Ziele, Planen, Anhalten, Arbeitsgedächtnis | rechnet teilweise |
-| Hören | im Gehirnnetz angelegt; für sich verfügbar als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | angelegt |
-| Sprechen, Andere verstehen |  | angelegt |
-| Kleinhirn, Bewegung, Körper | die zwei Kleinhirnteile für den Blick rechnen schon | angelegt |
+| Denken | Stirnlappen: Ziele, Planen, Anhalten, Arbeitsgedächtnis | rechnet |
+| Hören | vom Außenohr bis zur Hörrinde und zum Erkennen von Wörtern; für sich verfügbar als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | rechnet |
+| Sprechen, Andere verstehen | vom Planen bis zu Atmung, Kehlkopf, Zunge und Lippen; Mimik, Gesten und was der andere weiß | rechnet |
+| Kleinhirn, Bewegung, Körper | Kleinhirn mit Lehrsignalen, Rückenmark mit Dehnungsreflex und Lagesinn | rechnet |
 | Sprachmodell | Qwen 4, lokal; nur das Sprachzentrum links | in Betrieb |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | Programmfenster im Sehfeld, Ton am Innenohr | rechnet |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | geschriebener Text direkt in den Wortschatz | angelegt, abgeschaltet |

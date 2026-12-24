@@ -19,11 +19,11 @@
 | Gedächtnis und Schlaf | rechnet |
 | Sprache verstehen | rechnet |
 | Sehen, mit Blicksteuerung | rechnet |
-| Denken (Stirnlappen) | rechnet teilweise |
-| Hören | angelegt; für sich als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
-| Sprechen | angelegt |
-| Andere verstehen | angelegt |
-| Kleinhirn, Bewegung, Körper | angelegt |
+| Denken (Stirnlappen) | rechnet |
+| Hören | rechnet; [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Sprechen | rechnet |
+| Andere verstehen | rechnet |
+| Kleinhirn, Bewegung, Körper | rechnet |
 
 **Lesen über die Augen.** Für einen Menschen ist getippter Text etwas Gesehenes, also auch für Anima. Text durchläuft die ganze Sehbahn: die Lichtzellen der Netzhaut, den Sehnerv, das Seh-Tor im Zwischenhirn, die Sehrinde mit ihren Schichten für Kanten, Farbe und Bewegung, den Formweg und zuletzt das Feld im linken Schläfenlappen, das Wortformen erkennt. Erst dann erreicht ein Wort den Wortschatz. Ein ganzes Wort ist mit einem Blick nicht lesbar, weil sich die Buchstaben im Sehfeld drängen; Anima liest Buchstabe für Buchstabe mit kleinen Blicksprüngen. Die Fenster, die Anima liest, kommen von [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), das ihr Licht wie ein Netzhaut-Implantat in die Netzhaut und ihren Ton ins Innenohr einspeist. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), ein direkter Weg für Text in den Wortschatz, ist angelegt, aber abgeschaltet.
 

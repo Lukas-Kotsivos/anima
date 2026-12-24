@@ -4,17 +4,17 @@
 
 Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante el desarrollo y cómo se resolvieron. Las entradas llevan fecha y, cuando es posible, mediciones. Estados: *resuelto*, *en curso*, *abierto*.
 
-Última actualización: 20 de diciembre de 2026
+Última actualización: 24 de diciembre de 2026
 
 ## En curso
 
 | Tema | Estado |
 | --- | --- |
-| Reconstrucción como modelo de todo el cerebro ([descripción](docs/brain-rebuild.es.md)) | 417 de 574 componentes calculan; secciones que calculan: vigilia, cuerpo y neuromoduladores, emoción, selección, memoria y sueño, comprensión del lenguaje, visión; las 549 pruebas automáticas se superan |
-| Próximas secciones | oído, habla, comprender a los demás, el resto del pensamiento, cerebelo, movimiento y cuerpo |
+| Reconstrucción como modelo de todo el cerebro ([descripción](docs/brain-rebuild.es.md)) | 607 de 612 componentes calculan, de todas las secciones del cerebro; el cerebro completo lee y responde; se superan 1.013 de 1.015 pruebas automáticas |
+| Próximos pasos | entender el habla, voz propia, centro del habla propio, visión más rápida; véase la [hoja de ruta](docs/roadmap.es.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | calcula: ventanas en el campo visual, sonido en el oído interno |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | creado, desactivado |
-| Sistema anterior y primer banco de pruebas | siguen sin cambios; entradas anteriores abajo y en el [archivo](docs/progress-archive.es.md) |
+| Sistema anterior y primer banco de pruebas | entradas anteriores abajo y en el [archivo](docs/progress-archive.es.md) |
 
 ## Problemas y soluciones
 

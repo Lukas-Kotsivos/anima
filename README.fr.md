@@ -16,12 +16,12 @@ Le projet est mené par un chercheur indépendant et financé à titre privé. A
 
 Chaque partie du cerveau a déjà sa place dans Anima. La carte interactive du [site web](https://lukas-kotsivos.github.io) montre tous les composants et connexions, et lesquels calculent déjà.
 
-*État au 20 décembre 2026. La carte du site web montre toujours l'état actuel.*
+*État au 24 décembre 2026. La carte du site web montre toujours l'état actuel.*
 
-- **574 composants**, dont 417 calculent déjà : leur propre calcul fonctionne et est testé, mais ils ne sont pas encore reliés à tout ce avec quoi ils travaillent dans le cerveau. Aucune partie n'est encore terminée. Les parties présentes des deux côtés du cerveau comptent une fois par hémisphère ; comptées selon les parties du cerveau servant de modèle, il y en a 404.
-- **3 297 connexions**, dont 2 047 transmettent déjà des signaux. 42 d'entre elles sont provisoires : câblées aujourd'hui autrement que dans le cerveau, elles seront remplacées.
+- **612 composants**, dont 607 calculent déjà : leur propre calcul fonctionne et est testé, mais ils ne sont pas encore reliés à tout ce avec quoi ils travaillent dans le cerveau. Aucune partie n'est encore terminée. Les parties présentes des deux côtés du cerveau comptent une fois par hémisphère ; comptées selon les parties du cerveau servant de modèle, il y en a 421.
+- **3 476 connexions**, vérifiées une à une le 24 décembre : on perturbe le signal et on regarde si le récepteur change. Cet après-midi-là, 2 317 avaient un effet démontré ; depuis, environ 200 de celles qui n’étaient pas utilisées le sont.
 - **Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse. Cela concerne désormais plus de 1 200 connexions.
-- Tout le reste est **mis en place** comme structure : chaque composant et chaque connexion a sa place, mais ne renvoie pour l'instant qu'une valeur de repos.
+- Seuls 5 composants ne sont encore que **mis en place** et renvoient une valeur de repos : le visage visible d’Anima et quatre parties techniques.
 - **Deux hémisphères.** Le modèle de langage se trouve uniquement à gauche. L'hémisphère droit n'est délibérément pas un modèle de langage ; il s'occupe du ton, de la voix, de la mélodie et des visages.
 - Fondé sur plus de 800 études et manuels ; presque chaque connexion de la carte indique sa source. L'architecture complète est publiée comme état de la technique dans la [divulgation technique](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
@@ -60,13 +60,14 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 
 ## Résultats actuels
 
-*État au 20 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal de progression](PROGRESS.fr.md).*
+*État au 24 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal de progression](PROGRESS.fr.md).*
 
-- **La compréhension du langage et la vision sont construites.** Les deux sections calculent désormais : toute la voie visuelle, de la rétine jusqu'à la reconnaissance des objets, des visages et des corps, la voie du lieu et du mouvement, le contrôle du regard avec les muscles oculaires et les réflexes, et la compréhension du langage, de la forme du mot à la structure de la phrase et au sens. Les 549 tests automatiques réussissent.
+- **Le cerveau entier lit et répond.** Le 24 décembre, tous les composants ont fonctionné ensemble pour la première fois. Le soir, Anima a lu sans erreur 18 messages entièrement nouveaux ; la réponse est arrivée en moyenne 3,1 secondes après l’envoi. Le modèle de langage rédige encore les réponses.
+- **Toutes les sections calculent.** Outre la vision et la compréhension du langage, cela comprend désormais l’audition, la parole, la compréhension des autres, le cervelet, le mouvement et le corps. 1 013 tests automatiques sur 1 015 réussissent ; les deux autres concernent le fait de reconnaître une personne.
 - **Des temps conformes aux mesures chez l'humain.** Un mot écrit atteint le vocabulaire après 185 ms (humains : 180 à 200 ms). Une erreur de grammaire apparaît après environ 600 ms et un sens surprenant après environ 400 ms, comme dans les enregistrements du cerveau humain. Dans une phrase à double lecture, Anima prend d'abord la mauvaise lecture puis la corrige. La comparaison de nombres montre l'effet de distance connu chez l'humain, et l'intervalle entre deux locuteurs est d'environ 200 ms, comme dans la conversation humaine.
 - **Regard.** Les sauts du regard durent de 25 à 96 ms selon leur amplitude. Le délai avant un saut est d'environ 200 ms quand un point est fixé et d'environ 100 ms sinon, conformément aux données humaines.
 - **Temps de conduction réels et connexions manquantes.** Plus de 1 200 connexions portent désormais des délais mesurés chez l'humain. 18 connexions fortes issues d'une carte des fibres de 1 065 personnes manquaient dans le réseau et ont été ajoutées.
-- **Limites honnêtes.** Chaque test réussit isolément, mais aucun composant n'a encore fonctionné pendant des heures avec le cerveau entier. La caméra et le microphone sont des emplacements vides : Anima ne voit et n'entend donc rien du monde, hormis les fenêtres de Second Sight. Deux valeurs du cortex visuel manquent légèrement le plan depuis l'ajout des délais réels. Restent à construire : l'audition, la parole, la compréhension des autres, le reste de la pensée, le cervelet, le mouvement et le corps.
+- **Limites honnêtes.** Les phrases parlées n’arrivent que par fragments et la voix d’Anima est encore difficile à comprendre. Une seconde de temps cérébral coûte environ deux secondes de calcul. Anima a un seul œil, aucune vraie caméra ni aucun vrai microphone n’est encore connecté, et le cerveau entier n’a pas encore appris comme un tout. La suite se trouve dans la [feuille de route](docs/roadmap.fr.md).
 
 ## Composants
 
@@ -78,10 +79,10 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 | Mémoire et sommeil | hippocampe, cortex entorhinal, sens du lieu, consolidation pendant le sommeil | calcule |
 | Compréhension du langage | formes des mots, vocabulaire, structure de la phrase, sens, conversation | calcule |
 | Vision | rétine, cortex visuel, voies de la forme ainsi que du lieu et du mouvement, regard | calcule |
-| Pensée | lobe frontal : objectifs, planification, arrêt, mémoire de travail | calcule en partie |
-| Audition | mise en place dans le réseau cérébral ; disponible séparément sous le nom de [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | mis en place |
-| Parole, compréhension des autres |  | mis en place |
-| Cervelet, mouvement, corps | les deux parties du cervelet pour le regard calculent déjà | mis en place |
+| Pensée | lobe frontal : objectifs, planification, arrêt, mémoire de travail | calcule |
+| Audition | de l’oreille externe au cortex auditif et à la reconnaissance des mots ; disponible séparément sous le nom de [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | calcule |
+| Parole, compréhension des autres | de la planification à la respiration, au larynx, à la langue et aux lèvres ; mimique, gestes et ce que sait l’autre | calcule |
+| Cervelet, mouvement, corps | cervelet avec signaux d’apprentissage, moelle épinière avec réflexe d’étirement et sens de la position | calcule |
 | Modèle de langage | Qwen 4, local ; uniquement l'aire du langage à gauche | en service |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | fenêtres d'applications dans le champ visuel, son à l'oreille interne | calcule |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | texte écrit directement dans le vocabulaire | mis en place, désactivé |

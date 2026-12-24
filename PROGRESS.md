@@ -4,17 +4,17 @@
 
 This page lists what is being worked on right now, which problems came up during development and how they were solved. Entries are dated and, where possible, backed by measurements. Status labels: *solved*, *in progress*, *open*.
 
-Last updated: 20 December 2026
+Last updated: 24 December 2026
 
 ## Currently in progress
 
 | Topic | State |
 | --- | --- |
-| Rebuild as a model of the whole brain ([description](docs/brain-rebuild.md)) | 417 of 574 building blocks compute; sections that compute: wakefulness, body and neuromodulators, emotion, selection, memory and sleep, understanding language, seeing; all 549 automated tests pass |
-| Next sections | hearing, speaking, understanding others, the rest of thinking, cerebellum, movement and body |
+| Rebuild as a model of the whole brain ([description](docs/brain-rebuild.md)) | 607 of 612 building blocks compute, all sections of the brain included; the whole brain reads and replies; 1,013 of 1,015 automated tests pass |
+| Next steps | understanding speech, a voice of its own, the speech centre, faster seeing; see the [roadmap](docs/roadmap.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | computing: windows in the visual field, sound at the inner ear |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | set up, switched off |
-| Earlier system and first test bed | continue unchanged; earlier entries below and in the [archive](docs/progress-archive.md) |
+| Earlier system and first test bed | earlier entries below and in the [archive](docs/progress-archive.md) |
 
 ## Problems and solutions
 

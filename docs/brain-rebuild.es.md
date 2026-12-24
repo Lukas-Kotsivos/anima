@@ -19,11 +19,11 @@
 | Memoria y sueño | calcula |
 | Comprensión del lenguaje | calcula |
 | Visión, con control de la mirada | calcula |
-| Pensamiento (lóbulo frontal) | calcula en parte |
-| Oído | creado; por separado como [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
-| Habla | creado |
-| Comprender a los demás | creado |
-| Cerebelo, movimiento, cuerpo | creado |
+| Pensamiento (lóbulo frontal) | calcula |
+| Oído | calcula; [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) |
+| Habla | calcula |
+| Comprender a los demás | calcula |
+| Cerebelo, movimiento, cuerpo | calcula |
 
 **Leer a través de los ojos.** Para una persona, el texto escrito es algo que se ve, y para Anima también. El texto recorre toda la vía visual: las células sensibles a la luz de la retina, el nervio óptico, la puerta visual del tálamo, la corteza visual con sus capas para bordes, color y movimiento, la vía de la forma y, por último, el área del lóbulo temporal izquierdo que reconoce la forma de las palabras. Solo entonces una palabra llega al vocabulario. Una palabra entera no puede leerse de un vistazo, porque las letras se apiñan en el campo visual; Anima lee letra por letra con pequeños saltos de la mirada. Las ventanas que lee Anima proceden de [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), que introduce su luz en la retina como un implante de retina y su sonido en el oído interno. [Telepathy](https://github.com/Lukas-Kotsivos/telepathy), una vía directa del texto al vocabulario, está creada pero desactivada.
 

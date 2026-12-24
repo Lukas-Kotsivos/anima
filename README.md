@@ -16,12 +16,12 @@ The project is run by an independent researcher and is privately funded. There i
 
 Every part of the brain already has its place in Anima. The interactive map on the [website](https://lukas-kotsivos.github.io) shows all building blocks and connections and which of them already compute.
 
-*As of 20 December 2026. The map on the website always shows the current state.*
+*As of 24 December 2026. The map on the website always shows the current state.*
 
-- **574 building blocks**, 417 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 404.
-- **3,297 connections**, 2,047 of them already carry signals. 42 of these are provisional: wired differently from the brain today, to be replaced.
+- **612 building blocks**, 607 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 421.
+- **3,476 connections**, each checked individually on 24 December: disturb the signal and see whether the receiver changes. 2,317 were proven to have an effect that afternoon; around 200 previously unused ones have been put to use since.
 - **Real conduction times.** Wherever measurements from humans exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse. This now applies to more than 1,200 connections.
-- Everything else is **set up** as a framework: each block and connection has its place, but only returns a resting value so far.
+- Only 5 blocks are still just **set up** and return a resting value: Anima’s visible face and four technical parts.
 - **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and faces.
 - Based on more than 800 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
@@ -60,13 +60,14 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 
 ## Current results
 
-*As of 20 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
+*As of 24 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
 
-- **Understanding language and seeing are built.** Both sections now compute: the whole visual pathway from the retina to the recognition of objects, faces and bodies, the pathway for place and motion, gaze control with eye muscles and reflexes, and language understanding from word form to sentence structure and meaning. All 549 automated tests pass.
+- **The whole brain reads and replies.** On 24 December all blocks ran together for the first time. That evening Anima read 18 completely new messages without error; the reply came 3.1 seconds after sending on average. The language model still phrases the replies.
+- **All sections compute.** Besides seeing and understanding language, this now includes hearing, speaking, understanding others, the cerebellum, movement and the body. 1,013 of 1,015 automated tests pass; the remaining two concern recognizing a person again.
 - **Timings match human measurements.** A written word reaches the vocabulary after 185 ms (humans: 180 to 200 ms). A grammatical error shows up after about 600 ms and a surprising meaning after about 400 ms, as in recordings from the human brain. In a garden-path sentence Anima first takes the wrong reading and then corrects it. Comparing numbers shows the distance effect known from people, and the gap between two speakers is about 200 ms, as in human conversation.
 - **Gaze.** Eye jumps take 25 to 96 ms depending on their size. The delay before a jump is about 200 ms when a point is being fixated and about 100 ms when it is not, matching human data.
 - **Real conduction times and missing connections.** More than 1,200 connections now carry delays measured in humans. 18 strong connections from a fibre map of 1,065 people were missing from the network and have been added.
-- **Honest limits.** Every test passes on its own, but no building block has yet run for hours together with the whole brain. Camera and microphone are empty slots, so Anima sees and hears nothing of the world except the windows of Second Sight. Two values of the visual cortex have missed the plan slightly since the real delays were added. Still to be built: hearing, speaking, understanding others, the rest of thinking, the cerebellum, movement and the body.
+- **Honest limits.** Spoken sentences only come through in fragments, and Anima’s voice is still hard to understand. A brain second takes about two seconds of computing. Anima has one eye and no real camera or microphone connected yet, and the whole brain has not learned together. The [roadmap](docs/roadmap.md) shows what comes next.
 
 ## Components
 
@@ -78,10 +79,10 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 | Memory and sleep | hippocampus, entorhinal cortex, sense of place, consolidation during sleep | computing |
 | Understanding language | word forms, vocabulary, sentence structure, meaning, conversation | computing |
 | Seeing | retina, visual cortex, pathways for form and for place and motion, gaze | computing |
-| Thinking | frontal lobe: goals, planning, stopping, working memory | partly computing |
-| Hearing | set up in the brain network; available on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | set up |
-| Speaking, understanding others |  | set up |
-| Cerebellum, movement, body | the two cerebellar parts for gaze already compute | set up |
+| Thinking | frontal lobe: goals, planning, stopping, working memory | computing |
+| Hearing | from the outer ear to the auditory cortex and word recognition; also available on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | computing |
+| Speaking, understanding others | from planning to breath, larynx, tongue and lips; facial expressions, gestures and what others know | computing |
+| Cerebellum, movement, body | cerebellum with learning signals, spinal cord with stretch reflex and position sense | computing |
 | Language model | Qwen 4, local; only the language area on the left | in use |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | application windows in the visual field, sound at the inner ear | computing |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | written text directly into the vocabulary | set up, switched off |

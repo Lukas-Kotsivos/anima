@@ -4,17 +4,17 @@
 
 Diese Seite zeigt, woran gerade gearbeitet wird, auf welche Probleme die Entwicklung gestoßen ist und wie sie gelöst wurden. Einträge sind datiert und, wo möglich, mit Messwerten belegt. Status: *gelöst*, *in Arbeit*, *offen*.
 
-Stand: 20. Dezember 2026
+Stand: 24. Dezember 2026
 
 ## Gerade in Arbeit
 
 | Thema | Stand |
 | --- | --- |
-| Neuaufbau als Modell des ganzen Gehirns ([Beschreibung](docs/brain-rebuild.de.md)) | 417 von 574 Bausteinen rechnen; rechnende Abschnitte: Wachsein, Körper und Botenstoffe, Gefühl, Auswahl, Gedächtnis und Schlaf, Sprache verstehen, Sehen; alle 549 automatischen Prüfungen grün |
-| Nächste Abschnitte | Hören, Sprechen, Andere verstehen, Rest vom Denken, Kleinhirn, Bewegung und Körper |
+| Neuaufbau als Modell des ganzen Gehirns ([Beschreibung](docs/brain-rebuild.de.md)) | 607 von 612 Bausteinen rechnen, aus allen Abschnitten des Gehirns; das ganze Gehirn liest und antwortet; 1.013 von 1.015 automatischen Prüfungen bestanden |
+| Nächste Schritte | Gesprochenes verstehen, eigene Stimme, eigenes Sprachzentrum, schnelleres Sehen; siehe [Fahrplan](docs/roadmap.de.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | rechnet: Fenster im Sehfeld, Ton am Innenohr |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | angelegt, abgeschaltet |
-| Bisheriges System und erstes Testfeld | laufen unverändert weiter; frühere Einträge unten und im [Archiv](docs/progress-archive.de.md) |
+| Bisheriges System und erstes Testfeld | frühere Einträge unten und im [Archiv](docs/progress-archive.de.md) |
 
 ## Probleme und Lösungen
 

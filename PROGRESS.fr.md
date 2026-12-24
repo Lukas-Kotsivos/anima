@@ -4,17 +4,17 @@
 
 Cette page indique ce qui est en cours, quels problèmes sont apparus pendant le développement et comment ils ont été résolus. Les entrées sont datées et, si possible, appuyées par des mesures. Statuts : *résolu*, *en cours*, *ouvert*.
 
-Dernière mise à jour : 20 décembre 2026
+Dernière mise à jour : 24 décembre 2026
 
 ## En cours
 
 | Sujet | État |
 | --- | --- |
-| Reconstruction comme modèle du cerveau entier ([description](docs/brain-rebuild.fr.md)) | 417 composants sur 574 calculent ; sections qui calculent : éveil, corps et neuromodulateurs, émotion, sélection, mémoire et sommeil, compréhension du langage, vision ; les 549 tests automatiques réussissent |
-| Prochaines sections | audition, parole, compréhension des autres, reste de la pensée, cervelet, mouvement et corps |
+| Reconstruction comme modèle du cerveau entier ([description](docs/brain-rebuild.fr.md)) | 607 composants sur 612 calculent, dans toutes les sections du cerveau ; le cerveau entier lit et répond ; 1 013 tests automatiques sur 1 015 réussissent |
+| Prochaines étapes | comprendre la parole, une voix propre, le centre du langage propre, une vision plus rapide ; voir la [feuille de route](docs/roadmap.fr.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | calcule : fenêtres dans le champ visuel, son à l'oreille interne |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | mis en place, désactivé |
-| Système précédent et premier banc d'essai | continuent sans changement ; entrées antérieures ci-dessous et dans les [archives](docs/progress-archive.fr.md) |
+| Système précédent et premier banc d'essai | entrées antérieures ci-dessous et dans les [archives](docs/progress-archive.fr.md) |
 
 ## Problèmes et solutions
 
