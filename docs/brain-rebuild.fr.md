@@ -29,7 +29,7 @@
 
 **Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse, issus d'enregistrements par stimulation chez des patients. Plus de 1 200 connexions portent désormais de tels délais. Une carte des fibres de 1 065 personnes a en outre révélé 18 connexions fortes qui manquaient dans le réseau ; elles ont été ajoutées.
 
-**Tests.** 549 tests automatiques vérifient les composants construits jusqu'ici ; tous réussissent. Chaque test réussit isolément, mais aucun composant n'a encore fonctionné pendant des heures avec le cerveau entier.
+**Tests.** 826 tests automatiques vérifient les composants construits jusqu'ici ; le 24 décembre 2026, tous ont réussi. Chaque test réussit isolément, mais aucun composant n'a encore fonctionné pendant des heures avec le cerveau entier.
 
 ## Premier banc d'essai (14 au 16 décembre 2026)
 

@@ -29,7 +29,7 @@
 
 **Real conduction times.** Wherever human measurements exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse, taken from stimulation recordings in patients. More than 1,200 connections now carry such delays. A fibre map of 1,065 people also showed 18 strong connections that were missing from the network; they have been added.
 
-**Tests.** 549 automated tests check the blocks built so far; all of them pass. Every test passes on its own, but no block has yet run for hours together with the whole brain.
+**Tests.** 826 automated tests check the blocks built so far; on December 24, 2026, all of them passed. Every test passes on its own, but no block has yet run for hours together with the whole brain.
 
 ## First test bed (14 to 16 December 2026)
 

@@ -29,7 +29,7 @@
 
 **Tiempos de conducción reales.** Donde existen mediciones en humanos, una conexión lleva el retraso medido allí: el tiempo de recorrido a lo largo de la fibra más el tiempo de conmutación en la sinapsis, a partir de registros de estimulación en pacientes. Más de 1.200 conexiones llevan ya estos retrasos. Un mapa de fibras de 1.065 personas mostró además 18 conexiones fuertes que faltaban en la red; se han añadido.
 
-**Pruebas.** 549 pruebas automáticas comprueban los componentes construidos hasta ahora; todas se superan. Cada prueba se supera por sí sola, pero ningún componente ha funcionado todavía durante horas junto con todo el cerebro.
+**Pruebas.** 826 pruebas automáticas comprueban los componentes construidos hasta ahora; el 24 de diciembre de 2026 se superaron todas. Cada prueba se supera por sí sola, pero ningún componente ha funcionado todavía durante horas junto con todo el cerebro.
 
 ## Primer banco de pruebas (14 a 16 de diciembre de 2026)
 

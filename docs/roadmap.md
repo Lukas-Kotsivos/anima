@@ -6,11 +6,11 @@
 
 Anima is being rebuilt as a computational model of the whole brain (see [Rebuild modelled on the brain](brain-rebuild.md)). The stages in order:
 
-1. **Framework.** 607 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
-2. **Zone by zone.** 593 blocks already compute, 14 are still set up. Most of these wait for the new AI computer. *In progress.*
+1. **Framework.** 610 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
+2. **Zone by zone.** 596 blocks already compute, 14 are still set up. *In progress.*
 3. **Thinking.** Sequences in memory, ripples during sleep, an inner voice and noticing when the mind wanders. Some values are still set rather than measured. *Computing.*
-4. **Connecting.** 2,912 of 3,453 connections already carry signals. Using the rest as in the brain and replacing the 41 provisional ones. *Next.*
-5. **Whole-system test.** All blocks compute at the same time for the first time. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. *Still to come.*
+4. **Connecting.** 2,944 of 3,488 connections already carry signals. Using the rest as in the brain and replacing the 41 provisional ones. *Next.*
+5. **Whole-system test.** On December 24, 2026, all blocks ran together for the first time. The test continues. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. *Started.*
 6. **Training.** Only once all parts stand and have been tested together does the whole brain learn as one. *Still to come.*
 7. **Camera.** The visual pathway already computes. A real camera as the eye comes later, then depth vision. *Still to come.*
 
