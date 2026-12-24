@@ -171,11 +171,13 @@ Zweimal sprang der Blick trotzdem: nach 1,25 Sekunden ein Stück nach oben und n
 
 ### Der Verleser
 
-Das letzte Wort „dir“ las Anima zuerst als „die“ und berichtigte sich 0,4 Sekunden später. Der Blick hatte 1,25 Sekunden lang auf derselben Stelle geruht.
+Das letzte Wort „dir“ las Anima zuerst als „die“ und berichtigte sich 0,4 Sekunden später. Der Blick hatte 1,25 Sekunden lang auf derselben Stelle geruht. Dabei verschwammen die Buchstaben in der Sehrinde immer mehr.
 
-Nach etwa einer Sekunde passte das r fast genauso gut zu einem p oder f. Beim nächsten Blick las Anima richtig „dir“.
+Nach etwa einer Sekunde passte das r fast genauso gut zu einem p oder f. „dip“ kennt Anima nicht, „die“ ist dagegen eines der häufigsten Wörter. Also gewann „die“. Der nächste Blick brachte ein frisches Bild, und Anima las richtig „dir“.
 
-Die Ursache wird noch untersucht.
+Die wahrscheinliche Ursache ist ein Baufehler in der Netzhaut. Die Dämmerungszellen meldeten Streulicht neben der hellen Schrift, und die Zellen, die das Umfeld vergleichen, schaukelten sich dabei auf. So wuchs um die Buchstaben ein heller Rand. Das wurde an einem kleineren Ausschnitt des Auges gemessen und dort behoben.
+
+In der Gegenprobe mit dem feinsten Auge, mit gleichem Text und Ablauf, las Anima danach alle fünf Wörter beim ersten Mal richtig, „dir“ nach 1,24 Sekunden. Da auch die Buchstaben neu gelernt wurden, ist der Anteil der Netzhaut daran nicht einzeln belegt.
 
 ![Das letzte Wort im Wortfeld zu drei Zeitpunkten: erst dir, dann die, nach neuem Blick wieder dir](../bilder/reading/de/9-verleser.webp)
 
@@ -241,7 +243,7 @@ Bis zum fehlerfreien Lesen brauchte es mehrere Anläufe. Jeder Fehler zeigte, wa
 | ein erfundenes Wort „kinn“ | verzerrter Rand nach einem Blicksprung | vor schon Gelesenem wird nichts nachgetragen |
 | „seh“ und „sah“ statt „sehr“ | ähnliche Wörter liegen dicht beieinander | solche Wörter werden länger angesehen |
 | unnötige Rückfrage zum Himmel | ein Rest der eigenen Stimme löschte das Gelesene | beim Lesen zählt nur der gelesene Satz |
-| „die“ statt „dir“ | wird noch untersucht | berichtigt sich selbst, kommt aber noch vor |
+| „die“ statt „dir“ | wahrscheinlich ein Baufehler der Netzhaut, durch den ein heller Rand um die Buchstaben wuchs | Netzhaut korrigiert, Buchstaben neu gelernt, in der Gegenprobe richtig gelesen |
 | „der“ ausgelassen | noch nicht untersucht | offen |
 
 ## Was mitgegeben ist und was noch nicht klappt
@@ -261,14 +263,14 @@ Das Lesen selbst geschieht im Gehirn, aber nicht alles daran hat Anima selbst er
 - Lange Wörter am Rand gehen manchmal verloren. Bei „mir ist langweilig“ wurden in der Probe nur 67 Prozent der Wörter richtig gelesen.
 - „Wie geht es“ versteht Anima als Frage, denkt bei „geht“ aber auch an Fortbewegung.
 - Das Fragezeichen wird gesehen, aber noch nicht verlässlich als Frage weitergegeben.
-- Die gesprochene Antwort ist meist kaum zu verstehen. Von sechs Sätzen war einer gut verständlich.
+- Die gesprochene Antwort ist meist kaum zu verstehen. Von sechs geprüften Sätzen war einer gut verständlich, die anderen fünf kaum oder gar nicht.
 
 ## Was gemessen und was gezeichnet ist
 
 Alle Zeiten, Wörter, Blickorte und Antworten sind Aufzeichnungen aus dem ganzen Gehirn auf der Workstation vom 24. Dezember.
 
 - **Gemessen:** die Bilder von Auge, Netzhaut, Seh-Tor, Sehrinde, Konturfeld und Blicksteuerung. Sie zeigen, wie stark die Zellen an jeder Stelle antworteten. Die Farbe ist nachträglich gewählt und die Bilder sind leicht geglättet. Jedes Bild ist nach dem Ort im Blickfeld angeordnet. In einem echten Gehirn wäre das Muster verzerrt, und auf der Netzhaut stünde es auf dem Kopf.
-- **Nachgerechnet:** die Bilder vom Wort „hallo“ im Formfeld, vom Balkenwulst, vom Wortfeld und vom Verleser. Dafür lief die Aufzeichnung der Sehrinde noch einmal durch dieselben Hirnteile. Gelesene Wörter und Reihenfolge stimmen mit dem echten Durchgang überein.
+- **Nachgerechnet:** die Bilder vom Wort „hallo“ im Formfeld, vom Balkenwulst, vom Wortfeld und vom Verleser. Dafür lief die Aufzeichnung der Sehrinde noch einmal durch dieselben Hirnteile. Gelesene Wörter und Reihenfolge stimmen mit dem echten Durchgang überein. Das Bild mit den ähnlichsten Zeichen enthält Werte von zwei Zeitpunkten, 0,25 und 0,30 Sekunden.
 - **Gezeichnet:** die Kästen und Linien der beiden Wege sowie der Kreis um die Blickmitte. Ihre Zeiten und Orte sind gemessen.
 - **Zwei Läufe:** Beide Male war die Testnachricht „hallo wie geht es dir?“. Der Weg von „hallo“, die Blicke und der Verleser stammen von 9:15 Uhr mit dem feinsten Auge. Die Stationen 9 bis 16 und der Weg bis zur Antwort stammen von 9:25 Uhr mit einem kleineren Blickfeld, aber gleicher Schärfe.
 - **Verbindungen:** Die Aufzeichnung zeigt an jedem Schritt vom Auge bis zur Antwort ein Signal. Durchtrennt und so gegengeprüft ist auf diesem Weg bisher nur der Balkenwulst.

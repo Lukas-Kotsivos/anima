@@ -171,11 +171,13 @@ The gaze still jumped twice: after 1.25 seconds a little upward, and after 1.86 
 
 ### The misreading
 
-Anima first read the last word “dir” (you) as “die” (the); the correction followed 0.4 seconds later. The gaze had rested on the same spot for 1.25 seconds.
+Anima first read the last word “dir” (you) as “die” (the); the correction followed 0.4 seconds later. The gaze had rested on the same spot for 1.25 seconds. During that time the letters blurred more and more in the visual cortex.
 
-After about one second the r fit a p or an f almost as well. At the next glance, Anima correctly read “dir”.
+After about one second the r fit a p or an f almost as well. Anima does not know “dip”, while “die” is one of the most frequent German words. So “die” won. The next glance brought a fresh image, and Anima correctly read “dir”.
 
-The cause is still being investigated.
+The probable cause is a construction error in the simulated retina. The rods reported stray light next to the bright letters, and the horizontal cells, which compare the surroundings, amplified each other in the process. A bright fringe grew around the letters. This was measured in a smaller section of the eye and fixed there.
+
+In the cross-check with the finest eye, with the same text and procedure, Anima then read all five words correctly the first time, “dir” after 1.24 seconds. Because the letters were also learned anew, the share of the retina in this has not been shown separately.
 
 ![The last word in the word form area at three moments: first dir, then die, after a new glance dir again](../bilder/reading/en/9-verleser.webp)
 
@@ -241,7 +243,7 @@ Several attempts were needed before a sentence was read without errors. Each err
 | an invented word, “kinn” (chin) | distorted edge after a gaze jump | nothing is added before text already read |
 | “seh” and “sah” (saw) instead of “sehr” (very) | similar words lie close together | such words are looked at longer |
 | unnecessary question back about the sky | a remnant of Anima’s own voice erased what had been read | while reading, only the sentence read counts |
-| “die” (the) instead of “dir” (you) | still being investigated | corrects itself, but still occurs |
+| “die” (the) instead of “dir” (you) | probably a construction error in the retina that let a bright fringe grow around the letters | retina corrected, letters learned anew, read correctly in the cross-check |
 | “der” (the) skipped | not yet investigated | open |
 
 ## What was given and what does not work yet
@@ -261,14 +263,14 @@ The reading itself happens in the simulated brain, but not everything involved w
 - Long words at the edge are sometimes lost. For “mir ist langweilig” (I am bored), only 67 percent of the words were read correctly in the trial.
 - Anima understands “Wie geht es” (how are you) as a question, but at “geht” also thinks of locomotion.
 - The question mark is seen, but not yet passed on reliably as a question.
-- The spoken reply can hardly be understood in most cases. Of six sentences, one was clearly intelligible.
+- The spoken reply can hardly be understood in most cases. Of six sentences checked, one was clearly intelligible, the other five hardly or not at all.
 
 ## What was measured and what was drawn
 
 All times, words, gaze positions and replies are recordings of the complete simulated brain from December 24, 2026.
 
 - **Measured:** the images of the eye, retina, thalamus, visual cortex, contour area and gaze control. They show how strongly the cells responded at each position. The color was chosen afterwards and the images are slightly smoothed. Every image is arranged by position in the visual field. In a real brain the pattern would be distorted, and on the retina it would be upside down.
-- **Recomputed:** the images of the word “hallo” in the shape area, of the splenium, of the word form area and of the misreading. For these, the recording of the visual cortex was run through the same brain areas once more. The words read and their order match the actual run.
+- **Recomputed:** the images of the word “hallo” in the shape area, of the splenium, of the word form area and of the misreading. For these, the recording of the visual cortex was run through the same brain areas once more. The words read and their order match the actual run. The picture of the most similar characters contains values from two moments, 0.25 and 0.30 seconds.
 - **Drawn:** the boxes and lines of the two paths and the circle around the gaze position. Their times and positions are measured.
 - **Two runs:** Both times the test message was “hallo wie geht es dir?”. The path of “hallo”, the gaze and the misreading come from 9:15 a.m. with the finest eye. Stations 9 to 16 and the path to the reply come from 9:25 a.m. with a smaller field of view but the same sharpness.
 - **Connections:** The recording shows a signal at every step from the eye to the reply. So far, a cut has been tested on this path only for the splenium.
