@@ -28,7 +28,7 @@ Each brain area takes only a small step and passes its result on. For every area
 - **In:** Light. The test message is white on black, in a window in front of the inner eye.
 - **What happens:** Three types of cones respond to red, green and blue. They adapt to brightness, much like a camera adjusts its exposure.
 - **Out:** One value per color for every point. White text excites all three types almost equally.
-- **In humans:** The same principle, with about six million cones. A human sees sharply only in the center, Anima everywhere.
+- **In humans:** The same principle, with 4.6 million cones per eye on average. A human sees sharply only in the center, Anima everywhere.
 
 ![The test message in front of the eye and the response of the red, green and blue cones](../bilder/reading/en/1-auge.webp)
 
@@ -43,8 +43,8 @@ Each brain area takes only a small step and passes its result on. For every area
 
 ### 3. Visual thalamus: divide and let through
 
-- **In:** The outlines from both eyes.
-- **What happens:** The image is divided. The right hemisphere gets the left side, the left hemisphere the right side. The thalamus also controls how much gets through: wakefulness and attention open it, unchanging input is damped.
+- **In:** The outlines from the eye. Anima has only one eye so far, a human has two.
+- **What happens:** The image is divided on the way here, at the optic chiasm. The right hemisphere gets the left side, the left hemisphere the right side. The thalamus also controls how much gets through: wakefulness and attention open it, unchanging input is damped.
 - **Out:** “hallo” and “geht” go to the right hemisphere, “dir?” goes to the left. In the middle both sides overlap a little.
 - **In humans:** This place is the lateral geniculate nucleus.
 
@@ -54,7 +54,7 @@ Each brain area takes only a small step and passes its result on. For every area
 
 - **In:** The divided outlines.
 - **What happens:** Every cell has a favorite orientation. Some respond only to vertical strokes, others only to horizontal or diagonal ones. There are eight orientations, each for fine and coarse strokes. Neighboring cells damp each other, so that the best stroke wins.
-- **Out:** A map of strokes, from 0.06 seconds. There, the letter “l” consists almost only of “vertical”.
+- **Out:** A map of strokes, from 0.06 seconds. There, the stem of the letter “l” consists mostly of “vertical”.
 - **In humans:** Hubel and Wiesel found exactly such cells, first in cats and monkeys. This earned them the Nobel Prize in 1981.
 
 ![The word hallo in the visual cortex, separated into vertical, horizontal and diagonal strokes](../bilder/reading/en/4-sehrinde.webp)
@@ -72,7 +72,7 @@ Each brain area takes only a small step and passes its result on. For every area
 
 - **In:** Contours and, especially important for reading, the fine strokes directly from the visual cortex.
 - **What happens:** The area looks at how strokes meet. This is how it tells a straight piece from a curve, a corner or a crossing.
-- **Out:** Letter parts, from 0.07 seconds. The “l” is mostly straight, the “o” consists almost only of curves and corners.
+- **Out:** Letter parts, from 0.07 seconds. The “l” is mostly straight, the “o” consists mostly of curves and corners.
 - **In humans:** Here, too, cells respond to curvature and corners, no longer only to single strokes.
 
 ![The word hallo in the shape area: straight strokes blue, curves and corners orange](../bilder/reading/en/6-formfeld.webp)
@@ -109,14 +109,14 @@ As soon as the word form area reports a word, it goes to several areas at once. 
 - **In:** Each word read, 0.03 seconds after the word form area.
 - **What happens:** The area collects the words into a sentence and looks for the intention behind it. Question words such as “wie” (how) or “warum” (why) are strong cues.
 - **Out:** After “hallo” still “unclear”, after “hallo wie” already “question”. This stayed the same until the end of the sentence.
-- **In humans:** This region lies at the back of the left temporal lobe and is known as Wernicke’s area. Humans learn such cues; Anima was given the word lists for them.
+- **In humans:** This region is known as Wernicke’s area and, by most descriptions, lies at the back of the left temporal lobe. Researchers disagree about its exact borders. Humans learn such cues; Anima was given the word lists for them.
 
 ### 10. Angular gyrus: print gets a sound
 
 - **In:** The same word, 0.05 seconds after the word form area.
 - **What happens:** Two routes run side by side. Known words have a stored pronunciation, unknown words follow rules about how letters sound.
 - **Out:** Sounds. “hallo” becomes h, a, l, o, with only one l, because only one is heard.
-- **In humans:** People, too, often hear an inner voice when reading silently.
+- **In humans:** People, too, often hear an inner voice when reading silently. The assignment is simplified: today, turning print into sounds is attributed more to the inferior parietal lobe, and the angular gyrus more to meaning.
 
 ### 11. Word memory: looking the word up
 
@@ -146,7 +146,7 @@ Anima reads word by word, line by line, from left to right. The letters of a wor
 
 | Word | Meaning | Recognized after | What stands out |
 | --- | --- | --- | --- |
-| hallo | hello | 0.32 seconds | all five letters certain |
+| hallo | hello | 0.32 seconds | o and c almost level, the word form decided |
 | wie | how | 0.55 seconds | from here on it is clear: a question |
 | geht | goes | 0.78 seconds | wakes the concept “gehen” (to go) |
 | es | it | 1.01 seconds |  |
@@ -159,7 +159,7 @@ Between two words there are usually 0.23 seconds. This pace is fixed, modeled on
 
 For the first four words Anima needed only a single glance. A human’s eyes jump onward while reading, because only the center is sharp. Anima’s eye is equally sharp everywhere, so here it is mainly attention that moves.
 
-The gaze still jumped twice: after 1.25 seconds a little upward, and after 1.86 seconds to the right, to the end of the sentence.
+The gaze still jumped twice: after 1.25 seconds a little upward, and after 1.86 seconds to the right, to the upper edge of “dir”.
 
 ![Three gaze positions on the test message: center, slightly higher, then right](../bilder/reading/en/blicke.webp)
 
@@ -209,7 +209,7 @@ This picture comes from the second run at 9:25 a.m. with the same test message. 
 - **What happens:** Two places receive the same package. A language model writes a draft. Beside it, Anima’s own brain area, which is still learning, tries as well.
 - **Selection:** A checkpoint compares both after 3.24 seconds. Anima’s own area had no sentence yet, so the language model won.
 - **Out:** Anima’s reply, after 3.30 seconds.
-- **In humans:** Sentences form mainly in the lower left frontal lobe, in Broca’s area.
+- **In humans:** Sentences form in a network of frontal and temporal areas that includes Broca’s area.
 
 ### Two more test messages
 
@@ -267,7 +267,7 @@ The reading itself happens in the simulated brain, but not everything involved w
 
 All times, words, gaze positions and replies are recordings of the complete simulated brain from December 24, 2026.
 
-- **Measured:** the images of the eye, retina, thalamus, visual cortex, contour area and gaze control. They show how strongly the cells responded at each position. The color was chosen afterwards and the images are slightly smoothed.
+- **Measured:** the images of the eye, retina, thalamus, visual cortex, contour area and gaze control. They show how strongly the cells responded at each position. The color was chosen afterwards and the images are slightly smoothed. Every image is arranged by position in the visual field. In a real brain the pattern would be distorted, and on the retina it would be upside down.
 - **Recomputed:** the images of the word “hallo” in the shape area, of the splenium, of the word form area and of the misreading. For these, the recording of the visual cortex was run through the same brain areas once more. The words read and their order match the actual run.
 - **Drawn:** the boxes and lines of the two paths and the circle around the gaze position. Their times and positions are measured.
 - **Two runs:** Both times the test message was “hallo wie geht es dir?”. The path of “hallo”, the gaze and the misreading come from 9:15 a.m. with the finest eye. Stations 9 to 16 and the path to the reply come from 9:25 a.m. with a smaller field of view but the same sharpness.

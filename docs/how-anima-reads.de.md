@@ -28,7 +28,7 @@ Jedes Hirnareal macht nur einen kleinen Schritt und gibt das Ergebnis weiter. Hi
 - **Hinein:** Licht. Die Testnachricht steht weiß auf schwarz in einem Fenster vor dem inneren Auge.
 - **Was geschieht:** Drei Sorten Zapfen antworten auf Rot, Grün und Blau. Sie stellen sich auf die Helligkeit ein, ähnlich wie eine Kamera die Belichtung regelt.
 - **Hinaus:** Für jeden Punkt ein Wert je Farbe. Weiße Schrift reizt alle drei Sorten fast gleich stark.
-- **Beim Menschen:** Genauso, mit rund sechs Millionen Zapfen. Scharf sieht ein Mensch aber nur in der Mitte, Anima überall.
+- **Beim Menschen:** Genauso, mit im Schnitt 4,6 Millionen Zapfen je Auge. Scharf sieht ein Mensch aber nur in der Mitte, Anima überall.
 
 ![Die Testnachricht vor dem Auge und die Antwort der Zapfen für Rot, Grün und Blau](../bilder/reading/de/1-auge.webp)
 
@@ -43,8 +43,8 @@ Jedes Hirnareal macht nur einen kleinen Schritt und gibt das Ergebnis weiter. Hi
 
 ### 3. Seh-Tor im Zwischenhirn: aufteilen und durchlassen
 
-- **Hinein:** Die Umrisse aus beiden Augen.
-- **Was geschieht:** Das Bild wird geteilt. Die rechte Hirnhälfte bekommt die linke Seite, die linke Hirnhälfte die rechte Seite. Das Tor regelt außerdem, wie viel durchkommt: Wachheit und Aufmerksamkeit öffnen es, Unverändertes wird gedämpft.
+- **Hinein:** Die Umrisse aus dem Auge. Anima hat bisher nur ein Auge, ein Mensch zwei.
+- **Was geschieht:** Schon auf dem Weg hierher, an der Sehnervkreuzung, wird das Bild geteilt. Die rechte Hirnhälfte bekommt die linke Seite, die linke Hirnhälfte die rechte Seite. Das Tor regelt außerdem, wie viel durchkommt: Wachheit und Aufmerksamkeit öffnen es, Unverändertes wird gedämpft.
 - **Hinaus:** „hallo“ und „geht“ gehen nach rechts, „dir?“ geht nach links. In der Mitte überlappen sich beide Seiten ein wenig.
 - **Beim Menschen:** Diese Stelle liegt im Thalamus und heißt seitlicher Kniehöcker.
 
@@ -54,7 +54,7 @@ Jedes Hirnareal macht nur einen kleinen Schritt und gibt das Ergebnis weiter. Hi
 
 - **Hinein:** Die geteilten Umrisse.
 - **Was geschieht:** Hier hat jede Zelle eine Lieblingsrichtung. Manche antworten nur auf senkrechte Striche, andere nur auf waagerechte oder schräge. Acht Richtungen gibt es, jeweils für feine und grobe Striche. Nachbarzellen dämpfen sich, damit der beste Strich gewinnt.
-- **Hinaus:** Eine Strichkarte, ab 0,06 Sekunden. Das „l“ besteht dort fast nur aus „senkrecht“.
+- **Hinaus:** Eine Strichkarte, ab 0,06 Sekunden. Der Stamm des „l“ besteht dort überwiegend aus „senkrecht“.
 - **Beim Menschen:** Genau solche Zellen fanden Hubel und Wiesel, zuerst bei Katzen und Affen. Dafür gab es 1981 den Nobelpreis.
 
 ![Das Wort hallo in der Sehrinde, getrennt nach senkrechten, waagerechten und schrägen Strichen](../bilder/reading/de/4-sehrinde.webp)
@@ -72,7 +72,7 @@ Jedes Hirnareal macht nur einen kleinen Schritt und gibt das Ergebnis weiter. Hi
 
 - **Hinein:** Konturen und, fürs Lesen besonders wichtig, die feinen Striche direkt aus der Sehrinde.
 - **Was geschieht:** Das Areal achtet darauf, wie Striche zusammentreffen. So unterscheidet es ein gerades Stück von einem Bogen, einer Ecke oder einer Kreuzung.
-- **Hinaus:** Buchstabenteile, ab 0,07 Sekunden. Das „l“ ist überwiegend gerade, das „o“ besteht fast nur aus Bögen und Ecken.
+- **Hinaus:** Buchstabenteile, ab 0,07 Sekunden. Das „l“ ist überwiegend gerade, das „o“ besteht überwiegend aus Bögen und Ecken.
 - **Beim Menschen:** Auch hier antworten Zellen auf Krümmungen und Ecken, nicht mehr nur auf einzelne Striche.
 
 ![Das Wort hallo im Formfeld: gerade Striche blau, Bögen und Ecken orange](../bilder/reading/de/6-formfeld.webp)
@@ -109,14 +109,14 @@ Sobald das Wortfeld ein Wort meldet, geht es an mehrere Areale zugleich. Währen
 - **Hinein:** Jedes gelesene Wort, 0,03 Sekunden nach dem Wortfeld.
 - **Was geschieht:** Das Areal sammelt die Wörter zu einem Satz und sucht nach der Absicht dahinter. Fragewörter wie „wie“ oder „warum“ sind starke Hinweise.
 - **Hinaus:** Nach „hallo“ noch „unklar“, nach „hallo wie“ schon „Frage“. Dabei blieb es bis zum Satzende.
-- **Beim Menschen:** Dieses Gebiet liegt links hinten im Schläfenlappen und heißt Wernicke-Areal. Menschen lernen solche Hinweise, Anima hat die Wortlisten dafür mitbekommen.
+- **Beim Menschen:** Dieses Gebiet heißt Wernicke-Areal und liegt nach den meisten Beschreibungen hinten im linken Schläfenlappen. Über die genauen Grenzen ist sich die Forschung uneins. Menschen lernen solche Hinweise, Anima hat die Wortlisten dafür mitbekommen.
 
 ### 10. Winkelwindung: Schrift bekommt einen Klang
 
 - **Hinein:** Dasselbe Wort, 0,05 Sekunden nach dem Wortfeld.
 - **Was geschieht:** Zwei Wege laufen nebeneinander. Für bekannte Wörter gibt es eine gemerkte Aussprache, für unbekannte Regeln, welcher Buchstabe wie klingt.
 - **Hinaus:** Laute. Aus „hallo“ wird h, a, l, o, mit nur einem l, weil man auch nur eines hört.
-- **Beim Menschen:** Auch Menschen hören beim stillen Lesen oft eine innere Stimme.
+- **Beim Menschen:** Auch Menschen hören beim stillen Lesen oft eine innere Stimme. Die Zuordnung ist vereinfacht: Für das Umsetzen von Schrift in Laute gilt heute eher der untere Scheitellappen, die Winkelwindung eher für Bedeutung.
 
 ### 11. Sprachgedächtnis: das Wort nachschlagen
 
@@ -146,7 +146,7 @@ Anima liest Wort für Wort, Zeile für Zeile, von links nach rechts. Die Buchsta
 
 | Wort | Erkannt nach | Was auffällt |
 | --- | --- | --- |
-| hallo | 0,32 Sekunden | alle fünf Buchstaben sicher |
+| hallo | 0,32 Sekunden | o und c fast gleichauf, das Wortbild entschied |
 | wie | 0,55 Sekunden | ab hier ist klar: eine Frage |
 | geht | 0,78 Sekunden | weckt den Begriff „gehen“ |
 | es | 1,01 Sekunden |  |
@@ -159,7 +159,7 @@ Zwischen zwei Wörtern liegen meist 0,23 Sekunden. Dieses Tempo ist fest eingest
 
 Für die ersten vier Wörter brauchte Anima nur einen einzigen Blick. Ein Mensch springt beim Lesen mit den Augen weiter, weil er nur in der Mitte scharf sieht. Animas Auge ist überall gleich scharf, deshalb wandert hier vor allem die Aufmerksamkeit.
 
-Zweimal sprang der Blick trotzdem: nach 1,25 Sekunden ein Stück nach oben und nach 1,86 Sekunden nach rechts zum Satzende.
+Zweimal sprang der Blick trotzdem: nach 1,25 Sekunden ein Stück nach oben und nach 1,86 Sekunden nach rechts zum oberen Rand von „dir“.
 
 ![Drei Blickorte auf der Testnachricht: Mitte, etwas höher, dann rechts](../bilder/reading/de/blicke.webp)
 
@@ -209,7 +209,7 @@ Dieses Bild stammt aus einem eigenen Durchgang um 9:25 Uhr mit derselben Testnac
 - **Was geschieht:** Zwei Stellen bekommen dasselbe Paket. Das Sprachmodell schreibt einen Entwurf. Daneben versucht es der eigene Hirnteil, der noch lernt.
 - **Auswahl:** Eine Prüfstelle vergleicht beides nach 3,24 Sekunden. Der eigene Teil hatte noch keinen Satz, also gewann das Sprachmodell.
 - **Hinaus:** Animas Antwort, nach 3,30 Sekunden.
-- **Beim Menschen:** Sätze entstehen vor allem links unten im Stirnhirn, im Broca-Areal.
+- **Beim Menschen:** Sätze entstehen in einem Netz aus Stirn- und Schläfenlappen, zu dem das Broca-Areal gehört.
 
 ### Zwei weitere Testnachrichten
 
@@ -267,7 +267,7 @@ Das Lesen selbst geschieht im Gehirn, aber nicht alles daran hat Anima selbst er
 
 Alle Zeiten, Wörter, Blickorte und Antworten sind Aufzeichnungen aus dem ganzen Gehirn auf der Workstation vom 24. Dezember.
 
-- **Gemessen:** die Bilder von Auge, Netzhaut, Seh-Tor, Sehrinde, Konturfeld und Blicksteuerung. Sie zeigen, wie stark die Zellen an jeder Stelle antworteten. Die Farbe ist nachträglich gewählt und die Bilder sind leicht geglättet.
+- **Gemessen:** die Bilder von Auge, Netzhaut, Seh-Tor, Sehrinde, Konturfeld und Blicksteuerung. Sie zeigen, wie stark die Zellen an jeder Stelle antworteten. Die Farbe ist nachträglich gewählt und die Bilder sind leicht geglättet. Jedes Bild ist nach dem Ort im Blickfeld angeordnet. In einem echten Gehirn wäre das Muster verzerrt, und auf der Netzhaut stünde es auf dem Kopf.
 - **Nachgerechnet:** die Bilder vom Wort „hallo“ im Formfeld, vom Balkenwulst, vom Wortfeld und vom Verleser. Dafür lief die Aufzeichnung der Sehrinde noch einmal durch dieselben Hirnteile. Gelesene Wörter und Reihenfolge stimmen mit dem echten Durchgang überein.
 - **Gezeichnet:** die Kästen und Linien der beiden Wege sowie der Kreis um die Blickmitte. Ihre Zeiten und Orte sind gemessen.
 - **Zwei Läufe:** Beide Male war die Testnachricht „hallo wie geht es dir?“. Der Weg von „hallo“, die Blicke und der Verleser stammen von 9:15 Uhr mit dem feinsten Auge. Die Stationen 9 bis 16 und der Weg bis zur Antwort stammen von 9:25 Uhr mit einem kleineren Blickfeld, aber gleicher Schärfe.
