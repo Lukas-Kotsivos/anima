@@ -53,7 +53,7 @@ Im Einsatz kommen alle Antworten vom Sprachmodell. Im ersten Test im ganzen Gehi
 
 Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann Sätze. Jede Stufe liefert, was die nächste braucht.
 
-1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen und 116 echten Vorlesern, zusammen rund zehn Stunden. Bei fremden Menschen stimmen bisher 59 von 100 Lautmomenten.
+1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen und 118 echten Vorlesern, zusammen rund 23 Stunden. Bei einer fremden künstlichen Stimme stimmen bisher rund 44 von 100 Lautmomenten.
    - Warum: Babys stellen sich zwischen sechs und zwölf Monaten auf die Laute ihrer Sprache ein. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Nächster Test: Fremde Stimmen, die beim Üben nicht dabei waren, mit ungeübten Sätzen. Ziel: Auf ein gesprochenes „Wie geht es dir?“ beginnt die Antwort nach ein bis zwei Sekunden.
 2. **Eigene Stimme** (*als Nächstes*). Anima brabbelt, hört sich dabei selbst und nähert sich einer Vorbildstimme an.

@@ -53,7 +53,7 @@ En la versión en uso, todas las respuestas vienen del modelo de lenguaje. En su
 
 El orden sigue al niño: primero oír, luego balbucear, luego palabras, luego frases. Cada etapa aporta lo que necesita la siguiente.
 
-1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas y 116 lectores reales, unas diez horas en total. Con personas desconocidas aciertan por ahora 59 de cada 100 momentos de sonido.
+1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas y 118 lectores reales, unas 23 horas en total. Con una voz sintética desconocida se aciertan por ahora unos 44 de cada 100 momentos de sonido.
    - Por qué: Los bebés se ajustan a los sonidos de su lengua entre los seis y los doce meses. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Próxima prueba: Voces desconocidas que no formaron parte de la práctica, con frases no practicadas. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
 2. **Voz propia** (*a continuación*). Anima balbucea, escucha el resultado y se acerca a una voz modelo.

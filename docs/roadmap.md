@@ -53,7 +53,7 @@ In use, every reply comes from the language model. In its first test in the whol
 
 The order follows a child: first hearing, then babbling, then words, then sentences. Each stage provides what the next one needs.
 
-1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 116 real readers, about ten hours in total. For unfamiliar people, 59 of 100 sound moments are right so far.
+1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 118 real readers, about 23 hours in total. For an unfamiliar synthetic voice, about 44 of 100 sound moments are right so far.
    - Why: Babies tune in to the sounds of their language between six and twelve months of age. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Unfamiliar voices that were not part of the practice, with sentences that were not either. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
 2. **A voice** (*next*). Anima babbles, listens to the result and moves closer to a model voice.

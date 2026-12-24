@@ -53,7 +53,7 @@ Dans la version en service, toutes les réponses viennent du modèle de langage.
 
 L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les mots, puis les phrases. Chaque étape apporte ce dont la suivante a besoin.
 
-1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques et de 116 lecteurs réels, soit environ dix heures. Pour des personnes inconnues, 59 instants sonores sur 100 sont justes à ce jour.
+1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques et de 118 lecteurs réels, soit environ 23 heures. Pour une voix synthétique inconnue, environ 44 instants sonores sur 100 sont justes à ce jour.
    - Pourquoi : Les bébés s’accordent aux sons de leur langue entre six et douze mois. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Prochain test : Des voix inconnues, absentes de l’exercice, avec des phrases non exercées. Objectif : après un « Comment vas-tu ? » parlé, la réponse commence au bout d’une à deux secondes.
 2. **Une voix propre** (*ensuite*). Anima babille, écoute le résultat et se rapproche d’une voix modèle.
