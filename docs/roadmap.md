@@ -11,8 +11,8 @@ Anima is being rebuilt as a computational model of the whole brain (see [Rebuild
 1. **Framework.** 612 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
 2. **Zone by zone.** 607 blocks already compute, 5 are only set up so far. *In progress.*
 3. **Thinking.** Sequences in memory, ripples during sleep, an inner voice and noticing when the mind wanders. Some values are still set rather than measured. *Computing.*
-4. **Connecting.** All 3,476 connections were checked one by one: disturb the signal and see whether the receiver changes. 2,317 are proven to have an effect, 294 arrive but are not used yet, 46 are silent, and for 819 the test could not show an effect yet. The next step is closing the gaps. *In progress.*
-5. **Whole-system test.** On December 24, 2026, all blocks ran together for the first time. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. The first large test with four messages has been passed, more will follow. *Started.*
+4. **Connecting.** All 3,476 connections were checked one by one: disturb the signal and see whether the receiver changes. 2,317 are proven to have an effect, 294 arrive but are not used yet, 46 are silent, and for 819 the test could not show an effect yet. Measured on the afternoon of December 24; around 200 of the unused ones have been put to use since. *In progress.*
+5. **Whole-system test.** On December 24, 2026, all blocks ran together for the first time. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. The first large test with four messages has been passed; most recently, 18 new messages ran through without a break. *Started.*
 6. **Training.** Single parts already practise on their own: letters, faces, speech sounds. The whole brain learns as one once all parts stand and have been tested together. *Still to come.*
 7. **Camera.** The visual pathway already computes. Anima first practises depth vision on image pairs; a real camera as the eye comes after that. *Still to come.*
 
@@ -22,18 +22,18 @@ There are no fixed dates. Some stages run side by side.
 
 ## What has been measured
 
-- **18 of 18** words read correctly, four messages in the large test
-- **5 to 7 s** to reply to a message, down from 80 to 95 s that morning
-- **1.6 s** of computing per second of brain time, real time would be 1 s
+- **18 of 18** new messages read without error, on the evening of December 24
+- **3.1 s** from sending to the reply on average, down from 80 to 95 s that morning
+- **About 2 s** of computing per second of brain time, 1.6 to 2.3 depending on the run; real time would be 1 s
 - **about 91%** of new pictures correctly told apart as face or object
 
 ## What does not work yet
 
-- **Understanding spoken sentences.** In tests, the German question “Wie geht es dir?” (How are you?) still arrives as “wie gehts gehört”. In the first test only “in es” came through.
+- **Understanding spoken sentences.** In the latest test, only “der Himmel” (the sky) came through of the German question “Warum ist der Himmel blau?” (Why is the sky blue?). “Wie geht es dir?” (How are you?) is not yet recognized reliably.
 - **Speaking clearly.** Of six spoken sentences, one was clearly intelligible.
-- **Forming sentences without the language model.** So far the language model writes every reply.
+- **Forming sentences without the language model.** In use, the language model still writes every reply.
 - **Recognizing the same person.** In a different photo, the same person is not yet reliably recognized.
-- **Replying fittingly in every run.** In the large test, “I am very sad today” was once met with a question instead of comfort. One cause has been fixed, and in a first retest the intention fitted seven of seven messages. More runs have to confirm this.
+- **Replying fittingly in every run.** Most of 18 new messages on the evening of 24 December got a fitting reply. A weak one, for example: told “I think you misunderstood me”, Anima did not ask what was wrong.
 
 ## Two speech systems side by side
 
@@ -47,13 +47,13 @@ Anima has two ways to form a sentence: a speech centre modelled on the brain and
 - **Not yet learned.** The language model replies. The speech centre silently tries the same sentence and learns from the comparison.
 - **Learned and coherent.** The speech centre replies on its own. With every topic learned it takes over more, and the language model less and less.
 
-Today every reply comes from the language model. That the speech centre will be faster is expected, not yet measured.
+In use, every reply comes from the language model. In its first test in the whole brain, the speech centre answered six practised messages without the model, but took about one second longer. The cause has been found, the next comparison is still to come.
 
 ## Learning to speak in four stages
 
 The order follows a child: first hearing, then babbling, then words, then sentences. Each stage provides what the next one needs.
 
-1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 27 real readers. Before that, hearing knew only one voice and one sentence.
+1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 116 real readers, about ten hours in total. For unfamiliar people, 59 of 100 sound moments are right so far.
    - Why: Babies tune in to the sounds of their language between six and twelve months of age. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Unfamiliar voices that were not part of the practice, with sentences that were not either. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
 2. **A voice** (*next*). Anima babbles, listens to the result and moves closer to a model voice.
@@ -62,13 +62,13 @@ The order follows a child: first hearing, then babbling, then words, then senten
 3. **Words** (*planned*). First Anima repeats words that were heard, then chooses fitting words independently.
    - Why: Children compare their sounds with what they have heard until the two match. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Repeated words have to be intelligible, chosen words have to fit the situation.
-4. **Sentences** (*in progress*). Anima’s speech centre now builds sentences word by word, first in writing. Practice runs yield first sentences; it is not yet part of the whole brain. The language model serves as the example, as parents do for a child.
+4. **Sentences** (*in progress*). Anima’s speech centre now builds sentences word by word, first in writing. In test runs it mostly answers practised questions fittingly. It has been tested in the whole brain for the first time and is not in use yet. The language model serves as the example, as parents do for a child.
    - Why: Sentences need words, and words need sounds. As long as Anima’s voice is unintelligible, it is not used as a model.
    - Next test: A race: the speech centre and the language model get the same question again and again, as a message, spoken, and about a book passage. What counts is how often the speech centre produces a sentence, whether it makes sense and fits the topic, and how fast it arrives. Different wording is allowed. Slightly changed questions show whether Anima understands or only memorizes.
 
 ### Five kinds of feedback for the speech centre to learn from
 
-All five are connected and being tried out outside the whole brain, each at the place where brain research describes it. Whether speech errors are noticed mainly in the temporal lobe or in the cingulate cortex is debated, so Anima gets both.
+All five are connected and being tried out in test runs, each at the place where brain research describes it. Whether speech errors are noticed mainly in the temporal lobe or in the cingulate cortex is debated, so Anima gets both.
 
 1. **Posterior temporal area, close to the auditory cortex.** Compares the intended with the heard sentence and reports the difference to the speech centre. ([Hickok, Houde, Rong 2011, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC3057382), [Roelofs 2020, Journal of Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473215))
 2. **Anterior cingulate cortex.** Notices when two replies contradict each other. ([Nozari, Dell, Schwartz 2011, Cognitive Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135428); presumed location)
@@ -80,19 +80,19 @@ All five are connected and being tried out outside the whole brain, each at the 
 
 Everything that concerns vision has to work for the whole visible world, not only for text.
 
-1. **Thinking while still reading** (*built, being measured*). Deciding and phrasing begin while Anima is still reading. Until now they came one after the other and took about three seconds. Together with reading along, the first sentence came after 2.9 to 4.2 seconds with six messages.
+1. **Thinking while still reading** (*in use*). Deciding and phrasing begin while Anima is still reading. They used to come one after the other and took about three seconds. With 18 new messages, the reply came 3.1 seconds after sending on average, 4.3 at most.
    - Why: People already plan their answer while the question is still being asked. ([Bögels, Magyari, Levinson 2015, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525376/))
    - Next test: The same messages before and after, on the same computer.
-2. **Showing the reply piece by piece** (*built, being measured*). The first finished sentence appears at once, without waiting for the rest.
+2. **Showing the reply piece by piece** (*in use*). The first finished sentence appears at once, without waiting for the rest.
    - Why: In conversation, what matters is when a reply begins, not when it ends.
    - Next test: Measured separately: time to the first word and to the whole reply.
-3. **Reading along while someone types** (*built, being measured*). Anima sees the message while it is being written, including what gets deleted. The reply only comes after sending, and reading along can be switched off.
+3. **Reading along while someone types** (*in use*). Anima sees the message while it is being written, including what gets deleted. The reply only comes after sending, and reading along can be switched off.
    - Why: Reading is the longest part of the wait. By reading along, it is almost done when the message is sent.
-   - Next test: Time from sending to the first sentence, in long conversations too.
+   - Next test: Time from sending to the first sentence in long conversations. Over 18 messages in a row the pace stayed the same.
 4. **Recognizing what kind of text it is** (*planned*). A message gets a reply, a book is something to get absorbed in.
    - Why: People read the same text differently depending on whether they take it for a story or a news report. ([Zwaan 1994, J. Exp. Psychology: LMC](https://genreacrossborders.uwaterloo.ca/biblio/effect-genre-expectations-text-comprehension))
    - Next test: Messages and book pages in turn: does Anima reply only to the message?
-5. **Sharp centre and prediction** (*experiment*). The eye becomes coarser towards the edge. What looks blurred there is completed by expectation from the sentence.
+5. **Sharp centre and prediction** (*experiment*). The eye becomes coarser towards the edge. What looks blurred there is completed by expectation from the sentence. Anima already recognizes words from the corner of the eye. The sharp centre is not built in yet; measured, it saves 10 to 20 percent of the computing time for seeing.
    - Why: People pick up the next word beside the point of gaze and skip about a third of all words, especially predictable ones. ([Rayner et al. 2011, J. Exp. Psychology: HPP](https://pmc.ncbi.nlm.nih.gov/articles/PMC3543826))
    - Next test: Four versions compared: as today, sharp centre only, prediction only, both. Tested with text, faces, objects, everyday scenes and motion.
 6. **Fast gaze reflex** (*planned*). Something new at the edge attracts the gaze at once. Today this takes up to a second, and the gaze sometimes goes the wrong way.

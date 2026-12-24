@@ -11,8 +11,8 @@ Anima est en cours de reconstruction comme modèle de calcul du cerveau entier (
 1. **Charpente.** 612 composants et leurs connexions mis en place d'après le modèle du cerveau. Cela comprend désormais aussi l'odorat, le goût, l'équilibre et la moelle épinière. *En place.*
 2. **Zone par zone.** 607 composants calculent déjà, 5 ne sont encore que mis en place. *En cours.*
 3. **Pensée.** Séquences en mémoire, ondes aiguës pendant le sommeil, une voix intérieure et remarquer quand l'esprit vagabonde. Certaines valeurs sont encore réglées plutôt que mesurées. *Calculent déjà.*
-4. **Connecter.** Les 3 476 connexions ont été vérifiées une à une : on perturbe le signal et on regarde si le récepteur change. 2 317 ont un effet démontré, 294 arrivent mais ne sont pas encore utilisées, 46 sont muettes et, pour 819, le test n’a pas encore pu montrer d’effet. La suite : combler les lacunes. *En cours.*
-5. **Test du système complet.** Le 24 décembre 2026, tous les composants ont fonctionné ensemble pour la première fois. Ce n'était pas possible sur le matériel précédent ; un soutien privé a mis à disposition un ordinateur dédié à l'IA. Le premier grand test avec quatre messages est réussi, d’autres suivront. *Commencé.*
+4. **Connecter.** Les 3 476 connexions ont été vérifiées une à une : on perturbe le signal et on regarde si le récepteur change. 2 317 ont un effet démontré, 294 arrivent mais ne sont pas encore utilisées, 46 sont muettes et, pour 819, le test n’a pas encore pu montrer d’effet. Mesuré l’après-midi du 24 décembre ; depuis, environ 200 de celles qui n’étaient pas utilisées le sont. *En cours.*
+5. **Test du système complet.** Le 24 décembre 2026, tous les composants ont fonctionné ensemble pour la première fois. Ce n'était pas possible sur le matériel précédent ; un soutien privé a mis à disposition un ordinateur dédié à l'IA. Le premier grand test avec quatre messages est réussi ; dernièrement, 18 nouveaux messages sont passés à la suite, sans pause. *Commencé.*
 6. **Entraînement.** Certaines parties s’exercent déjà séparément : lettres, visages, sons de la parole. Le cerveau entier apprend comme un tout une fois toutes les parties en place et testées ensemble. *À venir.*
 7. **Caméra.** La voie visuelle calcule déjà. Anima s’exerce d’abord à la vision en profondeur sur des paires d’images ; une vraie caméra comme œil viendra ensuite. *À venir.*
 
@@ -22,18 +22,18 @@ Il n'y a pas de dates fixes. Certaines étapes avancent en parallèle.
 
 ## Ce qui est mesuré
 
-- **18 sur 18** mots lus correctement, quatre messages dans le grand test
-- **5 à 7 s** pour répondre à un message, contre 80 à 95 s le matin même
-- **1,6 s** de calcul par seconde de temps cérébral ; le temps réel serait 1 s
+- **18 sur 18** nouveaux messages lus sans erreur, le soir du 24 décembre
+- **3,1 s** en moyenne de l’envoi à la réponse, contre 80 à 95 s le matin même
+- **Environ 2 s** de calcul par seconde de temps cérébral, de 1,6 à 2,3 selon le passage ; le temps réel serait 1 s
 - **environ 91 %** de nouvelles images correctement distinguées comme visage ou objet
 
 ## Ce qui ne fonctionne pas encore
 
-- **Comprendre des phrases parlées.** Dans les tests, la question allemande « Wie geht es dir ? » (Comment vas-tu ?) arrive encore sous la forme « wie gehts gehört ». Au premier test, seul « in es » était passé.
+- **Comprendre des phrases parlées.** Au dernier test, de la question allemande « Warum ist der Himmel blau ? » (Pourquoi le ciel est-il bleu ?), seul « der Himmel » (le ciel) est passé. « Wie geht es dir ? » (Comment vas-tu ?) n’est pas encore reconnu de façon sûre.
 - **Parler clairement.** Sur six phrases parlées, une était bien compréhensible.
-- **Former des phrases sans le modèle de langage.** Pour l’instant, le modèle de langage rédige toutes les réponses.
+- **Former des phrases sans le modèle de langage.** Dans la version en service, le modèle de langage rédige encore toutes les réponses.
 - **Reconnaître la même personne.** Sur une autre photo, la même personne n’est pas encore reconnue de façon sûre.
-- **Répondre de façon adaptée à chaque passage.** Dans le grand test, « je suis très triste aujourd’hui » a reçu une fois une question au lieu de réconfort. Une cause est corrigée et, lors d’un premier nouveau test, l’intention convenait pour sept messages sur sept. D’autres passages doivent le confirmer.
+- **Répondre de façon adaptée à chaque passage.** La plupart des 18 nouveaux messages du soir du 24 décembre ont reçu une réponse adaptée. Un exemple faible : à « je crois que tu m’as mal compris », Anima n’a pas demandé ce qui n’allait pas.
 
 ## Deux systèmes de langage côte à côte
 
@@ -47,13 +47,13 @@ Anima a deux façons de former une phrase : un centre du langage reconstruit d�
 - **Pas encore appris.** Le modèle de langage répond. Le centre du langage essaie en silence la même phrase et apprend de la comparaison.
 - **Appris et cohérent.** Le centre du langage répond de lui-même. À chaque sujet appris, il prend davantage le relais et le modèle de langage de moins en moins.
 
-Aujourd’hui, toutes les réponses viennent du modèle de langage. Que le centre du langage soit plus rapide est attendu, mais pas encore mesuré.
+Dans la version en service, toutes les réponses viennent du modèle de langage. Lors de son premier test dans le cerveau entier, le centre du langage a répondu de lui-même à six messages exercés, mais a mis environ une seconde de plus. La cause est trouvée, la prochaine comparaison reste à faire.
 
 ## Apprendre à parler en quatre étapes
 
 L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les mots, puis les phrases. Chaque étape apporte ce dont la suivante a besoin.
 
-1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques et de 27 lecteurs réels. Auparavant, l’ouïe ne connaissait qu’une voix et une phrase.
+1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques et de 116 lecteurs réels, soit environ dix heures. Pour des personnes inconnues, 59 instants sonores sur 100 sont justes à ce jour.
    - Pourquoi : Les bébés s’accordent aux sons de leur langue entre six et douze mois. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Prochain test : Des voix inconnues, absentes de l’exercice, avec des phrases non exercées. Objectif : après un « Comment vas-tu ? » parlé, la réponse commence au bout d’une à deux secondes.
 2. **Une voix propre** (*ensuite*). Anima babille, écoute le résultat et se rapproche d’une voix modèle.
@@ -62,13 +62,13 @@ L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les
 3. **Mots** (*prévu*). Anima répète d’abord des mots entendus, puis choisit de façon autonome des mots adaptés.
    - Pourquoi : Les enfants comparent leurs sons avec ce qu’ils ont entendu jusqu’à ce que les deux correspondent. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Prochain test : Les mots répétés doivent être compréhensibles, les mots choisis doivent convenir à la situation.
-4. **Phrases propres** (*en cours*). Le centre du langage propre forme maintenant des phrases mot par mot, d’abord par écrit. Les exercices donnent de premières phrases propres ; il ne fait pas encore partie du cerveau entier. Le modèle de langage sert d’exemple, comme les parents pour un enfant.
+4. **Phrases propres** (*en cours*). Le centre du langage propre forme maintenant des phrases mot par mot, d’abord par écrit. Dans les tests, il répond le plus souvent de façon adaptée aux questions exercées. Il a été testé pour la première fois dans le cerveau entier et n’est pas encore en service. Le modèle de langage sert d’exemple, comme les parents pour un enfant.
    - Pourquoi : Les phrases ont besoin de mots, et les mots ont besoin de sons. Tant que la voix propre est incompréhensible, elle ne sert pas de modèle.
    - Prochain test : Une course : le centre du langage et le modèle de langage reçoivent sans cesse la même question, en message, parlée et à propos d’un texte de livre. On compte combien de fois une phrase propre vient, si elle a un sens, si elle convient au sujet et en combien de temps elle arrive. D’autres mots sont permis. Des questions légèrement modifiées montrent si Anima comprend ou apprend seulement par cœur.
 
 ### Cinq retours dont le centre du langage doit apprendre
 
-Les cinq sont connectés et testés en dehors du cerveau entier, chacun à l’endroit où la recherche sur le cerveau le décrit. On débat pour savoir si les erreurs de parole sont remarquées surtout dans le lobe temporal ou dans le cortex cingulaire ; Anima reçoit donc les deux.
+Les cinq sont connectés et mis à l’épreuve dans des essais, chacun à l’endroit où la recherche sur le cerveau le décrit. On débat pour savoir si les erreurs de parole sont remarquées surtout dans le lobe temporal ou dans le cortex cingulaire ; Anima reçoit donc les deux.
 
 1. **Région temporale postérieure, près du cortex auditif.** Compare la phrase voulue avec la phrase entendue et signale la différence au centre du langage. ([Hickok, Houde, Rong 2011, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC3057382), [Roelofs 2020, Journal of Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473215))
 2. **Cortex cingulaire antérieur.** Remarque quand deux réponses se contredisent. ([Nozari, Dell, Schwartz 2011, Cognitive Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135428); lieu supposé)
@@ -80,19 +80,19 @@ Les cinq sont connectés et testés en dehors du cerveau entier, chacun à l’e
 
 Tout ce qui touche à la vision doit valoir pour l’ensemble du monde visible, pas seulement pour le texte.
 
-1. **Réfléchir dès la lecture** (*construit, en cours de mesure*). Décider et formuler commencent pendant qu’Anima lit encore. Jusqu’ici, l’un suivait l’autre et cela prenait environ trois secondes. Avec la lecture pendant la frappe, la première phrase est arrivée après 2,9 à 4,2 secondes pour six messages.
+1. **Réfléchir dès la lecture** (*en service*). Décider et formuler commencent pendant qu’Anima lit encore. Avant, l’un suivait l’autre et cela prenait environ trois secondes. Avec 18 nouveaux messages, la réponse est arrivée en moyenne 3,1 secondes après l’envoi, 4,3 au plus.
    - Pourquoi : Les personnes préparent leur réponse alors que la question est encore en cours. ([Bögels, Magyari, Levinson 2015, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525376/))
    - Prochain test : Les mêmes messages avant et après, sur le même ordinateur.
-2. **Montrer la réponse morceau par morceau** (*construit, en cours de mesure*). La première phrase terminée apparaît aussitôt. Elle n’attend pas le reste.
+2. **Montrer la réponse morceau par morceau** (*en service*). La première phrase terminée apparaît aussitôt. Elle n’attend pas le reste.
    - Pourquoi : Dans une conversation, ce qui compte est le moment où la réponse commence, pas celui où elle finit.
    - Prochain test : Mesurés séparément : le temps jusqu’au premier mot et jusqu’à la réponse entière.
-3. **Lire pendant la saisie** (*construit, en cours de mesure*). Anima voit le message pendant qu’il s’écrit, y compris ce qui est effacé. La réponse ne vient qu’après l’envoi, et cette lecture peut être désactivée.
+3. **Lire pendant la saisie** (*en service*). Anima voit le message pendant qu’il s’écrit, y compris ce qui est effacé. La réponse ne vient qu’après l’envoi, et cette lecture peut être désactivée.
    - Pourquoi : La lecture est la plus longue partie de l’attente. Ainsi, elle est presque terminée au moment de l’envoi.
-   - Prochain test : Temps de l’envoi à la première phrase, y compris dans les longues conversations.
+   - Prochain test : Temps de l’envoi à la première phrase dans les longues conversations. Sur 18 messages à la suite, le rythme est resté le même.
 4. **Reconnaître de quel texte il s’agit** (*prévu*). On répond à un message, on se plonge dans un livre.
    - Pourquoi : Les personnes lisent le même texte autrement selon qu’elles le prennent pour un récit ou pour une dépêche. ([Zwaan 1994, J. Exp. Psychology: LMC](https://genreacrossborders.uwaterloo.ca/biblio/effect-genre-expectations-text-comprehension))
    - Prochain test : Messages et pages de livre en alternance : la réponse vient-elle uniquement pour le message ?
-5. **Centre net et anticipation** (*expérience*). L’œil devient plus grossier vers le bord. Ce qui y paraît flou est complété par l’attente issue de la phrase.
+5. **Centre net et anticipation** (*expérience*). L’œil devient plus grossier vers le bord. Ce qui y paraît flou est complété par l’attente issue de la phrase. Anima reconnaît déjà des mots du coin de l’œil. Le centre net n’est pas encore intégré ; d’après la mesure, il économise 10 à 20 pour cent du calcul pour la vision.
    - Pourquoi : Les personnes saisissent déjà le mot suivant à côté du point de regard et sautent environ un tiers des mots, surtout les mots prévisibles. ([Rayner et al. 2011, J. Exp. Psychology: HPP](https://pmc.ncbi.nlm.nih.gov/articles/PMC3543826))
    - Prochain test : Quatre versions comparées : comme aujourd’hui, centre net seul, anticipation seule, les deux. Avec du texte, des visages, des objets, des scènes du quotidien et du mouvement.
 6. **Réflexe rapide du regard** (*prévu*). Ce qui est nouveau au bord attire aussitôt le regard. Aujourd’hui, cela prend jusqu’à une seconde et le regard part parfois dans la mauvaise direction.

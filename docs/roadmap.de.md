@@ -11,8 +11,8 @@ Anima wird als Rechenmodell des ganzen Gehirns neu aufgebaut (siehe [Neuaufbau n
 1. **Gerüst.** 612 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. Dazu gehören jetzt auch Riechen, Geschmack, Gleichgewicht und das Rückenmark. *Steht.*
 2. **Zone für Zone.** 607 Bausteine rechnen schon, 5 sind noch angelegt. *Läuft gerade.*
 3. **Denkabläufe.** Abfolgen im Gedächtnis, Wellenstöße im Schlaf, innere Stimme und das Merken des Abschweifens. Einige Werte sind noch eingestellt statt gemessen. *Rechnen schon.*
-4. **Verbinden.** Alle 3.476 Verbindungen wurden einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.317 wirken nachweislich, 294 kommen an und werden noch nicht genutzt, 46 sind stumm, bei 819 ließ sich im Test noch keine Wirkung zeigen. Als Nächstes werden die Lücken geschlossen. *Läuft gerade.*
-5. **Gesamttest.** Am 24. Dezember 2026 liefen alle Bausteine zum ersten Mal gemeinsam. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. Der erste große Test mit vier Nachrichten ist bestanden, weitere folgen. *Begonnen.*
+4. **Verbinden.** Alle 3.476 Verbindungen wurden einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.317 wirken nachweislich, 294 kommen an und werden noch nicht genutzt, 46 sind stumm, bei 819 ließ sich im Test noch keine Wirkung zeigen. Gemessen am Nachmittag des 24. Dezember; seitdem sind rund 200 der ungenutzten eingebaut. *Läuft gerade.*
+5. **Gesamttest.** Am 24. Dezember 2026 liefen alle Bausteine zum ersten Mal gemeinsam. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. Der erste große Test mit vier Nachrichten ist bestanden, zuletzt liefen 18 neue Nachrichten ohne Pause durch. *Begonnen.*
 6. **Training.** Einzelne Teile üben schon für sich: Buchstaben, Gesichter, Laute. Das ganze Gehirn lernt gemeinsam, wenn alle Teile stehen und zusammen getestet sind. *Kommt noch.*
 7. **Kamera.** Die Sehbahn rechnet schon. Zuerst übt Anima räumliches Sehen an Bildpaaren, eine echte Kamera als Auge kommt danach. *Kommt noch.*
 
@@ -22,18 +22,18 @@ Feste Termine gibt es nicht. Manche Stufen laufen nebeneinander.
 
 ## Was gemessen ist
 
-- **18 von 18** Wörter richtig gelesen, vier Nachrichten im großen Test
-- **5 bis 7 s** bis zur Antwort auf eine Nachricht, am Morgen waren es 80 bis 95 s
-- **1,6 s** Rechenzeit für eine Sekunde Gehirnzeit, Echtzeit wäre 1 s
+- **18 von 18** neuen Nachrichten fehlerfrei gelesen, am Abend des 24. Dezember
+- **3,1 s** im Mittel vom Absenden bis zur Antwort, am Morgen waren es 80 bis 95 s
+- **Rund 2 s** Rechenzeit für eine Sekunde Gehirnzeit, je nach Lauf 1,6 bis 2,3; Echtzeit wäre 1 s
 - **rund 91 %** neuer Bilder richtig als Gesicht oder Gegenstand erkannt
 
 ## Was noch nicht klappt
 
-- **Gesprochene Sätze verstehen.** Aus „Wie geht es dir?“ wird im Test noch „wie gehts gehört“. Im ersten Test kam nur „in es“ an.
+- **Gesprochene Sätze verstehen.** Von „Warum ist der Himmel blau?“ kam im neuesten Test nur „der Himmel“ an. „Wie geht es dir?“ wird noch nicht zuverlässig erkannt.
 - **Verständlich sprechen.** Von sechs gesprochenen Sätzen war einer gut zu verstehen.
-- **Eigene Sätze bilden.** Alle Antworten formuliert bisher das Sprachmodell.
+- **Eigene Sätze bilden.** Im Einsatz formuliert das Sprachmodell noch alle Antworten.
 - **Personen wiedererkennen.** Auf einem anderen Foto wird dieselbe Person noch nicht sicher erkannt.
-- **Bei jedem Lauf passend antworten.** Auf „ich bin heute sehr traurig“ kam im großen Test einmal eine Rückfrage statt Trost. Eine Ursache ist behoben, im ersten Nachtest passte die Absicht bei sieben von sieben Nachrichten. Weitere Läufe müssen das bestätigen.
+- **Bei jedem Lauf passend antworten.** Von 18 neuen Nachrichten am Abend des 24. Dezember bekamen die meisten eine passende Antwort. Schwach war zum Beispiel „ich glaube du hast mich falsch verstanden“: Anima fragte nicht nach, was falsch war.
 
 ## Zwei Sprachsysteme nebeneinander
 
@@ -47,13 +47,13 @@ Anima hat zwei Wege, einen Satz zu bilden: ein nach dem Gehirn nachgebautes Spra
 - **Noch nicht gelernt.** Das Sprachmodell antwortet. Das Sprachzentrum versucht sich im Stillen am selben Satz und lernt aus dem Vergleich.
 - **Gelernt und stimmig.** Das Sprachzentrum antwortet von selbst. Mit jedem gelernten Thema übernimmt es mehr, das Sprachmodell immer weniger.
 
-Heute kommen alle Antworten vom Sprachmodell. Dass das Sprachzentrum schneller ist, wird erwartet und ist noch nicht gemessen.
+Im Einsatz kommen alle Antworten vom Sprachmodell. Im ersten Test im ganzen Gehirn beantwortete das Sprachzentrum sechs geübte Nachrichten selbst, brauchte aber rund eine Sekunde länger. Die Ursache ist gefunden, der nächste Vergleich steht aus.
 
 ## Sprechen lernen in vier Stufen
 
 Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann Sätze. Jede Stufe liefert, was die nächste braucht.
 
-1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen und 27 echten Vorlesern. Vorher kannte das Gehör nur eine Stimme und einen Satz.
+1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen und 116 echten Vorlesern, zusammen rund zehn Stunden. Bei fremden Menschen stimmen bisher 59 von 100 Lautmomenten.
    - Warum: Babys stellen sich zwischen sechs und zwölf Monaten auf die Laute ihrer Sprache ein. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Nächster Test: Fremde Stimmen, die beim Üben nicht dabei waren, mit ungeübten Sätzen. Ziel: Auf ein gesprochenes „Wie geht es dir?“ beginnt die Antwort nach ein bis zwei Sekunden.
 2. **Eigene Stimme** (*als Nächstes*). Anima brabbelt, hört sich dabei selbst und nähert sich einer Vorbildstimme an.
@@ -62,13 +62,13 @@ Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann S
 3. **Wörter** (*geplant*). Zuerst spricht Anima gehörte Wörter nach, danach wählt Anima selbst passende Wörter aus.
    - Warum: Kinder gleichen ihre Laute mit dem Gehörten ab, bis beides übereinstimmt. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Nächster Test: Nachgesprochene Wörter müssen verständlich sein, selbst gewählte müssen zur Lage passen.
-4. **Eigene Sätze** (*läuft*). Das eigene Sprachzentrum setzt Sätze jetzt Wort für Wort selbst zusammen, zuerst schriftlich. In Übungsläufen gelingen erste eigene Sätze, im ganzen Gehirn arbeitet es noch nicht mit. Das Sprachmodell ist dabei das Vorbild, so wie Eltern für ein Kind.
+4. **Eigene Sätze** (*läuft*). Das eigene Sprachzentrum setzt Sätze jetzt Wort für Wort selbst zusammen, zuerst schriftlich. Geübte Fragen beantwortet es in Testläufen meist passend. Im ganzen Gehirn ist es zum ersten Mal getestet, im Einsatz ist es noch nicht. Das Sprachmodell ist dabei das Vorbild, so wie Eltern für ein Kind.
    - Warum: Sätze brauchen Wörter, und Wörter brauchen Laute. Solange die eigene Stimme unverständlich ist, dient sie nicht als Vorbild.
    - Nächster Test: Ein Wettlauf: Eigenes Sprachzentrum und Sprachmodell bekommen immer wieder dieselbe Frage, als Nachricht, gesprochen und zu einem Buchtext. Gezählt wird, wie oft ein eigener Satz kommt, ob er Sinn ergibt, zum Thema passt und wie schnell er da ist. Andere Worte sind erlaubt. Leicht veränderte Fragen zeigen, ob Anima versteht oder nur auswendig lernt.
 
 ### Fünf Rückmeldungen, aus denen das Sprachzentrum lernen soll
 
-Alle fünf sind angeschlossen und werden außerhalb des ganzen Gehirns erprobt, jede an der Stelle, an der die Hirnforschung sie beschreibt. Ob Sprechfehler eher am Schläfenlappen oder am Gürtelfeld bemerkt werden, ist umstritten. Anima bekommt deshalb beides.
+Alle fünf sind angeschlossen und werden in Testläufen erprobt, jede an der Stelle, an der die Hirnforschung sie beschreibt. Ob Sprechfehler eher am Schläfenlappen oder am Gürtelfeld bemerkt werden, ist umstritten. Anima bekommt deshalb beides.
 
 1. **Hinterer Schläfenbereich, nahe der Hörrinde.** Vergleicht den beabsichtigten mit dem gehörten Satz und meldet den Unterschied an das Sprachzentrum. ([Hickok, Houde, Rong 2011, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC3057382), [Roelofs 2020, Journal of Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473215))
 2. **Vorderes Gürtelfeld.** Bemerkt, wenn zwei Antworten einander widersprechen. ([Nozari, Dell, Schwartz 2011, Cognitive Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135428); vermuteter Ort)
@@ -80,19 +80,19 @@ Alle fünf sind angeschlossen und werden außerhalb des ganzen Gehirns erprobt, 
 
 Alles, was das Sehen betrifft, soll für die ganze sichtbare Welt gelten, nicht nur für Text.
 
-1. **Schon beim Lesen nachdenken** (*gebaut, wird gemessen*). Entscheiden und Formulieren beginnen, während Anima noch liest. Bisher kam beides nacheinander und kostete rund drei Sekunden. Zusammen mit dem Mitlesen kam der erste Satz bei sechs Nachrichten nach 2,9 bis 4,2 Sekunden.
+1. **Schon beim Lesen nachdenken** (*im Einsatz*). Entscheiden und Formulieren beginnen, während Anima noch liest. Früher kam beides nacheinander und kostete rund drei Sekunden. Bei 18 neuen Nachrichten kam die Antwort im Mittel 3,1 Sekunden nach dem Absenden, höchstens nach 4,3.
    - Warum: Menschen planen ihre Antwort schon, während die Frage noch läuft. ([Bögels, Magyari, Levinson 2015, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525376/))
    - Nächster Test: Dieselben Nachrichten vorher und nachher auf demselben Rechner.
-2. **Antwort Stück für Stück zeigen** (*gebaut, wird gemessen*). Der erste fertige Satz erscheint sofort, ohne auf den Rest zu warten.
+2. **Antwort Stück für Stück zeigen** (*im Einsatz*). Der erste fertige Satz erscheint sofort, ohne auf den Rest zu warten.
    - Warum: Im Gespräch zählt, wann die Antwort beginnt, nicht wann sie endet.
    - Nächster Test: Getrennt gemessen: Zeit bis zum ersten Wort und bis zur ganzen Antwort.
-3. **Beim Tippen mitlesen** (*gebaut, wird gemessen*). Anima sieht die Nachricht schon beim Schreiben, auch was wieder gelöscht wird. Geantwortet wird erst nach dem Absenden, und das Mitlesen lässt sich ausschalten.
+3. **Beim Tippen mitlesen** (*im Einsatz*). Anima sieht die Nachricht schon beim Schreiben, auch was wieder gelöscht wird. Geantwortet wird erst nach dem Absenden, und das Mitlesen lässt sich ausschalten.
    - Warum: Das Lesen ist der längste Teil der Wartezeit. Beim Mitlesen ist es beim Absenden schon fast erledigt.
-   - Nächster Test: Zeit vom Absenden bis zum ersten Satz, auch in langen Gesprächen.
+   - Nächster Test: Zeit vom Absenden bis zum ersten Satz in langen Gesprächen. Über 18 Nachrichten am Stück blieb das Tempo gleich.
 4. **Erkennen, was für ein Text es ist** (*geplant*). Eine Nachricht beantwortet man, in ein Buch vertieft man sich.
    - Warum: Menschen lesen denselben Text anders, je nachdem ob sie ihn für eine Erzählung oder eine Nachrichtenmeldung halten. ([Zwaan 1994, J. Exp. Psychology: LMC](https://genreacrossborders.uwaterloo.ca/biblio/effect-genre-expectations-text-comprehension))
    - Nächster Test: Nachricht und Buchseite im Wechsel: Antwortet Anima nur auf die Nachricht?
-5. **Scharfe Mitte und Vorausraten** (*Versuch*). Das Auge wird außen gröber. Was dort unscharf erscheint, ergänzt die Erwartung aus dem Satz.
+5. **Scharfe Mitte und Vorausraten** (*Versuch*). Das Auge wird außen gröber. Was dort unscharf erscheint, ergänzt die Erwartung aus dem Satz. Wörter im Augenwinkel erkennt Anima inzwischen schon. Die scharfe Mitte ist noch nicht eingebaut, sie spart beim Sehen gemessen 10 bis 20 Prozent der Rechenzeit.
    - Warum: Menschen erfassen das nächste Wort schon neben dem Blickpunkt und überspringen rund ein Drittel der Wörter, vor allem erwartbare. ([Rayner et al. 2011, J. Exp. Psychology: HPP](https://pmc.ncbi.nlm.nih.gov/articles/PMC3543826))
    - Nächster Test: Vier Fassungen im Vergleich: wie heute, nur scharfe Mitte, nur Vorausraten, beides. Geprüft mit Text, Gesichtern, Gegenständen, Alltagsszenen und Bewegung.
 6. **Schneller Blickreflex** (*geplant*). Neues am Rand zieht den Blick sofort an. Heute dauert das bis zu einer Sekunde, und der Blick geht manchmal in die falsche Richtung.
