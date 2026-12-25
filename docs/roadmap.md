@@ -29,7 +29,7 @@ There are no fixed dates. Some stages run side by side.
 
 ## What does not work yet
 
-- **Understanding spoken sentences.** In the test on 24 December, only “der Himmel” (the sky) came through of the German question “Warum ist der Himmel blau?” (Why is the sky blue?). “Wie geht es dir?” (How are you?) is not yet recognized reliably.
+- **Understanding spoken sentences.** Since 25 December, Anima has understood single spoken questions well enough for a fitting reply: the German “Wie geht es dir?” (How are you?) came through as “wie geht ihr”, and the reply was “I’m fine, thanks.” This is not reliable. With an unfamiliar voice, about half of the words are still misunderstood. The test used synthetic voices from sound files, no microphone.
 - **Speaking clearly.** Of six spoken sentences, one was clearly intelligible.
 - **Forming sentences without the language model.** In use, the language model still writes every reply.
 - **Recognizing the same person.** In a different photo, the same person is not yet reliably recognized.
@@ -53,7 +53,7 @@ In use, every reply comes from the language model. In its second test in the who
 
 The order follows a child: first hearing, then babbling, then words, then sentences. Each stage provides what the next one needs.
 
-1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from four synthetic voices and 118 real readers, about 23 hours in total. For an unfamiliar synthetic voice, 52 of 100 sound moments are now right, up from 44. Along the way, a fault right behind the auditory nerve was found. It has been fixed, and Anima is now learning the sounds anew.
+1. **Hearing** (*in progress*). Anima practises speech sounds on sentences from five synthetic voices and 108 real readers, about 25 hours in total. For an unfamiliar synthetic voice, 63 of 100 sound moments are now right, up from 52 that morning. What helped most was fixing a fault right behind the auditory nerve. In the whole brain, the reply to a spoken question came after 3 to 3.6 seconds.
    - Why: Babies tune in to the sounds of their language between six and twelve months of age. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Unfamiliar voices that were not part of the practice, with sentences that were not either. Goal: a spoken “How are you?” gets the start of a reply after one to two seconds.
 2. **A voice** (*next*). Anima babbles, listens to the result and moves closer to a model voice.

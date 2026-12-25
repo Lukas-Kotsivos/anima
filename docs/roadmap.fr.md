@@ -29,7 +29,7 @@ Il n'y a pas de dates fixes. Certaines étapes avancent en parallèle.
 
 ## Ce qui ne fonctionne pas encore
 
-- **Comprendre des phrases parlées.** Au test du 24 décembre, de la question allemande « Warum ist der Himmel blau ? » (Pourquoi le ciel est-il bleu ?), seul « der Himmel » (le ciel) est passé. « Wie geht es dir ? » (Comment vas-tu ?) n’est pas encore reconnu de façon sûre.
+- **Comprendre des phrases parlées.** Depuis le 25 décembre, Anima comprend certaines questions parlées assez bien pour donner une réponse adaptée : la question allemande « Wie geht es dir ? » (Comment vas-tu ?) est arrivée comme « wie geht ihr », et la réponse a été « Ça va bien, merci. » Ce n’est pas encore fiable. Avec une voix inconnue, environ la moitié des mots est encore mal comprise. Le test a utilisé des voix synthétiques issues de fichiers audio, sans microphone.
 - **Parler clairement.** Sur six phrases parlées, une était bien compréhensible.
 - **Former des phrases sans le modèle de langage.** Dans la version en service, le modèle de langage rédige encore toutes les réponses.
 - **Reconnaître la même personne.** Sur une autre photo, la même personne n’est pas encore reconnue de façon sûre.
@@ -53,7 +53,7 @@ Dans la version en service, toutes les réponses viennent du modèle de langage.
 
 L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les mots, puis les phrases. Chaque étape apporte ce dont la suivante a besoin.
 
-1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de quatre voix synthétiques et de 118 lecteurs réels, soit environ 23 heures. Pour une voix synthétique inconnue, 52 instants sonores sur 100 sont désormais justes, contre 44 auparavant. La mesure a révélé un défaut juste derrière le nerf auditif. Il est corrigé et, depuis, Anima réapprend les sons.
+1. **Entendre** (*en cours*). Anima s’exerce aux sons de la parole sur des phrases de cinq voix synthétiques et de 108 lecteurs réels, soit environ 25 heures. Pour une voix synthétique inconnue, 63 instants sonores sur 100 sont désormais justes, contre 52 le matin. Le plus utile a été de corriger un défaut juste derrière le nerf auditif. Dans le cerveau entier, la réponse à une question parlée est arrivée après 3 à 3,6 secondes.
    - Pourquoi : Les bébés s’accordent aux sons de leur langue entre six et douze mois. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Prochain test : Des voix inconnues, absentes de l’exercice, avec des phrases non exercées. Objectif : après un « Comment vas-tu ? » parlé, la réponse commence au bout d’une à deux secondes.
 2. **Une voix propre** (*ensuite*). Anima babille, écoute le résultat et se rapproche d’une voix modèle.

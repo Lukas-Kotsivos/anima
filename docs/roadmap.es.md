@@ -29,7 +29,7 @@ No hay fechas fijas. Algunas etapas avanzan en paralelo.
 
 ## Lo que aún no funciona
 
-- **Entender frases habladas.** En la prueba del 24 de diciembre, de la pregunta alemana «Warum ist der Himmel blau?» (¿Por qué el cielo es azul?) solo llegó «der Himmel» (el cielo). «Wie geht es dir?» (¿Cómo estás?) aún no se reconoce con seguridad.
+- **Entender frases habladas.** Desde el 25 de diciembre Anima entiende algunas preguntas habladas lo bastante bien para dar una respuesta adecuada: la pregunta alemana «Wie geht es dir?» (¿Cómo estás?) llegó como «wie geht ihr» y la respuesta fue «Estoy bien, gracias». Aún no es fiable. Con una voz desconocida, cerca de la mitad de las palabras se entiende mal. La prueba usó voces sintéticas de archivos de sonido, sin micrófono.
 - **Hablar con claridad.** De seis frases habladas, una se entendió bien.
 - **Formar frases sin el modelo de lenguaje.** En la versión en uso, el modelo de lenguaje aún redacta todas las respuestas.
 - **Reconocer a la misma persona.** En otra foto, la misma persona aún no se reconoce con seguridad.
@@ -53,7 +53,7 @@ En la versión en uso, todas las respuestas vienen del modelo de lenguaje. En la
 
 El orden sigue al niño: primero oír, luego balbucear, luego palabras, luego frases. Cada etapa aporta lo que necesita la siguiente.
 
-1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cuatro voces sintéticas y 118 lectores reales, unas 23 horas en total. Con una voz sintética desconocida se aciertan ahora 52 de cada 100 momentos de sonido, antes eran 44. Al medirlo apareció un fallo justo detrás del nervio auditivo. Está corregido y desde entonces Anima aprende los sonidos de nuevo.
+1. **Oír** (*en curso*). Anima practica los sonidos del habla con frases de cinco voces sintéticas y 108 lectores reales, unas 25 horas en total. Con una voz sintética desconocida se aciertan ahora 63 de cada 100 momentos de sonido, por la mañana eran 52. Lo que más ayudó fue corregir un fallo justo detrás del nervio auditivo. En el cerebro completo, la respuesta a una pregunta hablada llegó tras 3 a 3,6 segundos.
    - Por qué: Los bebés se ajustan a los sonidos de su lengua entre los seis y los doce meses. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Próxima prueba: Voces desconocidas que no formaron parte de la práctica, con frases no practicadas. Objetivo: tras un «¿Cómo estás?» hablado, la respuesta empieza al cabo de uno o dos segundos.
 2. **Voz propia** (*a continuación*). Anima balbucea, escucha el resultado y se acerca a una voz modelo.

@@ -29,7 +29,7 @@ Feste Termine gibt es nicht. Manche Stufen laufen nebeneinander.
 
 ## Was noch nicht klappt
 
-- **Gesprochene Sätze verstehen.** Von „Warum ist der Himmel blau?“ kam im Test am 24. Dezember nur „der Himmel“ an. „Wie geht es dir?“ wird noch nicht zuverlässig erkannt.
+- **Gesprochene Sätze verstehen.** Einzelne gesprochene Fragen versteht Anima seit dem 25. Dezember gut genug für eine passende Antwort: „Wie geht es dir?“ kam als „wie geht ihr“ an, die Antwort war „Mir geht’s gut, danke.“ Zuverlässig ist das nicht. Bei einer fremden Stimme wird noch rund die Hälfte der Wörter falsch verstanden. Getestet wurde mit künstlichen Stimmen aus Tondateien, ohne Mikrofon.
 - **Verständlich sprechen.** Von sechs gesprochenen Sätzen war einer gut zu verstehen.
 - **Eigene Sätze bilden.** Im Einsatz formuliert das Sprachmodell noch alle Antworten.
 - **Personen wiedererkennen.** Auf einem anderen Foto wird dieselbe Person noch nicht sicher erkannt.
@@ -53,7 +53,7 @@ Im Einsatz kommen alle Antworten vom Sprachmodell. Im zweiten Test im ganzen Geh
 
 Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann Sätze. Jede Stufe liefert, was die nächste braucht.
 
-1. **Hören** (*läuft*). Anima übt Laute an Sätzen von vier künstlichen Stimmen und 118 echten Vorlesern, zusammen rund 23 Stunden. Bei einer fremden künstlichen Stimme stimmen jetzt 52 von 100 Lautmomenten, vorher waren es 44. Dabei fand sich ein Fehler gleich hinter dem Hörnerv. Er ist behoben, seitdem lernt Anima die Laute neu.
+1. **Hören** (*läuft*). Anima übt Laute an Sätzen von fünf künstlichen Stimmen und 108 echten Vorlesern, zusammen rund 25 Stunden. Bei einer fremden künstlichen Stimme stimmen jetzt 63 von 100 Lautmomenten, am Morgen waren es 52. Geholfen hat vor allem, einen Fehler gleich hinter dem Hörnerv zu beheben. Im ganzen Gehirn kam die Antwort auf eine gesprochene Frage nach 3 bis 3,6 Sekunden.
    - Warum: Babys stellen sich zwischen sechs und zwölf Monaten auf die Laute ihrer Sprache ein. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Nächster Test: Fremde Stimmen, die beim Üben nicht dabei waren, mit ungeübten Sätzen. Ziel: Auf ein gesprochenes „Wie geht es dir?“ beginnt die Antwort nach ein bis zwei Sekunden.
 2. **Eigene Stimme** (*als Nächstes*). Anima brabbelt, hört sich dabei selbst und nähert sich einer Vorbildstimme an.
