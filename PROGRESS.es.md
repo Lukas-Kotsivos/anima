@@ -4,7 +4,7 @@
 
 Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante el desarrollo y cómo se resolvieron. Las entradas llevan fecha y, cuando es posible, mediciones. Estados: *resuelto*, *en curso*, *abierto*.
 
-Última actualización: 24 de diciembre de 2026
+Última actualización: 25 de diciembre de 2026
 
 ## En curso
 
@@ -20,6 +20,8 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 
 | Fecha | Problema | Solución | Resultado | Estado |
 | --- | --- | --- | --- | --- |
+| 25 dic 2026 | Los mensajes con «no» se entendían a menudo al revés: «eso no me parece bien» contaba como alegría | una palabra negada cuenta ahora como negada al interpretar; 53 frases de ejemplo nuevas | 37 en lugar de 15 de 46 frases no practicadas bien interpretadas; en el cerebro completo, 9 de 10 mensajes | resuelto |
+| 25 dic 2026 | El oído aprendía los sonidos del habla mucho peor que un análisis de sonido sencillo con el mismo material | medido estación por estación: justo detrás del nervio auditivo, un tono más fuerte podía comunicarse como más débil que uno más suave; corregido | llegan al reconocimiento de sonidos 89 en lugar de 72 de cada 100 partes de la imagen sonora; los sonidos se aprenden de nuevo | en curso |
 | 20 dic 2026 | Los retrasos de conducción reales hicieron fallar 19 pruebas, porque sus ventanas de tiempo aún suponían conexiones sin retraso | ventanas de tiempo ajustadas para que los tiempos totales medidos en humanos sigan cumpliéndose; en el lóbulo frontal un plan cuenta ahora desde su llegada, no desde su envío | las 549 pruebas se superan; una pista tarda ahora 134 ms en evocar un recuerdo | resuelto |
 | 20 dic 2026 | Una palabra entera no podía leerse de un vistazo | no es un fallo: las letras se apiñan en el campo visual como en los humanos (Bouma 1970); Anima lee letra por letra con pequeños saltos de la mirada | se comporta como el modelo | resuelto |
 | 20 dic 2026 | Las letras aprendidas con plantillas limpias no se reconocían a través de la vía visual, porque un trazo llega allí como dos bordes | las letras se aprenden ahora con el propio ojo de Anima | 13 de 16 letras reconocidas | en curso |

@@ -4,7 +4,7 @@
 
 This page lists what is being worked on right now, which problems came up during development and how they were solved. Entries are dated and, where possible, backed by measurements. Status labels: *solved*, *in progress*, *open*.
 
-Last updated: 24 December 2026
+Last updated: 25 December 2026
 
 ## Currently in progress
 
@@ -20,6 +20,8 @@ Last updated: 24 December 2026
 
 | Date | Problem | Solution | Result | Status |
 | --- | --- | --- | --- | --- |
+| 25 Dec 2026 | Messages with “not” were often understood as the opposite: “I don’t think that is good” counted as joy | a negated word now counts as negated when the meaning is formed; 53 new example sentences | 37 instead of 15 of 46 unpractised sentences interpreted correctly; 9 of 10 messages in the whole brain | solved |
+| 25 Dec 2026 | Hearing learned speech sounds much worse than a simple sound analysis with the same training | measured station by station: right behind the auditory nerve, a louder tone could be reported weaker than a quieter one; fixed | 89 instead of 72 of 100 parts of the sound image arrive at sound recognition; the sounds are being learned anew | in progress |
 | 20 Dec 2026 | Real conduction delays made 19 tests fail, because their time windows still assumed connections without delay | time windows adjusted so that the total times measured in humans still hold; in the frontal lobe, a plan now counts from the moment it arrives, not from when it was sent | all 549 tests pass; a cue now takes 134 ms to call up a memory | solved |
 | 20 Dec 2026 | A whole word could not be read in a single glance | not a fault: letters crowd each other in the visual field, as in humans (Bouma 1970); Anima reads letter by letter with small jumps of the gaze | behaves like the model | solved |
 | 20 Dec 2026 | Letters learned from clean templates were not recognised through the visual pathway, because a stroke arrives there as two edges | letters are now learned through Anima's own eye | 13 of 16 letters recognised | in progress |

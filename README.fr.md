@@ -16,7 +16,7 @@ Le projet est mené par un chercheur indépendant et financé à titre privé. A
 
 Chaque partie du cerveau a déjà sa place dans Anima. La carte interactive du [site web](https://lukas-kotsivos.github.io) montre tous les composants et connexions, et lesquels calculent déjà.
 
-*État au 24 décembre 2026. La carte du site web montre toujours l'état actuel.*
+*État au 25 décembre 2026. La carte du site web montre toujours l'état actuel.*
 
 - **612 composants**, dont 607 calculent déjà : leur propre calcul fonctionne et est testé, mais ils ne sont pas encore reliés à tout ce avec quoi ils travaillent dans le cerveau. Aucune partie n'est encore terminée. Les parties présentes des deux côtés du cerveau comptent une fois par hémisphère ; comptées selon les parties du cerveau servant de modèle, il y en a 421.
 - **3 477 connexions**, vérifiées une à une le soir du 24 décembre : on perturbe le signal et on regarde si le récepteur change. 2 489 ont un effet démontré. Seules 84 restent inutilisées, contre 294 l’après-midi.
@@ -60,10 +60,10 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 
 ## Résultats actuels
 
-*État au 24 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal de progression](PROGRESS.fr.md).*
+*État au 25 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal de progression](PROGRESS.fr.md).*
 
-- **Le cerveau entier lit et répond.** Le 24 décembre, tous les composants ont fonctionné ensemble pour la première fois. Le soir, Anima a lu sans erreur 18 messages entièrement nouveaux ; la réponse est arrivée en moyenne 3,1 secondes après l’envoi. Le modèle de langage rédige encore les réponses.
-- **Toutes les sections calculent.** Outre la vision et la compréhension du langage, cela comprend désormais l’audition, la parole, la compréhension des autres, le cervelet, le mouvement et le corps. 1 013 tests automatiques sur 1 015 réussissent ; les deux autres concernent le fait de reconnaître une personne.
+- **Le cerveau entier lit et répond.** Le 24 décembre, tous les composants ont fonctionné ensemble pour la première fois. Le matin du 25 décembre, Anima a lu correctement 22 messages sur 23, en alternance avec un livre qu’Anima lit seulement, sans y répondre. La réponse a commencé en moyenne 3,1 secondes après l’envoi. « Ne pas » et « aucun » ont été bien interprétés dans 9 messages sur 10. Le modèle de langage rédige encore les réponses.
+- **Toutes les sections calculent.** Outre la vision et la compréhension du langage, cela comprend désormais l’audition, la parole, la compréhension des autres, le cervelet, le mouvement et le corps. Le soir du 24 décembre, 1 013 tests automatiques sur 1 015 ont réussi ; les deux autres concernent le fait de reconnaître une personne.
 - **Des temps conformes aux mesures chez l'humain.** Un mot écrit atteint le vocabulaire après 185 ms (humains : 180 à 200 ms). Une erreur de grammaire apparaît après environ 600 ms et un sens surprenant après environ 400 ms, comme dans les enregistrements du cerveau humain. Dans une phrase à double lecture, Anima prend d'abord la mauvaise lecture puis la corrige. La comparaison de nombres montre l'effet de distance connu chez l'humain, et l'intervalle entre deux locuteurs est d'environ 200 ms, comme dans la conversation humaine.
 - **Regard.** Les sauts du regard durent de 25 à 96 ms selon leur amplitude. Le délai avant un saut est d'environ 200 ms quand un point est fixé et d'environ 100 ms sinon, conformément aux données humaines.
 - **Temps de conduction réels et connexions manquantes.** Plus de 1 200 connexions portent désormais des délais mesurés chez l'humain. 18 connexions fortes issues d'une carte des fibres de 1 065 personnes manquaient dans le réseau et ont été ajoutées.

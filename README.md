@@ -16,7 +16,7 @@ The project is run by an independent researcher and is privately funded. There i
 
 Every part of the brain already has its place in Anima. The interactive map on the [website](https://lukas-kotsivos.github.io) shows all building blocks and connections and which of them already compute.
 
-*As of 24 December 2026. The map on the website always shows the current state.*
+*As of 25 December 2026. The map on the website always shows the current state.*
 
 - **612 building blocks**, 607 of them already compute: their own computation runs and is tested, but they are not yet connected to everything they work with in the brain. No part is finished yet. Parts that exist on both sides of the brain count once per hemisphere; counted by the brain parts used as models, there are 421.
 - **3,477 connections**, each checked individually on the evening of 24 December: disturb the signal and see whether the receiver changes. 2,489 are proven to have an effect. Only 84 are still unused, down from 294 that afternoon.
@@ -60,10 +60,10 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 
 ## Current results
 
-*As of 24 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
+*As of 25 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
 
-- **The whole brain reads and replies.** On 24 December all blocks ran together for the first time. That evening Anima read 18 completely new messages without error; the reply came 3.1 seconds after sending on average. The language model still phrases the replies.
-- **All sections compute.** Besides seeing and understanding language, this now includes hearing, speaking, understanding others, the cerebellum, movement and the body. 1,013 of 1,015 automated tests pass; the remaining two concern recognizing a person again.
+- **The whole brain reads and replies.** On 24 December all blocks ran together for the first time. On the morning of 25 December Anima read 22 of 23 messages correctly, in turn with a book that Anima only reads and does not reply to. The reply began 3.1 seconds after sending on average. “Not” and “no” were understood correctly in 9 of 10 messages. The language model still phrases the replies.
+- **All sections compute.** Besides seeing and understanding language, this now includes hearing, speaking, understanding others, the cerebellum, movement and the body. 1,013 of 1,015 automated tests passed on the evening of 24 December; the remaining two concern recognizing a person again.
 - **Timings match human measurements.** A written word reaches the vocabulary after 185 ms (humans: 180 to 200 ms). A grammatical error shows up after about 600 ms and a surprising meaning after about 400 ms, as in recordings from the human brain. In a garden-path sentence Anima first takes the wrong reading and then corrects it. Comparing numbers shows the distance effect known from people, and the gap between two speakers is about 200 ms, as in human conversation.
 - **Gaze.** Eye jumps take 25 to 96 ms depending on their size. The delay before a jump is about 200 ms when a point is being fixated and about 100 ms when it is not, matching human data.
 - **Real conduction times and missing connections.** More than 1,200 connections now carry delays measured in humans. 18 strong connections from a fibre map of 1,065 people were missing from the network and have been added.

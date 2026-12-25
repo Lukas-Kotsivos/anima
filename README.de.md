@@ -16,7 +16,7 @@ Das Projekt wird von einem unabhängigen Forscher betrieben und privat finanzier
 
 Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte auf der [Webseite](https://lukas-kotsivos.github.io/de.html) zeigt alle Bausteine und Verbindungen und welche davon schon rechnen.
 
-*Stand 24. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
+*Stand 25. Dezember 2026. Die Karte auf der Webseite zeigt immer den aktuellen Stand.*
 
 - **612 Bausteine**, davon rechnen 607 schon: Ihr eigener Rechenschritt läuft und wird getestet, sie sind aber noch nicht mit allem verbunden, mit dem sie im Gehirn zusammenarbeiten. Fertig ist noch kein Teil. Teile, die es auf beiden Seiten des Gehirns gibt, zählen je Hälfte; nach Hirnteilen als Vorbild gezählt sind es 421.
 - **3.477 Verbindungen**, am Abend des 24. Dezember jede einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.489 wirken nachweislich. Nur noch 84 werden nicht genutzt, am Nachmittag waren es 294.
@@ -60,10 +60,10 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 
 ## Aktuelle Ergebnisse
 
-*Stand 24. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
+*Stand 25. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
 
-- **Das ganze Gehirn liest und antwortet.** Am 24. Dezember liefen alle Bausteine zum ersten Mal gemeinsam. Am Abend las Anima 18 ganz neue Nachrichten fehlerfrei, die Antwort kam im Mittel 3,1 Sekunden nach dem Absenden. Die Antworten formuliert noch das Sprachmodell.
-- **Alle Abschnitte rechnen.** Neben Sehen und Sprachverstehen gehören jetzt auch Hören, Sprechen, Andere verstehen, Kleinhirn, Bewegung und Körper dazu. 1.013 von 1.015 automatischen Prüfungen sind bestanden, die zwei übrigen betreffen das Wiedererkennen einer Person.
+- **Das ganze Gehirn liest und antwortet.** Am 24. Dezember liefen alle Bausteine zum ersten Mal gemeinsam. Am Morgen des 25. Dezember las Anima 22 von 23 Nachrichten richtig, im Wechsel mit einem Buch, das Anima nur liest und nicht beantwortet. Die Antwort begann im Mittel 3,1 Sekunden nach dem Absenden. „Nicht“ und „kein“ wurden bei 9 von 10 Nachrichten richtig gedeutet. Die Antworten formuliert noch das Sprachmodell.
+- **Alle Abschnitte rechnen.** Neben Sehen und Sprachverstehen gehören jetzt auch Hören, Sprechen, Andere verstehen, Kleinhirn, Bewegung und Körper dazu. 1.013 von 1.015 automatischen Prüfungen waren am Abend des 24. Dezember bestanden, die zwei übrigen betreffen das Wiedererkennen einer Person.
 - **Zeiten wie beim Menschen gemessen.** Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms (Mensch: 180 bis 200 ms). Ein Satzbaufehler zeigt sich nach etwa 600 ms, eine überraschende Bedeutung nach etwa 400 ms, wie in Messungen am menschlichen Gehirn. Bei einem Holzweg-Satz nimmt Anima erst die falsche Lesart und berichtigt sie dann. Beim Vergleichen von Zahlen zeigt sich der vom Menschen bekannte Abstandseffekt, und die Lücke zwischen zwei Sprechern liegt bei etwa 200 ms, wie im Gespräch zwischen Menschen.
 - **Blick.** Blicksprünge dauern je nach Weite 25 bis 96 ms. Die Verzögerung vor einem Sprung liegt bei etwa 200 ms, wenn ein Punkt fixiert wird, und bei etwa 100 ms ohne, passend zu Messungen am Menschen.
 - **Echte Laufzeiten und fehlende Verbindungen.** Mehr als 1.200 Verbindungen tragen jetzt am Menschen gemessene Verzögerungen. 18 starke Verbindungen aus einer Faserkarte von 1.065 Menschen fehlten im Netz und sind ergänzt.

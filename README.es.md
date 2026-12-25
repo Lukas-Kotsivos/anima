@@ -16,7 +16,7 @@ El proyecto lo lleva a cabo un investigador independiente y se financia de forma
 
 Cada parte del cerebro ya tiene su lugar en Anima. El mapa interactivo del [sitio web](https://lukas-kotsivos.github.io) muestra todos los componentes y conexiones y cuáles ya calculan.
 
-*Estado: 24 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
+*Estado: 25 de diciembre de 2026. El mapa del sitio web muestra siempre el estado actual.*
 
 - **612 componentes**, 607 de ellos ya calculan: su propio cálculo funciona y se prueba, pero aún no están conectados con todo aquello con lo que trabajan en el cerebro. Ninguna parte está terminada todavía. Las partes que existen en ambos lados del cerebro cuentan una vez por hemisferio; contadas por las partes del cerebro que sirven de modelo, son 421.
 - **3.477 conexiones**, comprobadas una por una en la noche del 24 de diciembre: se altera la señal y se observa si cambia el receptor. 2.489 tienen un efecto demostrado. Solo 84 siguen sin usarse; por la tarde eran 294.
@@ -60,10 +60,10 @@ Anima es un intento de construir exactamente este tipo de IA. Cómo lo lleva a l
 
 ## Resultados actuales
 
-*Estado: 24 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
+*Estado: 25 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
 
-- **El cerebro completo lee y responde.** El 24 de diciembre todos los componentes funcionaron juntos por primera vez. Esa noche Anima leyó sin errores 18 mensajes totalmente nuevos; la respuesta llegó de media 3,1 segundos después del envío. El modelo de lenguaje aún redacta las respuestas.
-- **Todas las secciones calculan.** Además de la visión y la comprensión del lenguaje, ahora también el oído, el habla, comprender a los demás, el cerebelo, el movimiento y el cuerpo. Se superan 1.013 de 1.015 pruebas automáticas; las dos restantes se refieren a volver a reconocer a una persona.
+- **El cerebro completo lee y responde.** El 24 de diciembre todos los componentes funcionaron juntos por primera vez. En la mañana del 25 de diciembre Anima leyó correctamente 22 de 23 mensajes, alternados con un libro que Anima solo lee y no responde. La respuesta empezó de media 3,1 segundos después del envío. «No» y «ningún» se interpretaron bien en 9 de 10 mensajes. El modelo de lenguaje aún redacta las respuestas.
+- **Todas las secciones calculan.** Además de la visión y la comprensión del lenguaje, ahora también el oído, el habla, comprender a los demás, el cerebelo, el movimiento y el cuerpo. En la noche del 24 de diciembre se superaron 1.013 de 1.015 pruebas automáticas; las dos restantes se refieren a volver a reconocer a una persona.
 - **Tiempos como los medidos en humanos.** Una palabra escrita llega al vocabulario tras 185 ms (humanos: 180 a 200 ms). Un error gramatical aparece tras unos 600 ms y un significado sorprendente tras unos 400 ms, como en registros del cerebro humano. En una frase de vía muerta, Anima toma primero la lectura equivocada y luego la corrige. Al comparar números aparece el efecto de distancia conocido en las personas, y la pausa entre dos hablantes es de unos 200 ms, como en la conversación humana.
 - **Mirada.** Los saltos de la mirada duran de 25 a 96 ms según su amplitud. El retraso antes de un salto es de unos 200 ms cuando se fija un punto y de unos 100 ms cuando no, en línea con los datos humanos.
 - **Tiempos de conducción reales y conexiones que faltaban.** Más de 1.200 conexiones llevan ahora retrasos medidos en humanos. Faltaban en la red 18 conexiones fuertes de un mapa de fibras de 1.065 personas y se han añadido.
