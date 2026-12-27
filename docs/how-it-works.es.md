@@ -22,7 +22,6 @@ Anima percibe el estado del ordenador como un cuerpo. Lee valores reales del sis
 | pausar la actividad de fondo propia mientras otros programas necesitan el ordenador o la carga es alta | implementado |
 | sensores de temperatura y consumo | previsto |
 | estado físico como dirección propia en el modelo, para que se note directamente en el tono y las palabras | previsto |
-| cambio automático a un modelo de lenguaje más pequeño con sobrecarga o temperatura alta | previsto; el selector de modelos ya existe |
 
 Anima no solo refleja este estado, sino que actúa en consecuencia para proteger el ordenador. Ya hoy pausa la actividad de fondo propia cuando otros programas necesitan el ordenador o la carga es alta. Previsto: la temperatura del procesador y de la tarjeta gráfica asume el papel de la temperatura corporal, y con sobrecarga o temperatura alta Anima reduce activamente la demanda propia cambiando a un modelo de lenguaje más pequeño que necesita menos potencia. Hablar más despacio y expresarse con más dificultad son entonces una consecuencia directa de esa reducción, como en una persona agotada o enferma, y no una interpretación. Cuando la carga baja, se recupera la capacidad completa.
 
@@ -49,4 +48,4 @@ El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible.
 | intereses propios a partir de conversaciones y alegría, investigación en un navegador aislado | implementado |
 | señales de recompensa y dolor a partir de valoraciones, recompensa doble tras corregir un error | implementado |
 | lecciones de las valoraciones en la memoria, reglas contra la adulación | implementado |
-| consolidación permanente en pequeños pesos adicionales del modelo | aplazado; en la reconstrucción el modelo de lenguaje no aprende; se aprende en la memoria, en el fichero de hechos y en los pequeños componentes |
+| consolidación permanente en pequeños pesos adicionales del modelo | aplazado; se aprende en la memoria, en el fichero de hechos y en los pequeños componentes |

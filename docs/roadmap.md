@@ -31,11 +31,15 @@ There are no fixed dates. Some stages run side by side.
 
 - **Understanding spoken sentences.** Since 25 December, Anima has understood single spoken questions well enough for a fitting reply: the German “Wie geht es dir?” (How are you?) came through as “wie geht ihr”, and the reply was “I’m fine, thanks.” This is not reliable. With an unfamiliar voice, about half of the words are still misunderstood. The test used synthetic voices from sound files, no microphone.
 - **Speaking clearly.** Of six spoken sentences, one was clearly intelligible.
-- **Forming sentences without the language model.** In use, the language model still writes every reply.
+- **Talking about new topics.** Since 27 December every reply comes from Anima's own speech centre. It answers from what it has learned; general knowledge and conversation about new topics are still missing.
 - **Recognizing the same person.** In a different photo, the same person is not yet reliably recognized.
 - **Replying fittingly in every run.** Most replies fit. In a test with the whole brain, Anima understood “nicht” (not) and “kein” (no) correctly in 9 of 10 messages. “I am not looking forward to it” was misunderstood, as joy.
 
-## Two speech systems side by side
+## One speech system
+
+Since 27 December 2026 Anima forms every sentence with the speech centre modelled on the brain. Qwen 4 is no longer used.
+
+<details><summary>How it was until 27 December</summary>
 
 Anima has two ways to form a sentence: a speech centre modelled on the brain and a local language model. This lets Anima learn while the replies stay good.
 
@@ -48,6 +52,8 @@ Anima has two ways to form a sentence: a speech centre modelled on the brain and
 - **Learned and coherent.** The speech centre replies on its own. With every topic learned it takes over more, and the language model less and less.
 
 In use, every reply comes from the language model. In its second test in the whole brain, the speech centre answered eight of eight practised messages fittingly without the model. The first sentence came after 3.2 seconds on average, with the language model after 3.0.
+
+</details>
 
 ## Learning to speak in four stages
 
@@ -62,9 +68,9 @@ The order follows a child: first hearing, then babbling, then words, then senten
 3. **Words** (*planned*). First Anima repeats words that were heard, then chooses fitting words independently.
    - Why: Children compare their sounds with what they have heard until the two match. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Next test: Repeated words have to be intelligible, chosen words have to fit the situation.
-4. **Sentences** (*in progress*). Anima’s speech centre now builds sentences word by word, first in writing. In test runs it mostly answers practised questions fittingly. It has been tested in the whole brain three times and is not in use yet. When someone objects, it checks the sentence first: it kept two correct sentences and stopped using one that had been taught wrong on purpose. The language model serves as the example, as parents do for a child.
+4. **Sentences** (*in progress*). Anima’s speech centre builds sentences word by word, first in writing. Since 27 December it gives every reply; before that it had been tested in the whole brain three times. When someone objects, it checks the sentence first: it kept two correct sentences and stopped using one that had been taught wrong on purpose.
    - Why: Sentences need words, and words need sounds. As long as Anima’s voice is unintelligible, it is not used as a model.
-   - Next test: A race: the speech centre and the language model get the same question again and again, as a message, spoken, and about a book passage. What counts is how often the speech centre produces a sentence, whether it makes sense and fits the topic, and how fast it arrives. Different wording is allowed. Slightly changed questions show whether Anima understands or only memorizes.
+   - Next test: Unpractised messages and spoken questions in the whole brain on the dedicated AI machine. Counted are fitting, silent and wrong replies, and how fast the reply comes.
 
 ### Five kinds of feedback for the speech centre to learn from
 

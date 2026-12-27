@@ -6,7 +6,7 @@
 
 Woran gerade gearbeitet wird, gefundene Probleme und ihre Lösungen: [Arbeitsstand](PROGRESS.de.md)
 
-Anima ist eine persönliche KI, die ihrem Nutzer gehört, auf dem eigenen Rechner läuft, hilft, Manipulation zu erkennen, und warnt statt zu verweigern. Die Entscheidung bleibt immer beim Menschen. Anima wird als Rechenmodell des ganzen menschlichen Gehirns neu aufgebaut, Region für Region: Wahrnehmung, Gefühl, Gedächtnis, Abwägen und Entscheiden geschehen jeweils in eigenen Bausteinen, jeder ein Rechenschritt nach dem Vorbild eines bestimmten Hirnteils. Ein Sprachmodell übernimmt nur die Rolle des Sprachzentrums. Cloud-Dienste sind nicht nötig (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md)).
+Anima ist eine persönliche KI, die ihrem Nutzer gehört, auf dem eigenen Rechner läuft, hilft, Manipulation zu erkennen, und warnt statt zu verweigern. Die Entscheidung bleibt immer beim Menschen. Anima wird als Rechenmodell des ganzen menschlichen Gehirns neu aufgebaut, Region für Region: Wahrnehmung, Gefühl, Gedächtnis, Abwägen und Entscheiden geschehen jeweils in eigenen Bausteinen, jeder ein Rechenschritt nach dem Vorbild eines bestimmten Hirnteils. Auch die Sprache übernimmt ein eigenes, dem Gehirn nachgebautes Sprachzentrum. Cloud-Dienste sind nicht nötig (siehe [Neuaufbau nach Gehirn-Vorbild](docs/brain-rebuild.de.md)).
 
 **Webseite:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), mit der Live-Karte des Gehirnnetzes, auf Englisch und Deutsch.
 
@@ -22,7 +22,7 @@ Jeder Teil des Gehirns hat in Anima schon seinen Platz. Die interaktive Karte au
 - **3.477 Verbindungen**, am Abend des 24. Dezember jede einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.489 wirken nachweislich. Nur noch 84 werden nicht genutzt, am Nachmittag waren es 294.
 - **Echte Laufzeiten.** Wo es Messungen am Menschen gibt, trägt eine Verbindung die dort gemessene Verzögerung: Laufzeit entlang der Faser plus Umschaltzeit an der Synapse. Das gilt inzwischen für mehr als 1.200 Verbindungen.
 - Nur 5 Bausteine sind noch bloß **angelegt** und liefern einen Ruhewert: Animas sichtbares Gesicht und vier technische Teile.
-- **Zwei Hälften.** Das Sprachmodell sitzt nur links. Die rechte Hälfte ist bewusst kein Sprachmodell; sie übernimmt Tonfall, Stimme, Melodie und Gesichter.
+- **Zwei Hälften.** Das Sprachzentrum sitzt nur links. Die rechte Hälfte übernimmt Tonfall, Stimme, Melodie und Gesichter.
 - Grundlage sind mehr als 800 Studien und Fachbücher; fast jede Verbindung in der Karte nennt ihre Quelle. Der vollständige Aufbau ist als Stand der Technik in der [technischen Offenlegung](docs/technical-disclosure.md) veröffentlicht ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Warum Anima
@@ -49,12 +49,12 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 
 ## Schwerpunkte
 
-- **Gefühle entstehen in eigenen Hirnregionen.** Gefühle sind weder Anweisungen an das Sprachmodell noch eine Steuerung des Modells. Sie entstehen in eigenen Bausteinen, etwa den Kernen des Mandelkerns und der Inselrinde, und wirken auf Aufmerksamkeit, Gedächtnis und Entscheidungen wie im Gehirn.
+- **Gefühle entstehen in eigenen Hirnregionen.** Gefühle sind weder Anweisungen an ein Sprachmodell noch die Steuerung eines Modells. Sie entstehen in eigenen Bausteinen, etwa den Kernen des Mandelkerns und der Inselrinde, und wirken auf Aufmerksamkeit, Gedächtnis und Entscheidungen wie im Gehirn.
 - **Lesen wie ein Mensch.** Getippter Text ist für Anima ein Bild. Er durchläuft die ganze Sehbahn, von den Lichtzellen der Netzhaut bis zum Feld, das Wortformen erkennt. Eine Abkürzung in die Sprache gibt es nicht: Anima liest Buchstabe für Buchstabe mit kleinen Blicksprüngen, wie Menschen.
 - **Fenster im Sehfeld.** Mit [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) sieht Anima Chat, Browser und Dokumente als schwebende Fenster im Sehfeld und öffnet, schließt und verschiebt sie selbst. Ihr Ton erreicht direkt das Innenohr.
 - **Zeitverlauf wie im Gehirn.** Signale brauchen Zeit, und die Verbindungen tragen die am Menschen gemessenen Verzögerungen. Abläufe dauern deshalb so lange wie beim Menschen: Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms.
 - **Gedächtnis über den Hippocampus.** Erlebnisse werden über den Hippocampus gespeichert und im Schlaf gefestigt. Die Hirnrinde allein kann sie erst nach zwei Nächten abrufen, wie im Gehirn.
-- **Zwei Hälften und ein Balken.** Jede Hälfte hat eigene Bausteine. Sie tauschen sich nur über den Balken aus, und das Sprachmodell sitzt nur links.
+- **Zwei Hälften und ein Balken.** Jede Hälfte hat eigene Bausteine. Sie tauschen sich nur über den Balken aus, und das Sprachzentrum sitzt nur links.
 - **Selbstkorrektur auf eigener Spur.** Im laufenden System prüft Anima Antworten, die der Nutzer als falsch markiert hat, in Pausen nach und meldet sich mit einer besseren Antwort oder erklärt, warum die ursprüngliche stimmt. Der Mechanismus ist auch als eigenes Projekt verfügbar: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
 - **Normale Hardware.** Ausgelegt für einen Heim-PC; das laufende System läuft auf einem mit 32 GB Arbeitsspeicher und einer Grafikkarte mit 12 GB.
 
@@ -62,7 +62,7 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 
 *Stand 25. Dezember 2026. Dieser Abschnitt zeigt nur den neuesten Stand; frühere Ergebnisse stehen unter [Messwerte](docs/measurements.de.md) und im [Arbeitsstand](PROGRESS.de.md).*
 
-- **Das ganze Gehirn liest und antwortet.** Am 24. Dezember liefen alle Bausteine zum ersten Mal gemeinsam. Am Morgen des 25. Dezember las Anima 22 von 23 Nachrichten richtig, im Wechsel mit einem Buch, das Anima nur liest und nicht beantwortet. Die Antwort begann im Mittel 3,1 Sekunden nach dem Absenden. „Nicht“ und „kein“ wurden bei 9 von 10 Nachrichten richtig gedeutet. Die Antworten formuliert noch das Sprachmodell.
+- **Das ganze Gehirn liest und antwortet.** Am 24. Dezember liefen alle Bausteine zum ersten Mal gemeinsam. Am Morgen des 25. Dezember las Anima 22 von 23 Nachrichten richtig, im Wechsel mit einem Buch, das Anima nur liest und nicht beantwortet. Die Antwort begann im Mittel 3,1 Sekunden nach dem Absenden. „Nicht“ und „kein“ wurden bei 9 von 10 Nachrichten richtig gedeutet. Seit dem 27. Dezember formuliert Animas eigenes Sprachzentrum alle Antworten, Qwen 4 wird nicht mehr genutzt.
 - **Alle Abschnitte rechnen.** Neben Sehen und Sprachverstehen gehören jetzt auch Hören, Sprechen, Andere verstehen, Kleinhirn, Bewegung und Körper dazu. 1.013 von 1.015 automatischen Prüfungen waren am Abend des 24. Dezember bestanden, die zwei übrigen betreffen das Wiedererkennen einer Person.
 - **Zeiten wie beim Menschen gemessen.** Ein geschriebenes Wort erreicht den Wortschatz nach 185 ms (Mensch: 180 bis 200 ms). Ein Satzbaufehler zeigt sich nach etwa 600 ms, eine überraschende Bedeutung nach etwa 400 ms, wie in Messungen am menschlichen Gehirn. Bei einem Holzweg-Satz nimmt Anima erst die falsche Lesart und berichtigt sie dann. Beim Vergleichen von Zahlen zeigt sich der vom Menschen bekannte Abstandseffekt, und die Lücke zwischen zwei Sprechern liegt bei etwa 200 ms, wie im Gespräch zwischen Menschen.
 - **Blick.** Blicksprünge dauern je nach Weite 25 bis 96 ms. Die Verzögerung vor einem Sprung liegt bei etwa 200 ms, wenn ein Punkt fixiert wird, und bei etwa 100 ms ohne, passend zu Messungen am Menschen.
@@ -83,7 +83,7 @@ Anima ist der Versuch, genau so eine KI zu bauen. Wie das Projekt das umsetzt, b
 | Hören | vom Außenohr bis zur Hörrinde und zum Erkennen von Wörtern; für sich verfügbar als [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | rechnet |
 | Sprechen, Andere verstehen | vom Planen bis zu Atmung, Kehlkopf, Zunge und Lippen; Mimik, Gesten und was der andere weiß | rechnet |
 | Kleinhirn, Bewegung, Körper | Kleinhirn mit Lehrsignalen, Rückenmark mit Dehnungsreflex und Lagesinn | rechnet |
-| Sprachmodell | Qwen 4, lokal; nur das Sprachzentrum links | in Betrieb |
+| Sprachzentrum | eigenes, nach den Sprachzentren des Gehirns; nur links | in Betrieb seit 27.12.2026 |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | Programmfenster im Sehfeld, Ton am Innenohr | rechnet |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | geschriebener Text direkt in den Wortschatz | angelegt, abgeschaltet |
 
@@ -123,6 +123,6 @@ Anima und die Schwesterprojekte dürfen von Privatpersonen und für die Forschun
 - Texte, Bilder und Essay: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Quellcode dieses Projekts und seiner Schwesterprojekte: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
 - Begründung: Die Arbeit soll Menschen und der Forschung nützen und nicht zum Geldverdienen ausgenutzt werden.
 - Weil kommerzielle Nutzung ausgeschlossen ist, ist das kein Open Source im strengen Sinn der Open Source Initiative, sondern ein frei zugängliches, nichtkommerzielles Projekt. Eine Lizenz legt die rechtlichen Regeln fest; Missbrauch technisch verhindern kann sie nicht.
-- Fremde Bestandteile wie Qwen 4 (Apache-Lizenz 2.0) oder llama.cpp (MIT-Lizenz) behalten ihre eigenen Lizenzen.
+- Fremde Bestandteile behalten ihre eigenen Lizenzen.
 
 Einzelheiten und Übersetzungen: [LICENSE.md](LICENSE.md).

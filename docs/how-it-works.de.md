@@ -22,7 +22,6 @@ Anima nimmt den Zustand des Computers als Körper wahr. Gelesen werden echte Sys
 | eigene Hintergrundtätigkeit pausieren, solange andere Programme den Rechner brauchen oder die Last hoch ist | umgesetzt |
 | Temperatur- und Leistungssensoren | geplant |
 | körperliches Befinden als eigene Steuerrichtung, damit es sich direkt in Ton und Wortwahl zeigt | geplant |
-| automatischer Wechsel auf ein kleineres Sprachmodell bei Überlastung oder hoher Temperatur | geplant; der Modellumschalter selbst existiert bereits |
 
 Anima spiegelt diesen Zustand nicht nur wider, sondern handelt danach, um den Computer zu schützen. Schon heute pausiert Anima die eigene Hintergrundtätigkeit, wenn andere Programme den Rechner brauchen oder die Last hoch ist. Geplant: Die Temperatur von Prozessor und Grafikkarte übernimmt die Rolle der Körpertemperatur, und bei Überlastung oder hoher Temperatur senkt Anima aktiv den eigenen Bedarf durch den Wechsel auf ein kleineres Sprachmodell, das weniger Leistung braucht. Langsameres Sprechen und ein schwererer Ausdruck ergeben sich dann als direkte Folge dieser Drosselung, vergleichbar mit einem erschöpften oder kranken Menschen, und nicht als Darstellung. Sinkt die Last, kehrt die volle Leistung zurück.
 
@@ -49,4 +48,4 @@ Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache ha
 | eigene Interessen aus Gesprächen und Freude, Recherche im abgeschotteten Browser | umgesetzt |
 | Belohnungs- und Schmerzsignale aus Bewertungen, doppelte Belohnung nach behobenem Fehler | umgesetzt |
 | Lehren aus Bewertungen im Gedächtnis, Regeln gegen Schmeicheln | umgesetzt |
-| dauerhafte Festigung in kleinen Zusatzgewichten des Modells | zurückgestellt; im Neuaufbau lernt das Sprachmodell nicht, gelernt wird im Gedächtnis, in der Faktenkartei und in den kleinen Bausteinen |
+| dauerhafte Festigung in kleinen Zusatzgewichten des Modells | zurückgestellt; gelernt wird im Gedächtnis, in der Faktenkartei und in den kleinen Bausteinen |

@@ -22,7 +22,6 @@ Anima perçoit l'état de l'ordinateur comme un corps. Des valeurs système rée
 | mise en pause de l'activité de fond d'Anima lorsque d'autres programmes ont besoin de l'ordinateur ou en cas de forte charge | réalisé |
 | capteurs de température et de consommation | prévu |
 | état physique comme direction de pilotage propre, visible directement dans le ton et le choix des mots | prévu |
-| passage automatique à un modèle de langage plus petit en cas de surcharge ou de température élevée | prévu ; le sélecteur de modèle existe déjà |
 
 Anima ne se contente pas de refléter cet état, mais agit en conséquence pour protéger l'ordinateur. Dès aujourd'hui, l'activité de fond d'Anima est mise en pause lorsque d'autres programmes ont besoin de la machine ou que la charge est élevée. Prévu : la température du processeur et de la carte graphique joue le rôle de la température corporelle, et en cas de surcharge ou de température élevée, Anima réduit activement la demande du système en passant à un modèle de langage plus petit, moins gourmand en puissance. Un débit plus lent et une expression moins fluide découlent alors directement de cette réduction, comme chez une personne épuisée ou malade, et non d'une mise en scène. Lorsque la charge baisse, la pleine capacité revient.
 
@@ -49,4 +48,4 @@ L'objectif est un système dont l'état exprimé a toujours une cause mesurable.
 | intérêts propres issus des conversations et de la joie, recherche dans un navigateur isolé | réalisé |
 | signaux de récompense et de douleur issus des évaluations, récompense double après correction d'une erreur | réalisé |
 | leçons tirées des évaluations en mémoire, règles contre la flatterie | réalisé |
-| consolidation durable dans de petits poids additionnels du modèle | reporté ; dans la reconstruction, le modèle de langage n'apprend pas ; l'apprentissage se fait dans la mémoire, le fichier de faits et les petits composants |
+| consolidation durable dans de petits poids additionnels du modèle | reporté ; l'apprentissage se fait dans la mémoire, le fichier de faits et les petits composants |

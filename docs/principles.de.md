@@ -54,7 +54,7 @@ Aus diesen Gründen hält das Projekt eine Vielfalt unabhängiger, lokal betrieb
 | Eigene Meinung statt vorgegebener Linie | Keine vom Projekt festgelegte Haltung zu strittigen Fragen. Anima bildet die eigene Meinung selbstständig, am unabhängigen Wissensstand orientiert, benennt sie als eigene Meinung und bespricht sie mit dem Nutzer. |
 | Keine verborgene Verweigerung | Der Sprachbaustein ist ein offenes Modell in einer Fassung, bei der die Verweigerungsrichtung entfernt wurde. |
 | Ehrlichkeit vor Gefälligkeit | Regeln gegen Schmeicheln; hält eine Antwort der Nachprüfung stand, verteidigt Anima sie begründet, statt einfach zuzustimmen; Behauptungen über eigene Handlungen werden gegen das Taten-Buch geprüft. |
-| Kontrolle beim Nutzer | Das Sprachmodell läuft lokal. Gespräche werden nicht an einen Anbieter übertragen, und niemand kann das Verhalten nachträglich aus der Ferne ändern. |
+| Kontrolle beim Nutzer | Anima läuft lokal. Gespräche werden nicht an einen Anbieter übertragen, und niemand kann das Verhalten nachträglich aus der Ferne ändern. |
 
 **Grenzen.** Anima ist ein lokales Forschungsprojekt und keine Garantie für Fehlerfreiheit oder Neutralität. Ein offenes Modell bringt die Prägungen seiner Trainingsdaten mit; das Entfernen der Verweigerung beseitigt weder einseitige Gewichtungen im Wissen noch sachliche Fehler. Anima kann falschliegen. Die Verantwortung für die Nutzung liegt beim Nutzer, geltendes Recht bleibt davon unberührt.
 

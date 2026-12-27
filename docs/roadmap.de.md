@@ -31,11 +31,15 @@ Feste Termine gibt es nicht. Manche Stufen laufen nebeneinander.
 
 - **Gesprochene Sätze verstehen.** Einzelne gesprochene Fragen versteht Anima seit dem 25. Dezember gut genug für eine passende Antwort: „Wie geht es dir?“ kam als „wie geht ihr“ an, die Antwort war „Mir geht’s gut, danke.“ Zuverlässig ist das nicht. Bei einer fremden Stimme wird noch rund die Hälfte der Wörter falsch verstanden. Getestet wurde mit künstlichen Stimmen aus Tondateien, ohne Mikrofon.
 - **Verständlich sprechen.** Von sechs gesprochenen Sätzen war einer gut zu verstehen.
-- **Eigene Sätze bilden.** Im Einsatz formuliert das Sprachmodell noch alle Antworten.
+- **Über Neues sprechen.** Seit dem 27. Dezember kommen alle Antworten vom eigenen Sprachzentrum. Es antwortet aus dem, was es gelernt hat; Allgemeinwissen und Gespräche über neue Themen fehlen noch.
 - **Personen wiedererkennen.** Auf einem anderen Foto wird dieselbe Person noch nicht sicher erkannt.
 - **Bei jedem Lauf passend antworten.** Die meisten Antworten passen. „Nicht“ und „kein“ deutete Anima im Test mit dem ganzen Gehirn bei 9 von 10 Nachrichten richtig. Falsch verstanden wurde „ich freue mich nicht darauf“, nämlich als Freude.
 
-## Zwei Sprachsysteme nebeneinander
+## Ein Sprachsystem
+
+Seit dem 27. Dezember 2026 bildet Anima jeden Satz mit dem nach dem Gehirn nachgebauten Sprachzentrum. Qwen 4 wird nicht mehr genutzt.
+
+<details><summary>So war es bis zum 27. Dezember</summary>
 
 Anima hat zwei Wege, einen Satz zu bilden: ein nach dem Gehirn nachgebautes Sprachzentrum und ein lokales Sprachmodell. So kann Anima lernen, während die Antworten trotzdem gut bleiben.
 
@@ -48,6 +52,8 @@ Anima hat zwei Wege, einen Satz zu bilden: ein nach dem Gehirn nachgebautes Spra
 - **Gelernt und stimmig.** Das Sprachzentrum antwortet von selbst. Mit jedem gelernten Thema übernimmt es mehr, das Sprachmodell immer weniger.
 
 Im Einsatz kommen alle Antworten vom Sprachmodell. Im zweiten Test im ganzen Gehirn beantwortete das Sprachzentrum acht von acht geübten Nachrichten selbst und passend. Der erste Satz kam im Mittel nach 3,2 Sekunden, beim Sprachmodell nach 3,0.
+
+</details>
 
 ## Sprechen lernen in vier Stufen
 
@@ -62,9 +68,9 @@ Die Reihenfolge folgt dem Kind: erst hören, dann brabbeln, dann Wörter, dann S
 3. **Wörter** (*geplant*). Zuerst spricht Anima gehörte Wörter nach, danach wählt Anima selbst passende Wörter aus.
    - Warum: Kinder gleichen ihre Laute mit dem Gehörten ab, bis beides übereinstimmt. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Nächster Test: Nachgesprochene Wörter müssen verständlich sein, selbst gewählte müssen zur Lage passen.
-4. **Eigene Sätze** (*läuft*). Das eigene Sprachzentrum setzt Sätze jetzt Wort für Wort selbst zusammen, zuerst schriftlich. Geübte Fragen beantwortet es in Testläufen meist passend. Im ganzen Gehirn ist es dreimal getestet, im Einsatz ist es noch nicht. Widerspricht jemand, prüft es den Satz erst: Zwei richtige Sätze behielt es, einen mit Absicht falsch gelehrten benutzte es danach nicht mehr. Das Sprachmodell ist dabei das Vorbild, so wie Eltern für ein Kind.
+4. **Eigene Sätze** (*läuft*). Das eigene Sprachzentrum setzt Sätze Wort für Wort selbst zusammen, zuerst schriftlich. Seit dem 27. Dezember gibt es alle Antworten, davor war es dreimal im ganzen Gehirn getestet. Widerspricht jemand, prüft es den Satz erst: Zwei richtige Sätze behielt es, einen mit Absicht falsch gelehrten benutzte es danach nicht mehr.
    - Warum: Sätze brauchen Wörter, und Wörter brauchen Laute. Solange die eigene Stimme unverständlich ist, dient sie nicht als Vorbild.
-   - Nächster Test: Ein Wettlauf: Eigenes Sprachzentrum und Sprachmodell bekommen immer wieder dieselbe Frage, als Nachricht, gesprochen und zu einem Buchtext. Gezählt wird, wie oft ein eigener Satz kommt, ob er Sinn ergibt, zum Thema passt und wie schnell er da ist. Andere Worte sind erlaubt. Leicht veränderte Fragen zeigen, ob Anima versteht oder nur auswendig lernt.
+   - Nächster Test: Ungeübte Nachrichten und gesprochene Fragen im ganzen Gehirn auf der Workstation. Gezählt werden passende, stille und falsche Antworten und wie schnell die Antwort kommt.
 
 ### Fünf Rückmeldungen, aus denen das Sprachzentrum lernen soll
 

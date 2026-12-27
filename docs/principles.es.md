@@ -54,7 +54,7 @@ Por estos motivos, el proyecto considera necesaria una diversidad de sistemas de
 | Opinión propia en lugar de una línea predeterminada | El proyecto no fija ninguna postura sobre cuestiones controvertidas. Anima elabora la opinión de forma autónoma, orientada al estado independiente del conocimiento, la presenta como opinión propia y la comenta con el usuario. |
 | Sin negativas ocultas | El componente de lenguaje es un modelo abierto en una versión de la que se ha eliminado la dirección de negativa. |
 | Honestidad antes que complacencia | Reglas contra la adulación; si una respuesta resiste la verificación, Anima la defiende con argumentos en lugar de simplemente dar la razón; las afirmaciones sobre las acciones propias se comprueban con el registro de acciones. |
-| El control queda en manos del usuario | El modelo de lenguaje se ejecuta localmente. Las conversaciones no se envían a ningún proveedor, y nadie puede cambiar su comportamiento a distancia a posteriori. |
+| El control queda en manos del usuario | Anima se ejecuta localmente. Las conversaciones no se envían a ningún proveedor, y nadie puede cambiar el comportamiento a distancia a posteriori. |
 
 **Límites.** Anima es un proyecto de investigación local y no garantiza ausencia de errores ni neutralidad. Un modelo abierto lleva la impronta de sus datos de entrenamiento; eliminar la negativa no elimina ni las ponderaciones sesgadas en su conocimiento ni los errores factuales. Anima puede equivocarse. La responsabilidad del uso recae en el usuario; la legislación vigente no se ve afectada.
 

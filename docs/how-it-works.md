@@ -22,7 +22,6 @@ Anima perceives the state of the computer as a body. Real system values are read
 | pausing Anima's own background activity while other programs need the computer or load is high | implemented |
 | temperature and power sensors | planned |
 | physical condition as its own steering direction, so that it shows directly in tone and wording | planned |
-| automatic switch to a smaller language model under overload or high temperature | planned; the model switch itself already exists |
 
 Anima does not only mirror this state but also acts on it to protect the computer. Already today, Anima's own background activity pauses when other programs need the machine or load is high. Planned: processor and graphics card temperature take the role of body temperature, and under overload or high temperature Anima actively reduces the system's own demand by switching to a smaller language model that needs less power. Slower speech and less fluent expression then follow as a direct consequence of this reduction, comparable to a person who is exhausted or ill, not as a performance. When the load drops, full capacity returns.
 
@@ -49,4 +48,4 @@ The goal is a system whose stated condition always has a measurable cause. In a 
 | own interests from conversations and joy, research in an isolated browser | implemented |
 | reward and pain signals from ratings, double reward after a fixed mistake | implemented |
 | lessons from ratings in memory, rules against flattery | implemented |
-| permanent consolidation into small additional model weights | postponed; in the rebuild the language model does not learn; learning happens in memory, in the fact index and in the small components |
+| permanent consolidation into small additional model weights | postponed; learning happens in memory, in the fact index and in the small components |

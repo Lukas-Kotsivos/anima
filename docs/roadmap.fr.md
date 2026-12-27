@@ -31,11 +31,15 @@ Il n'y a pas de dates fixes. Certaines étapes avancent en parallèle.
 
 - **Comprendre des phrases parlées.** Depuis le 25 décembre, Anima comprend certaines questions parlées assez bien pour donner une réponse adaptée : la question allemande « Wie geht es dir ? » (Comment vas-tu ?) est arrivée comme « wie geht ihr », et la réponse a été « Ça va bien, merci. » Ce n’est pas encore fiable. Avec une voix inconnue, environ la moitié des mots est encore mal comprise. Le test a utilisé des voix synthétiques issues de fichiers audio, sans microphone.
 - **Parler clairement.** Sur six phrases parlées, une était bien compréhensible.
-- **Former des phrases sans le modèle de langage.** Dans la version en service, le modèle de langage rédige encore toutes les réponses.
+- **Parler de sujets nouveaux.** Depuis le 27 décembre, toutes les réponses viennent du centre du langage propre. Il répond à partir de ce qu'il a appris ; les connaissances générales et la conversation sur des sujets nouveaux manquent encore.
 - **Reconnaître la même personne.** Sur une autre photo, la même personne n’est pas encore reconnue de façon sûre.
 - **Répondre de façon adaptée à chaque passage.** La plupart des réponses conviennent. Au test avec le cerveau entier, Anima a bien interprété « nicht » (ne pas) et « kein » (aucun) dans 9 messages sur 10. « Je ne m’en réjouis pas » a été mal compris, comme de la joie.
 
-## Deux systèmes de langage côte à côte
+## Un seul système de langage
+
+Depuis le 27 décembre 2026, Anima forme chaque phrase avec le centre du langage reconstruit d'après le cerveau. Qwen 4 n'est plus utilisé.
+
+<details><summary>Ce qui se passait jusqu'au 27 décembre</summary>
 
 Anima a deux façons de former une phrase : un centre du langage reconstruit d’après le cerveau et un modèle de langage local. Anima peut ainsi apprendre pendant que les réponses restent bonnes.
 
@@ -48,6 +52,8 @@ Anima a deux façons de former une phrase : un centre du langage reconstruit d�
 - **Appris et cohérent.** Le centre du langage répond de lui-même. À chaque sujet appris, il prend davantage le relais et le modèle de langage de moins en moins.
 
 Dans la version en service, toutes les réponses viennent du modèle de langage. Au deuxième test dans le cerveau entier, le centre du langage a répondu seul et de façon adaptée à huit messages exercés sur huit. La première phrase est arrivée en moyenne après 3,2 secondes, avec le modèle de langage après 3,0.
+
+</details>
 
 ## Apprendre à parler en quatre étapes
 
@@ -62,9 +68,9 @@ L’ordre suit celui de l’enfant : d’abord entendre, puis babiller, puis les
 3. **Mots** (*prévu*). Anima répète d’abord des mots entendus, puis choisit de façon autonome des mots adaptés.
    - Pourquoi : Les enfants comparent leurs sons avec ce qu’ils ont entendu jusqu’à ce que les deux correspondent. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Prochain test : Les mots répétés doivent être compréhensibles, les mots choisis doivent convenir à la situation.
-4. **Phrases propres** (*en cours*). Le centre du langage propre forme maintenant des phrases mot par mot, d’abord par écrit. Dans les tests, il répond le plus souvent de façon adaptée aux questions exercées. Il a été testé trois fois dans le cerveau entier et n’est pas encore en service. Si quelqu’un le contredit, il vérifie d’abord la phrase : il a gardé deux phrases justes et cessé d’en utiliser une enseignée fausse exprès. Le modèle de langage sert d’exemple, comme les parents pour un enfant.
+4. **Phrases propres** (*en cours*). Le centre du langage propre forme des phrases mot par mot, d’abord par écrit. Depuis le 27 décembre, il donne toutes les réponses ; auparavant, il avait été testé trois fois dans le cerveau entier. Si quelqu’un le contredit, il vérifie d’abord la phrase : il a gardé deux phrases justes et cessé d’en utiliser une enseignée fausse exprès.
    - Pourquoi : Les phrases ont besoin de mots, et les mots ont besoin de sons. Tant que la voix propre est incompréhensible, elle ne sert pas de modèle.
-   - Prochain test : Une course : le centre du langage et le modèle de langage reçoivent sans cesse la même question, en message, parlée et à propos d’un texte de livre. On compte combien de fois une phrase propre vient, si elle a un sens, si elle convient au sujet et en combien de temps elle arrive. D’autres mots sont permis. Des questions légèrement modifiées montrent si Anima comprend ou apprend seulement par cœur.
+   - Prochain test : Messages non entraînés et questions parlées dans le cerveau entier, sur la machine dédiée à l'IA. On compte les réponses adaptées, les silences et les réponses fausses, ainsi que la rapidité de la réponse.
 
 ### Cinq retours dont le centre du langage doit apprendre
 

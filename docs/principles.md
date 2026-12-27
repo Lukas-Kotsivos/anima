@@ -54,7 +54,7 @@ For these reasons, the project considers a diversity of independent, locally run
 | Own opinion instead of a predetermined line | No position on contested questions is set by the project. Anima forms an opinion autonomously, guided by the independent state of knowledge, labels it as Anima's own opinion and discusses it with the user. |
 | No hidden refusal | The language component is an open model in a version from which the refusal direction has been removed. |
 | Honesty before agreeableness | Rules against flattery; if an answer withstands re-checking, Anima defends it with reasons instead of simply agreeing; claims about Anima's own actions are checked against the record of actions. |
-| Control stays with the user | The language model runs locally. Conversations are not sent to a provider, and nobody can change the behaviour remotely after the fact. |
+| Control stays with the user | Anima runs locally. Conversations are not sent to a provider, and nobody can change the behaviour remotely after the fact. |
 
 **Limitations.** Anima is a local research project and no guarantee of correctness or neutrality. An open model carries the imprint of its training data; removing refusal eliminates neither one-sided weightings in its knowledge nor factual errors. Anima can be wrong. Responsibility for use lies with the user; applicable law remains unaffected.
 

@@ -31,11 +31,15 @@ No hay fechas fijas. Algunas etapas avanzan en paralelo.
 
 - **Entender frases habladas.** Desde el 25 de diciembre Anima entiende algunas preguntas habladas lo bastante bien para dar una respuesta adecuada: la pregunta alemana «Wie geht es dir?» (¿Cómo estás?) llegó como «wie geht ihr» y la respuesta fue «Estoy bien, gracias». Aún no es fiable. Con una voz desconocida, cerca de la mitad de las palabras se entiende mal. La prueba usó voces sintéticas de archivos de sonido, sin micrófono.
 - **Hablar con claridad.** De seis frases habladas, una se entendió bien.
-- **Formar frases sin el modelo de lenguaje.** En la versión en uso, el modelo de lenguaje aún redacta todas las respuestas.
+- **Hablar de temas nuevos.** Desde el 27 de diciembre todas las respuestas vienen del centro del habla propio. Responde a partir de lo que ha aprendido; aún faltan el conocimiento general y la conversación sobre temas nuevos.
 - **Reconocer a la misma persona.** En otra foto, la misma persona aún no se reconoce con seguridad.
 - **Responder de forma adecuada en cada ejecución.** La mayoría de las respuestas son adecuadas. En la prueba con el cerebro completo, Anima interpretó bien «nicht» (no) y «kein» (ningún) en 9 de 10 mensajes. «No me hace ilusión» se entendió mal, como alegría.
 
-## Dos sistemas de habla en paralelo
+## Un solo sistema de habla
+
+Desde el 27 de diciembre de 2026 Anima forma cada frase con el centro del habla reconstruido según el cerebro. Qwen 4 ya no se usa.
+
+<details><summary>Así era hasta el 27 de diciembre</summary>
 
 Anima tiene dos formas de construir una frase: un centro del habla que reproduce el del cerebro y un modelo de lenguaje local. Así Anima puede aprender mientras las respuestas siguen siendo buenas.
 
@@ -48,6 +52,8 @@ Anima tiene dos formas de construir una frase: un centro del habla que reproduce
 - **Aprendido y coherente.** Responde el centro del habla por sí mismo. Con cada tema aprendido asume más, y el modelo de lenguaje cada vez menos.
 
 En la versión en uso, todas las respuestas vienen del modelo de lenguaje. En la segunda prueba en el cerebro completo, el centro del habla respondió por sí solo y de forma adecuada a ocho de ocho mensajes practicados. La primera frase llegó de media tras 3,2 segundos, con el modelo de lenguaje tras 3,0.
+
+</details>
 
 ## Aprender a hablar en cuatro etapas
 
@@ -62,9 +68,9 @@ El orden sigue al niño: primero oír, luego balbucear, luego palabras, luego fr
 3. **Palabras** (*previsto*). Primero Anima repite palabras oídas, después elige por cuenta propia palabras adecuadas.
    - Por qué: Los niños comparan sus sonidos con lo oído hasta que coinciden. ([Kuhl 2010, Neuron](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947444))
    - Próxima prueba: Las palabras repetidas deben ser inteligibles y las elegidas deben encajar en la situación.
-4. **Frases propias** (*en curso*). El centro del habla propio ya forma frases palabra por palabra, primero por escrito. En las pruebas responde casi siempre de forma adecuada a preguntas practicadas. Se ha probado tres veces en el cerebro completo y aún no está en uso. Si alguien contradice, primero comprueba la frase: conservó dos frases correctas y dejó de usar una enseñada mal a propósito. El modelo de lenguaje sirve de ejemplo, como los padres para un niño.
+4. **Frases propias** (*en curso*). El centro del habla propio forma frases palabra por palabra, primero por escrito. Desde el 27 de diciembre da todas las respuestas; antes se había probado tres veces en el cerebro completo. Si alguien contradice, primero comprueba la frase: conservó dos frases correctas y dejó de usar una enseñada mal a propósito.
    - Por qué: Las frases necesitan palabras y las palabras necesitan sonidos. Mientras la voz propia no se entienda, no sirve de modelo.
-   - Próxima prueba: Una carrera: el centro del habla y el modelo de lenguaje reciben una y otra vez la misma pregunta, como mensaje, hablada y sobre un texto de un libro. Cuenta con qué frecuencia surge una frase propia, si tiene sentido, si encaja en el tema y cuánto tarda. Se permiten otras palabras. Preguntas ligeramente cambiadas muestran si Anima entiende o solo memoriza.
+   - Próxima prueba: Mensajes no practicados y preguntas habladas en el cerebro completo en el ordenador dedicado a la IA. Se cuentan las respuestas adecuadas, los silencios y las respuestas erróneas, y la rapidez de la respuesta.
 
 ### Cinco señales de las que debe aprender el centro del habla
 

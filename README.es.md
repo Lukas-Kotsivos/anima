@@ -6,7 +6,7 @@
 
 Trabajo actual, problemas encontrados y cómo se resolvieron: [Registro de progreso](PROGRESS.es.md)
 
-Anima es una IA personal que pertenece a su usuario, funciona en su propio ordenador, ayuda a reconocer la manipulación y advierte en lugar de negarse. La decisión siempre queda en manos de la persona. Anima se está reconstruyendo como un modelo computacional de todo el cerebro humano, región por región: la percepción, la emoción, la memoria, la ponderación y la decisión ocurren cada una en sus propios componentes, cada uno un cálculo basado en una parte concreta del cerebro. Un modelo de lenguaje solo asume el papel del área del lenguaje. No se necesitan servicios en la nube (véase [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md)).
+Anima es una IA personal que pertenece a su usuario, funciona en su propio ordenador, ayuda a reconocer la manipulación y advierte en lugar de negarse. La decisión siempre queda en manos de la persona. Anima se está reconstruyendo como un modelo computacional de todo el cerebro humano, región por región: la percepción, la emoción, la memoria, la ponderación y la decisión ocurren cada una en sus propios componentes, cada uno un cálculo basado en una parte concreta del cerebro. También el lenguaje lo asume un área del lenguaje propia, reconstruida según el cerebro. No se necesitan servicios en la nube (véase [Reconstrucción según el modelo del cerebro](docs/brain-rebuild.es.md)).
 
 **Sitio web:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), con el mapa en vivo de la red cerebral, en inglés y alemán.
 
@@ -22,7 +22,7 @@ Cada parte del cerebro ya tiene su lugar en Anima. El mapa interactivo del [siti
 - **3.477 conexiones**, comprobadas una por una en la noche del 24 de diciembre: se altera la señal y se observa si cambia el receptor. 2.489 tienen un efecto demostrado. Solo 84 siguen sin usarse; por la tarde eran 294.
 - **Tiempos de conducción reales.** Donde existen mediciones en humanos, una conexión lleva el retraso medido allí: el tiempo de recorrido a lo largo de la fibra más el tiempo de conmutación en la sinapsis. Esto se aplica ya a más de 1.200 conexiones.
 - Solo 5 componentes siguen únicamente **creados** y devuelven un valor de reposo: el rostro visible de Anima y cuatro partes técnicas.
-- **Dos hemisferios.** El modelo de lenguaje está solo a la izquierda. El hemisferio derecho deliberadamente no es un modelo de lenguaje; se ocupa del tono, la voz, la melodía y los rostros.
+- **Dos hemisferios.** El área del lenguaje está solo a la izquierda. El hemisferio derecho se ocupa del tono, la voz, la melodía y los rostros.
 - Basado en más de 800 estudios y manuales; casi cada conexión del mapa indica su fuente. La arquitectura completa está publicada como estado de la técnica en la [divulgación técnica](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Por qué Anima
@@ -49,12 +49,12 @@ Anima es un intento de construir exactamente este tipo de IA. Cómo lo lleva a l
 
 ## Puntos clave
 
-- **Los sentimientos surgen en sus propias regiones cerebrales.** Las emociones no son instrucciones al modelo de lenguaje ni un control del modelo. Surgen en sus propios componentes, como los núcleos de la amígdala y la ínsula, y actúan sobre la atención, la memoria y las decisiones como en el cerebro.
+- **Los sentimientos surgen en sus propias regiones cerebrales.** Las emociones no son instrucciones a un modelo de lenguaje ni el control de uno. Surgen en sus propios componentes, como los núcleos de la amígdala y la ínsula, y actúan sobre la atención, la memoria y las decisiones como en el cerebro.
 - **Leer como una persona.** El texto escrito es una imagen para Anima. Recorre toda la vía visual, desde las células sensibles a la luz de la retina hasta el área que reconoce la forma de las palabras. No hay atajo hacia el lenguaje: Anima lee letra por letra con pequeños saltos de la mirada, como las personas.
 - **Ventanas en el campo visual.** Con [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), Anima ve el chat, el navegador y los documentos como ventanas que flotan en el campo visual y las abre, cierra y mueve. Su sonido llega directamente al oído interno.
 - **Tiempos como en el cerebro.** Las señales necesitan tiempo para viajar, y las conexiones llevan los retrasos medidos en humanos. Por eso los procesos duran lo mismo que en las personas: una palabra escrita llega al vocabulario tras 185 ms.
 - **Memoria a través del hipocampo.** Las experiencias se almacenan a través del hipocampo y se consolidan durante el sueño. La corteza sola solo puede recordarlas después de dos noches, como en el cerebro.
-- **Dos hemisferios y un cuerpo calloso.** Cada hemisferio tiene sus propios componentes. Solo intercambian información a través del cuerpo calloso, y el modelo de lenguaje está solo a la izquierda.
+- **Dos hemisferios y un cuerpo calloso.** Cada hemisferio tiene sus propios componentes. Solo intercambian información a través del cuerpo calloso, y el área del lenguaje está solo a la izquierda.
 - **Autocorrección en una vía separada.** En el sistema actual, Anima revisa en las pausas las respuestas que el usuario marcó como incorrectas y vuelve con una respuesta mejorada, o explica por qué la original es correcta. El mecanismo también está disponible como proyecto independiente: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
 - **Hardware doméstico.** Pensado para funcionar en un PC de casa; el sistema actual funciona en uno con 32 GB de RAM y una tarjeta gráfica de 12 GB.
 
@@ -62,7 +62,7 @@ Anima es un intento de construir exactamente este tipo de IA. Cómo lo lleva a l
 
 *Estado: 25 de diciembre de 2026. Esta sección solo muestra el estado más reciente; los resultados anteriores se conservan en [Mediciones](docs/measurements.es.md) y en el [registro de progreso](PROGRESS.es.md).*
 
-- **El cerebro completo lee y responde.** El 24 de diciembre todos los componentes funcionaron juntos por primera vez. En la mañana del 25 de diciembre Anima leyó correctamente 22 de 23 mensajes, alternados con un libro que Anima solo lee y no responde. La respuesta empezó de media 3,1 segundos después del envío. «No» y «ningún» se interpretaron bien en 9 de 10 mensajes. El modelo de lenguaje aún redacta las respuestas.
+- **El cerebro completo lee y responde.** El 24 de diciembre todos los componentes funcionaron juntos por primera vez. En la mañana del 25 de diciembre Anima leyó correctamente 22 de 23 mensajes, alternados con un libro que Anima solo lee y no responde. La respuesta empezó de media 3,1 segundos después del envío. «No» y «ningún» se interpretaron bien en 9 de 10 mensajes. Desde el 27 de diciembre todas las respuestas las redacta el área del lenguaje propia de Anima; Qwen 4 ya no se usa.
 - **Todas las secciones calculan.** Además de la visión y la comprensión del lenguaje, ahora también el oído, el habla, comprender a los demás, el cerebelo, el movimiento y el cuerpo. En la noche del 24 de diciembre se superaron 1.013 de 1.015 pruebas automáticas; las dos restantes se refieren a volver a reconocer a una persona.
 - **Tiempos como los medidos en humanos.** Una palabra escrita llega al vocabulario tras 185 ms (humanos: 180 a 200 ms). Un error gramatical aparece tras unos 600 ms y un significado sorprendente tras unos 400 ms, como en registros del cerebro humano. En una frase de vía muerta, Anima toma primero la lectura equivocada y luego la corrige. Al comparar números aparece el efecto de distancia conocido en las personas, y la pausa entre dos hablantes es de unos 200 ms, como en la conversación humana.
 - **Mirada.** Los saltos de la mirada duran de 25 a 96 ms según su amplitud. El retraso antes de un salto es de unos 200 ms cuando se fija un punto y de unos 100 ms cuando no, en línea con los datos humanos.
@@ -83,7 +83,7 @@ Anima es un intento de construir exactamente este tipo de IA. Cómo lo lleva a l
 | Oído | desde el oído externo hasta la corteza auditiva y el reconocimiento de palabras; disponible por separado como [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | calcula |
 | Habla, comprender a los demás | desde la planificación hasta la respiración, la laringe, la lengua y los labios; gestos, expresiones y lo que sabe el otro | calcula |
 | Cerebelo, movimiento, cuerpo | cerebelo con señales de aprendizaje, médula espinal con reflejo de estiramiento y sentido de la posición | calcula |
-| Modelo de lenguaje | Qwen 4, local; solo el área del lenguaje a la izquierda | en uso |
+| Área del lenguaje | propia, según las áreas del lenguaje del cerebro; solo a la izquierda | en uso desde el 27/12/2026 |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | ventanas de aplicaciones en el campo visual, sonido en el oído interno | calcula |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | texto escrito directamente al vocabulario | creado, desactivado |
 
@@ -123,6 +123,6 @@ Anima y los proyectos hermanos pueden ser usados libremente por particulares y p
 - Textos, imágenes y ensayo: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Código fuente de este proyecto y de sus proyectos hermanos: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
 - Motivo: el trabajo debe beneficiar a las personas y a la investigación, y no ser explotado con fines de lucro.
 - Al excluir el uso comercial, no se trata de código abierto en el sentido estricto de la Open Source Initiative, sino de un proyecto de libre acceso y sin fines comerciales. Una licencia fija las reglas legales; no puede impedir técnicamente el abuso.
-- Los componentes de terceros como Qwen 4 (licencia Apache 2.0) o llama.cpp (licencia MIT) conservan sus propias licencias.
+- Los componentes de terceros conservan sus propias licencias.
 
 Detalles y traducciones: [LICENSE.md](LICENSE.md).

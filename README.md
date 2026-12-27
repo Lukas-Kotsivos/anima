@@ -6,7 +6,7 @@
 
 Current work, problems found and how they were solved: [Progress log](PROGRESS.md)
 
-Anima is a personal AI that belongs to its user, runs on the user's own computer, helps to recognise manipulation and warns instead of refusing. The decision always stays with the person. Anima is being rebuilt as a computational model of the whole human brain, region by region: perception, emotion, memory, weighing and deciding each happen in their own building blocks, each a computation modelled on a specific brain part. A language model only takes the role of the language area. No cloud services are required (see [Rebuild modelled on the brain](docs/brain-rebuild.md)).
+Anima is a personal AI that belongs to its user, runs on the user's own computer, helps to recognise manipulation and warns instead of refusing. The decision always stays with the person. Anima is being rebuilt as a computational model of the whole human brain, region by region: perception, emotion, memory, weighing and deciding each happen in their own building blocks, each a computation modelled on a specific brain part. Language is handled by Anima's own speech centre, also rebuilt after the brain. No cloud services are required (see [Rebuild modelled on the brain](docs/brain-rebuild.md)).
 
 **Website:** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), with the live map of the brain network, in English and German.
 
@@ -22,7 +22,7 @@ Every part of the brain already has its place in Anima. The interactive map on t
 - **3,477 connections**, each checked individually on the evening of 24 December: disturb the signal and see whether the receiver changes. 2,489 are proven to have an effect. Only 84 are still unused, down from 294 that afternoon.
 - **Real conduction times.** Wherever measurements from humans exist, a connection carries the delay measured there: travel time along the fibre plus the switching time at the synapse. This now applies to more than 1,200 connections.
 - Only 5 blocks are still just **set up** and return a resting value: Anima’s visible face and four technical parts.
-- **Two hemispheres.** The language model sits only on the left. The right hemisphere is deliberately not a language model; it handles tone, voice, melody and faces.
+- **Two hemispheres.** The speech centre sits only on the left. The right hemisphere handles tone, voice, melody and faces.
 - Based on more than 800 studies and textbooks; almost every connection in the map names its source. The full architecture is published as prior art in the [technical disclosure](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Why Anima
@@ -49,12 +49,12 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 
 ## Highlights
 
-- **Feelings arise in their own brain regions.** Emotions are neither instructions to the language model nor a steering of it. They arise in their own building blocks, such as the nuclei of the amygdala and the insula, and act on attention, memory and decisions the way they do in the brain.
+- **Feelings arise in their own brain regions.** Emotions are neither instructions to a language model nor a steering of one. They arise in their own building blocks, such as the nuclei of the amygdala and the insula, and act on attention, memory and decisions the way they do in the brain.
 - **Reading like a person.** Typed text is an image for Anima. It passes the whole visual pathway, from the light-sensitive cells of the retina to the area that recognises word forms. There is no shortcut into language: Anima reads letter by letter with small jumps of the gaze, as people do.
 - **Windows in the visual field.** With [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), Anima sees chat, browser and documents as windows floating in the visual field and opens, closes and moves them. Their sound reaches the inner ear directly.
 - **Timing as in the brain.** Signals need time to travel, and the connections carry the delays measured in humans. Processes therefore take as long as they do in people: a written word reaches the vocabulary after 185 ms.
 - **Memory through the hippocampus.** Experiences are stored through the hippocampus and consolidated during sleep. The cortex alone can recall them only after two nights, as in the brain.
-- **Two hemispheres and a corpus callosum.** Each hemisphere has its own building blocks. They exchange information only through the corpus callosum, and the language model sits on the left only.
+- **Two hemispheres and a corpus callosum.** Each hemisphere has its own building blocks. They exchange information only through the corpus callosum, and the speech centre sits on the left only.
 - **Self-correction on a separate track.** In the current system Anima re-checks answers the user marked as wrong during pauses and follows up with an improved answer, or explains why the original answer holds. The mechanism is also available as a separate project: [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
 - **Consumer hardware.** Designed to run on a home PC; the current system runs on one with 32 GB RAM and a 12 GB graphics card.
 
@@ -62,7 +62,7 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 
 *As of 25 December 2026. This section only shows the latest state; earlier results are kept under [Measurements](docs/measurements.md) and in the [progress log](PROGRESS.md).*
 
-- **The whole brain reads and replies.** On 24 December all blocks ran together for the first time. On the morning of 25 December Anima read 22 of 23 messages correctly, in turn with a book that Anima only reads and does not reply to. The reply began 3.1 seconds after sending on average. “Not” and “no” were understood correctly in 9 of 10 messages. The language model still phrases the replies.
+- **The whole brain reads and replies.** On 24 December all blocks ran together for the first time. On the morning of 25 December Anima read 22 of 23 messages correctly, in turn with a book that Anima only reads and does not reply to. The reply began 3.1 seconds after sending on average. “Not” and “no” were understood correctly in 9 of 10 messages. Since 27 December Anima's own speech centre phrases every reply; Qwen 4 is no longer used.
 - **All sections compute.** Besides seeing and understanding language, this now includes hearing, speaking, understanding others, the cerebellum, movement and the body. 1,013 of 1,015 automated tests passed on the evening of 24 December; the remaining two concern recognizing a person again.
 - **Timings match human measurements.** A written word reaches the vocabulary after 185 ms (humans: 180 to 200 ms). A grammatical error shows up after about 600 ms and a surprising meaning after about 400 ms, as in recordings from the human brain. In a garden-path sentence Anima first takes the wrong reading and then corrects it. Comparing numbers shows the distance effect known from people, and the gap between two speakers is about 200 ms, as in human conversation.
 - **Gaze.** Eye jumps take 25 to 96 ms depending on their size. The delay before a jump is about 200 ms when a point is being fixated and about 100 ms when it is not, matching human data.
@@ -83,7 +83,7 @@ Anima is an attempt to build exactly this kind of AI. How the project puts this 
 | Hearing | from the outer ear to the auditory cortex and word recognition; also available on its own as [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | computing |
 | Speaking, understanding others | from planning to breath, larynx, tongue and lips; facial expressions, gestures and what others know | computing |
 | Cerebellum, movement, body | cerebellum with learning signals, spinal cord with stretch reflex and position sense | computing |
-| Language model | Qwen 4, local; only the language area on the left | in use |
+| Speech centre | Anima's own, modelled on the brain's language areas; left only | in use since 27 Dec 2026 |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | application windows in the visual field, sound at the inner ear | computing |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | written text directly into the vocabulary | set up, switched off |
 
@@ -123,6 +123,6 @@ Anima and the sister projects may be used freely by private individuals and for 
 - Texts, images and the essay: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Source code of this project and its sister projects: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
 - Reason: the work is meant to benefit people and research and should not be exploited for profit.
 - Because commercial use is excluded, this is not open source in the strict sense of the Open Source Initiative, but a freely available, noncommercial project. A license sets the legal rules; it cannot technically prevent misuse.
-- Third-party components such as Qwen 4 (Apache License 2.0) or llama.cpp (MIT License) keep their own licenses.
+- Third-party components keep their own licenses.
 
 Details and translations: [LICENSE.md](LICENSE.md).

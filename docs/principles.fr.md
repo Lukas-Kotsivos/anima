@@ -54,7 +54,7 @@ Pour ces raisons, le projet juge nécessaire une diversité de systèmes d'IA in
 | Opinion propre plutôt que ligne prédéfinie | Le projet ne fixe aucune position sur les questions controversées. Anima se forge une opinion de manière autonome, en s'appuyant sur l'état indépendant des connaissances, la présente comme une opinion propre et en discute avec l'utilisateur. |
 | Pas de refus caché | Le composant de langage est un modèle ouvert dans une version dont la direction de refus a été retirée. |
 | L'honnêteté avant la complaisance | Règles contre la flatterie ; si une réponse résiste à la vérification, Anima la défend de manière argumentée au lieu de simplement acquiescer ; les affirmations sur les actions effectuées sont vérifiées par rapport au registre des actions. |
-| Le contrôle reste à l'utilisateur | Le modèle de langage fonctionne localement. Les conversations ne sont pas transmises à un fournisseur, et personne ne peut modifier son comportement à distance après coup. |
+| Le contrôle reste à l'utilisateur | Anima fonctionne localement. Les conversations ne sont pas transmises à un fournisseur, et personne ne peut modifier le comportement à distance après coup. |
 
 **Limites.** Anima est un projet de recherche local et ne garantit ni l'absence d'erreurs ni la neutralité. Un modèle ouvert porte l'empreinte de ses données d'entraînement ; supprimer le refus n'élimine ni les pondérations unilatérales dans ses connaissances ni les erreurs factuelles. Anima peut se tromper. La responsabilité de l'utilisation incombe à l'utilisateur ; le droit applicable n'en est pas affecté.
 

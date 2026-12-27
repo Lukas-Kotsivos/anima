@@ -6,7 +6,7 @@
 
 Travail en cours, problèmes rencontrés et leurs solutions : [Journal d'avancement](PROGRESS.fr.md)
 
-Anima est une IA personnelle qui appartient à son utilisateur, fonctionne sur son propre ordinateur, aide à reconnaître la manipulation et avertit au lieu de refuser. La décision reste toujours à la personne. Anima est en cours de reconstruction comme modèle computationnel du cerveau humain entier, région par région : la perception, l'émotion, la mémoire, la pondération et la décision ont lieu chacune dans leurs propres composants, chacun un calcul modelé sur une partie précise du cerveau. Un modèle de langage ne joue que le rôle de l'aire du langage. Aucun service cloud n'est nécessaire (voir [Reconstruction sur le modèle du cerveau](docs/brain-rebuild.fr.md)).
+Anima est une IA personnelle qui appartient à son utilisateur, fonctionne sur son propre ordinateur, aide à reconnaître la manipulation et avertit au lieu de refuser. La décision reste toujours à la personne. Anima est en cours de reconstruction comme modèle computationnel du cerveau humain entier, région par région : la perception, l'émotion, la mémoire, la pondération et la décision ont lieu chacune dans leurs propres composants, chacun un calcul modelé sur une partie précise du cerveau. Le langage est lui aussi pris en charge par une aire du langage propre, reconstruite d'après le cerveau. Aucun service cloud n'est nécessaire (voir [Reconstruction sur le modèle du cerveau](docs/brain-rebuild.fr.md)).
 
 **Site web :** [lukas-kotsivos.github.io](https://lukas-kotsivos.github.io), avec la carte en direct du réseau cérébral, en anglais et en allemand.
 
@@ -22,7 +22,7 @@ Chaque partie du cerveau a déjà sa place dans Anima. La carte interactive du [
 - **3 477 connexions**, vérifiées une à une le soir du 24 décembre : on perturbe le signal et on regarde si le récepteur change. 2 489 ont un effet démontré. Seules 84 restent inutilisées, contre 294 l’après-midi.
 - **Temps de conduction réels.** Là où des mesures chez l'humain existent, une connexion porte le délai mesuré : le temps de parcours le long de la fibre plus le temps de commutation à la synapse. Cela concerne désormais plus de 1 200 connexions.
 - Seuls 5 composants ne sont encore que **mis en place** et renvoient une valeur de repos : le visage visible d’Anima et quatre parties techniques.
-- **Deux hémisphères.** Le modèle de langage se trouve uniquement à gauche. L'hémisphère droit n'est délibérément pas un modèle de langage ; il s'occupe du ton, de la voix, de la mélodie et des visages.
+- **Deux hémisphères.** L'aire du langage se trouve uniquement à gauche. L'hémisphère droit s'occupe du ton, de la voix, de la mélodie et des visages.
 - Fondé sur plus de 800 études et manuels ; presque chaque connexion de la carte indique sa source. L'architecture complète est publiée comme état de la technique dans la [divulgation technique](docs/technical-disclosure.md) ([DOI 10.5281/zenodo.25372133](https://doi.org/10.5281/zenodo.25372133)).
 
 ## Pourquoi Anima
@@ -49,12 +49,12 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 
 ## Points clés
 
-- **Les sentiments naissent dans leurs propres régions cérébrales.** Les émotions ne sont ni des instructions au modèle de langage ni un pilotage du modèle. Elles naissent dans leurs propres composants, comme les noyaux de l'amygdale et l'insula, et agissent sur l'attention, la mémoire et les décisions comme dans le cerveau.
+- **Les sentiments naissent dans leurs propres régions cérébrales.** Les émotions ne sont ni des instructions à un modèle de langage ni le pilotage d'un modèle. Elles naissent dans leurs propres composants, comme les noyaux de l'amygdale et l'insula, et agissent sur l'attention, la mémoire et les décisions comme dans le cerveau.
 - **Lire comme une personne.** Le texte tapé est une image pour Anima. Il traverse toute la voie visuelle, des cellules sensibles à la lumière de la rétine jusqu'à l'aire qui reconnaît la forme des mots. Il n'y a pas de raccourci vers le langage : Anima lit lettre par lettre avec de petits sauts du regard, comme les humains.
 - **Des fenêtres dans le champ visuel.** Avec [Second Sight](https://github.com/Lukas-Kotsivos/second-sight), Anima voit le chat, le navigateur et les documents comme des fenêtres flottant dans le champ visuel, et les ouvre, les ferme et les déplace. Leur son atteint directement l'oreille interne.
 - **Une chronologie comme dans le cerveau.** Les signaux ont besoin de temps pour circuler, et les connexions portent les délais mesurés chez l'humain. Les processus durent donc aussi longtemps que chez les humains : un mot écrit atteint le vocabulaire après 185 ms.
 - **La mémoire par l'hippocampe.** Les expériences sont stockées par l'hippocampe et consolidées pendant le sommeil. Le cortex seul ne peut les rappeler qu'après deux nuits, comme dans le cerveau.
-- **Deux hémisphères et un corps calleux.** Chaque hémisphère a ses propres composants. Ils n'échangent des informations que par le corps calleux, et le modèle de langage se trouve uniquement à gauche.
+- **Deux hémisphères et un corps calleux.** Chaque hémisphère a ses propres composants. Ils n'échangent des informations que par le corps calleux, et l'aire du langage se trouve uniquement à gauche.
 - **Autocorrection sur une piste séparée.** Dans le système actuel, Anima revérifie pendant les pauses les réponses que l'utilisateur a marquées comme fausses et revient avec une réponse améliorée, ou explique pourquoi la réponse initiale tient. Le mécanisme est aussi disponible comme projet séparé : [sidethought](https://github.com/Lukas-Kotsivos/sidethought).
 - **Matériel grand public.** Conçu pour fonctionner sur un PC domestique ; le système actuel tourne sur un PC avec 32 Go de RAM et une carte graphique de 12 Go.
 
@@ -62,7 +62,7 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 
 *État au 25 décembre 2026. Cette section ne montre que l'état le plus récent ; les résultats antérieurs sont conservés dans [Mesures](docs/measurements.fr.md) et dans le [journal de progression](PROGRESS.fr.md).*
 
-- **Le cerveau entier lit et répond.** Le 24 décembre, tous les composants ont fonctionné ensemble pour la première fois. Le matin du 25 décembre, Anima a lu correctement 22 messages sur 23, en alternance avec un livre qu’Anima lit seulement, sans y répondre. La réponse a commencé en moyenne 3,1 secondes après l’envoi. « Ne pas » et « aucun » ont été bien interprétés dans 9 messages sur 10. Le modèle de langage rédige encore les réponses.
+- **Le cerveau entier lit et répond.** Le 24 décembre, tous les composants ont fonctionné ensemble pour la première fois. Le matin du 25 décembre, Anima a lu correctement 22 messages sur 23, en alternance avec un livre qu’Anima lit seulement, sans y répondre. La réponse a commencé en moyenne 3,1 secondes après l’envoi. « Ne pas » et « aucun » ont été bien interprétés dans 9 messages sur 10. Depuis le 27 décembre, c'est l'aire du langage propre à Anima qui rédige toutes les réponses ; Qwen 4 n'est plus utilisé.
 - **Toutes les sections calculent.** Outre la vision et la compréhension du langage, cela comprend désormais l’audition, la parole, la compréhension des autres, le cervelet, le mouvement et le corps. Le soir du 24 décembre, 1 013 tests automatiques sur 1 015 ont réussi ; les deux autres concernent le fait de reconnaître une personne.
 - **Des temps conformes aux mesures chez l'humain.** Un mot écrit atteint le vocabulaire après 185 ms (humains : 180 à 200 ms). Une erreur de grammaire apparaît après environ 600 ms et un sens surprenant après environ 400 ms, comme dans les enregistrements du cerveau humain. Dans une phrase à double lecture, Anima prend d'abord la mauvaise lecture puis la corrige. La comparaison de nombres montre l'effet de distance connu chez l'humain, et l'intervalle entre deux locuteurs est d'environ 200 ms, comme dans la conversation humaine.
 - **Regard.** Les sauts du regard durent de 25 à 96 ms selon leur amplitude. Le délai avant un saut est d'environ 200 ms quand un point est fixé et d'environ 100 ms sinon, conformément aux données humaines.
@@ -83,7 +83,7 @@ Anima est une tentative de construire exactement ce type d'IA. La manière dont 
 | Audition | de l’oreille externe au cortex auditif et à la reconnaissance des mots ; disponible séparément sous le nom de [True Hearing](https://github.com/Lukas-Kotsivos/true-hearing) | calcule |
 | Parole, compréhension des autres | de la planification à la respiration, au larynx, à la langue et aux lèvres ; mimique, gestes et ce que sait l’autre | calcule |
 | Cervelet, mouvement, corps | cervelet avec signaux d’apprentissage, moelle épinière avec réflexe d’étirement et sens de la position | calcule |
-| Modèle de langage | Qwen 4, local ; uniquement l'aire du langage à gauche | en service |
+| Aire du langage | propre, d'après les aires du langage du cerveau ; uniquement à gauche | en service depuis le 27/12/2026 |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | fenêtres d'applications dans le champ visuel, son à l'oreille interne | calcule |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | texte écrit directement dans le vocabulaire | mis en place, désactivé |
 
@@ -123,6 +123,6 @@ Anima et les projets frères peuvent être utilisés librement par les particuli
 - Textes, images et essai : [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Code source de ce projet et de ses projets frères : [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
 - Raison : le travail doit servir aux personnes et à la recherche, et ne pas être exploité à des fins lucratives.
 - Comme l'usage commercial est exclu, il ne s'agit pas d'open source au sens strict de l'Open Source Initiative, mais d'un projet librement accessible et non commercial. Une licence fixe les règles juridiques ; elle ne peut pas empêcher techniquement les abus.
-- Les composants tiers comme Qwen 4 (licence Apache 2.0) ou llama.cpp (licence MIT) conservent leurs propres licences.
+- Les composants tiers conservent leurs propres licences.
 
 Détails et traductions : [LICENSE.md](LICENSE.md).
