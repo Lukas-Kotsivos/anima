@@ -10,7 +10,7 @@ Esta página muestra en qué se trabaja ahora, qué problemas surgieron durante 
 
 | Tema | Estado |
 | --- | --- |
-| Reconstrucción como modelo de todo el cerebro ([descripción](docs/brain-rebuild.es.md)) | 607 de 612 componentes calculan, de todas las secciones del cerebro; el cerebro completo lee y responde; se superan 1.013 de 1.015 pruebas automáticas |
+| Reconstrucción como modelo de todo el cerebro ([descripción](docs/brain-rebuild.es.md)) | 606 de 611 componentes calculan, de todas las secciones del cerebro; el cerebro completo lee y responde; se superan 1.013 de 1.015 pruebas automáticas |
 | Próximos pasos | entender el habla, voz propia, centro del habla propio, visión más rápida; véase la [hoja de ruta](docs/roadmap.es.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | calcula: ventanas en el campo visual, sonido en el oído interno |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | creado, desactivado |

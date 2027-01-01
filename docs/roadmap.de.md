@@ -8,8 +8,8 @@ Anima wird als Rechenmodell des ganzen Gehirns neu aufgebaut (siehe [Neuaufbau n
 
 ## Die großen Stufen
 
-1. **Gerüst.** 612 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. Dazu gehören jetzt auch Riechen, Geschmack, Gleichgewicht und das Rückenmark. *Steht.*
-2. **Zone für Zone.** 607 Bausteine rechnen schon, 5 sind noch angelegt. *Läuft gerade.*
+1. **Gerüst.** 611 Bausteine und ihre Leitungen nach Gehirn-Vorbild angelegt. Dazu gehören jetzt auch Riechen, Geschmack, Gleichgewicht und das Rückenmark. *Steht.*
+2. **Zone für Zone.** 606 Bausteine rechnen schon, 5 sind noch angelegt. *Läuft gerade.*
 3. **Denkabläufe.** Abfolgen im Gedächtnis, Wellenstöße im Schlaf, innere Stimme und das Merken des Abschweifens. Einige Werte sind noch eingestellt statt gemessen. *Rechnen schon.*
 4. **Verbinden.** Alle 3.477 Verbindungen wurden einzeln geprüft: Signal stören und sehen, ob sich der Empfänger ändert. 2.489 wirken nachweislich, 84 kommen an und werden noch nicht genutzt, 33 sind stumm, bei 871 ließ sich im Test noch keine Wirkung zeigen. Gemessen am Abend des 24. Dezember; am Nachmittag waren noch 294 ungenutzt. *Läuft gerade.*
 5. **Gesamttest.** Am 24. Dezember 2026 liefen alle Bausteine zum ersten Mal gemeinsam. Auf der bisherigen Hardware war das nicht möglich; ein privater Unterstützer hat dafür einen eigenen KI-Rechner zur Verfügung gestellt. Der erste große Test mit vier Nachrichten ist bestanden, zuletzt las Anima 23 Nachrichten im Wechsel mit einem Buch. *Begonnen.*

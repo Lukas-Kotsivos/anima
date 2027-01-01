@@ -33,7 +33,7 @@
 
 ## First test bed (14 to 16 December 2026)
 
-The following describes the first step of the rebuild, before the whole brain was modelled.
+The following describes the first step of the rebuild, before the whole brain was modelled. A ready-made language model still phrased the replies at that time; since 27 December 2026 Anima's own speech centre does this and no language model is used any more.
 
 **Starting point.** In December 2026 the existing system was analysed in full: which component calls which, and what actually had an effect in 18 test conversations. Many parts had grown one after another and did not work well together. There were five separate stores for emotions, an older reasoning path was no longer called, and a learning component modelled on the cerebellum predicted worse than a fixed neutral guess (mean error 0.27 against 0.17).
 

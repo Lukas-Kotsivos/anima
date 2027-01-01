@@ -33,7 +33,7 @@
 
 ## Premier banc d'essai (14 au 16 décembre 2026)
 
-Ce qui suit décrit la première étape de la reconstruction, avant que le cerveau entier ne soit modélisé.
+Ce qui suit décrit la première étape de la reconstruction, avant que le cerveau entier ne soit modélisé. À l'époque, un modèle de langage tout fait formulait encore les réponses ; depuis le 27 décembre 2026, c'est le centre de la parole propre à Anima qui s'en charge, et aucun modèle de langage n'est plus utilisé.
 
 **Point de départ.** En décembre 2026, le système existant a été entièrement analysé : quel composant appelle lequel, et ce qui a réellement eu un effet dans 18 conversations de test. Beaucoup de parties s'étaient ajoutées les unes après les autres et s'articulaient mal. Il y avait cinq mémoires séparées pour les émotions, une ancienne voie de raisonnement n'était plus appelée, et un composant d'apprentissage inspiré du cervelet prédisait moins bien qu'une hypothèse neutre fixe (erreur moyenne 0,27 contre 0,17).
 

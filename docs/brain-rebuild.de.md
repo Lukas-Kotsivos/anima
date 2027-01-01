@@ -33,7 +33,7 @@
 
 ## Erstes Testfeld (14. bis 16. Dezember 2026)
 
-Das Folgende beschreibt den ersten Schritt des Neuaufbaus, bevor das ganze Gehirn nachgebildet wurde.
+Das Folgende beschreibt den ersten Schritt des Neuaufbaus, bevor das ganze Gehirn nachgebildet wurde. Damals formulierte noch ein fertiges Sprachmodell die Antworten; seit dem 27. Dezember 2026 übernimmt das Animas eigenes Sprachzentrum, ein Sprachmodell wird nicht mehr genutzt.
 
 **Ausgangslage.** Im Dezember 2026 wurde das bestehende System vollständig untersucht: welcher Baustein welchen aufruft und was in 18 Testgesprächen tatsächlich gewirkt hat. Viele Teile waren nacheinander gewachsen und griffen schlecht ineinander. Es gab fünf getrennte Speicher für Gefühle, ein älterer Denkweg wurde nicht mehr aufgerufen, und ein lernender Baustein nach dem Vorbild des Kleinhirns sagte schlechter voraus als eine feste neutrale Annahme (mittlerer Fehler 0,27 gegenüber 0,17).
 

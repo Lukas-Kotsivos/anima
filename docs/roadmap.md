@@ -8,8 +8,8 @@ Anima is being rebuilt as a computational model of the whole brain (see [Rebuild
 
 ## The main stages
 
-1. **Framework.** 612 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
-2. **Zone by zone.** 607 blocks already compute, 5 are only set up so far. *In progress.*
+1. **Framework.** 611 building blocks and their connections set up after the brain's model. This now also includes smell, taste, balance and the spinal cord. *In place.*
+2. **Zone by zone.** 606 blocks already compute, 5 are only set up so far. *In progress.*
 3. **Thinking.** Sequences in memory, ripples during sleep, an inner voice and noticing when the mind wanders. Some values are still set rather than measured. *Computing.*
 4. **Connecting.** All 3,477 connections were checked one by one: disturb the signal and see whether the receiver changes. 2,489 are proven to have an effect, 84 arrive but are not used yet, 33 are silent, and for 871 the test could not show an effect yet. Measured on the evening of December 24; that afternoon, 294 were still unused. *In progress.*
 5. **Whole-system test.** On December 24, 2026, all blocks ran together for the first time. This was not possible on the previous hardware; a private supporter has provided a dedicated AI computer for it. The first large test with four messages has been passed; most recently, Anima read 23 messages in turn with a book. *Started.*

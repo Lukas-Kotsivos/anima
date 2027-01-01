@@ -8,8 +8,8 @@ Anima est en cours de reconstruction comme modèle de calcul du cerveau entier (
 
 ## Les grandes étapes
 
-1. **Charpente.** 612 composants et leurs connexions mis en place d'après le modèle du cerveau. Cela comprend désormais aussi l'odorat, le goût, l'équilibre et la moelle épinière. *En place.*
-2. **Zone par zone.** 607 composants calculent déjà, 5 ne sont encore que mis en place. *En cours.*
+1. **Charpente.** 611 composants et leurs connexions mis en place d'après le modèle du cerveau. Cela comprend désormais aussi l'odorat, le goût, l'équilibre et la moelle épinière. *En place.*
+2. **Zone par zone.** 606 composants calculent déjà, 5 ne sont encore que mis en place. *En cours.*
 3. **Pensée.** Séquences en mémoire, ondes aiguës pendant le sommeil, une voix intérieure et remarquer quand l'esprit vagabonde. Certaines valeurs sont encore réglées plutôt que mesurées. *Calculent déjà.*
 4. **Connecter.** Les 3 477 connexions ont été vérifiées une à une : on perturbe le signal et on regarde si le récepteur change. 2 489 ont un effet démontré, 84 arrivent mais ne sont pas encore utilisées, 33 sont muettes et, pour 871, le test n’a pas encore pu montrer d’effet. Mesuré le soir du 24 décembre ; l’après-midi, 294 étaient encore inutilisées. *En cours.*
 5. **Test du système complet.** Le 24 décembre 2026, tous les composants ont fonctionné ensemble pour la première fois. Ce n'était pas possible sur le matériel précédent ; un soutien privé a mis à disposition un ordinateur dédié à l'IA. Le premier grand test avec quatre messages est réussi ; dernièrement, 23 messages ont été lus en alternance avec un livre. *Commencé.*

@@ -10,7 +10,7 @@ Last updated: 25 December 2026
 
 | Topic | State |
 | --- | --- |
-| Rebuild as a model of the whole brain ([description](docs/brain-rebuild.md)) | 607 of 612 building blocks compute, all sections of the brain included; the whole brain reads and replies; 1,013 of 1,015 automated tests pass |
+| Rebuild as a model of the whole brain ([description](docs/brain-rebuild.md)) | 606 of 611 building blocks compute, all sections of the brain included; the whole brain reads and replies; 1,013 of 1,015 automated tests pass |
 | Next steps | understanding speech, a voice of its own, the speech centre, faster seeing; see the [roadmap](docs/roadmap.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | computing: windows in the visual field, sound at the inner ear |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | set up, switched off |

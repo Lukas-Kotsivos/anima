@@ -8,7 +8,7 @@ Anima is designed to use the whole computer, not only the graphics card. Each pa
 
 | Part | Task in Anima | Comparable to |
 | --- | --- | --- |
-| Graphics card | language model: thinking and formulating | language and thinking areas |
+| Graphics card | computation-heavy parts of the rebuilt brain, above all seeing | visual cortex |
 | Processor | speech recognition, voice, coordination of all components, tools | hearing, speech and control |
 | Main memory | parts of the model and current working data | working memory |
 | SSD | memories, diary, model files | long-term memory |
@@ -23,7 +23,7 @@ Anima perceives the state of the computer as a body. Real system values are read
 | temperature and power sensors | planned |
 | physical condition as its own steering direction, so that it shows directly in tone and wording | planned |
 
-Anima does not only mirror this state but also acts on it to protect the computer. Already today, Anima's own background activity pauses when other programs need the machine or load is high. Planned: processor and graphics card temperature take the role of body temperature, and under overload or high temperature Anima actively reduces the system's own demand by switching to a smaller language model that needs less power. Slower speech and less fluent expression then follow as a direct consequence of this reduction, comparable to a person who is exhausted or ill, not as a performance. When the load drops, full capacity returns.
+Anima does not only mirror this state but also acts on it to protect the computer. Already today, Anima's own background activity pauses when other programs need the machine or load is high. Planned: processor and graphics card temperature take the role of body temperature, and under overload or high temperature Anima actively reduces the system's own demand. Slower speech and less fluent expression then follow as a direct consequence of this reduction, comparable to a person who is exhausted or ill, not as a performance. When the load drops, full capacity returns.
 
 The goal is a system whose stated condition always has a measurable cause. In a later robotic body, the same mechanism would read battery level, motor temperature and sensors instead of PC values. In the rebuild, the body sense is deliberately not connected yet and is reserved for a later robot body.
 
@@ -38,7 +38,7 @@ The goal is a system whose stated condition always has a measurable cause. In a 
 | | Typical current language models | Anima |
 | --- | --- | --- |
 | When reward acts | during training (for example reinforcement learning from human feedback); the model is fixed afterwards | live, during operation |
-| Form | changes to the model weights | an internal state that steers thinking through steering vectors |
+| Form | changes to the model weights | an internal state that acts on attention, memory and decisions |
 | Pain or punishment | no lasting internal state during use | short pain signal and lingering embarrassment after mistakes |
 | Learning in use | none without retraining | lessons from ratings are stored in memory and used in later answers |
 | Goal of the reward | following the trained preferences | cooperation with one person over a long time |

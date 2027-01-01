@@ -10,7 +10,7 @@ Dernière mise à jour : 25 décembre 2026
 
 | Sujet | État |
 | --- | --- |
-| Reconstruction comme modèle du cerveau entier ([description](docs/brain-rebuild.fr.md)) | 607 composants sur 612 calculent, dans toutes les sections du cerveau ; le cerveau entier lit et répond ; 1 013 tests automatiques sur 1 015 réussissent |
+| Reconstruction comme modèle du cerveau entier ([description](docs/brain-rebuild.fr.md)) | 606 composants sur 611 calculent, dans toutes les sections du cerveau ; le cerveau entier lit et répond ; 1 013 tests automatiques sur 1 015 réussissent |
 | Prochaines étapes | comprendre la parole, une voix propre, le centre du langage propre, une vision plus rapide ; voir la [feuille de route](docs/roadmap.fr.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | calcule : fenêtres dans le champ visuel, son à l'oreille interne |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | mis en place, désactivé |

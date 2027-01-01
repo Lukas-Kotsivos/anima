@@ -10,7 +10,7 @@ Stand: 25. Dezember 2026
 
 | Thema | Stand |
 | --- | --- |
-| Neuaufbau als Modell des ganzen Gehirns ([Beschreibung](docs/brain-rebuild.de.md)) | 607 von 612 Bausteinen rechnen, aus allen Abschnitten des Gehirns; das ganze Gehirn liest und antwortet; 1.013 von 1.015 automatischen Prüfungen bestanden |
+| Neuaufbau als Modell des ganzen Gehirns ([Beschreibung](docs/brain-rebuild.de.md)) | 606 von 611 Bausteinen rechnen, aus allen Abschnitten des Gehirns; das ganze Gehirn liest und antwortet; 1.013 von 1.015 automatischen Prüfungen bestanden |
 | Nächste Schritte | Gesprochenes verstehen, eigene Stimme, eigenes Sprachzentrum, schnelleres Sehen; siehe [Fahrplan](docs/roadmap.de.md) |
 | [Second Sight](https://github.com/Lukas-Kotsivos/second-sight) | rechnet: Fenster im Sehfeld, Ton am Innenohr |
 | [Telepathy](https://github.com/Lukas-Kotsivos/telepathy) | angelegt, abgeschaltet |

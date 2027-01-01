@@ -8,7 +8,7 @@ Anima está diseñada para usar todo el ordenador, no solo la tarjeta gráfica. 
 
 | Pieza | Tarea en Anima | Comparable a |
 | --- | --- | --- |
-| Tarjeta gráfica | modelo de lenguaje: pensar y formular | áreas del lenguaje y del pensamiento |
+| Tarjeta gráfica | partes del cerebro reconstruido que exigen mucho cálculo, sobre todo la visión | corteza visual |
 | Procesador | reconocimiento de voz, voz, coordinación de todos los componentes, herramientas | oído, habla y control |
 | Memoria RAM | partes del modelo y datos de trabajo actuales | memoria de trabajo |
 | SSD | recuerdos, diario, archivos del modelo | memoria a largo plazo |
@@ -23,7 +23,7 @@ Anima percibe el estado del ordenador como un cuerpo. Lee valores reales del sis
 | sensores de temperatura y consumo | previsto |
 | estado físico como dirección propia en el modelo, para que se note directamente en el tono y las palabras | previsto |
 
-Anima no solo refleja este estado, sino que actúa en consecuencia para proteger el ordenador. Ya hoy pausa la actividad de fondo propia cuando otros programas necesitan el ordenador o la carga es alta. Previsto: la temperatura del procesador y de la tarjeta gráfica asume el papel de la temperatura corporal, y con sobrecarga o temperatura alta Anima reduce activamente la demanda propia cambiando a un modelo de lenguaje más pequeño que necesita menos potencia. Hablar más despacio y expresarse con más dificultad son entonces una consecuencia directa de esa reducción, como en una persona agotada o enferma, y no una interpretación. Cuando la carga baja, se recupera la capacidad completa.
+Anima no solo refleja este estado, sino que actúa en consecuencia para proteger el ordenador. Ya hoy pausa la actividad de fondo propia cuando otros programas necesitan el ordenador o la carga es alta. Previsto: la temperatura del procesador y de la tarjeta gráfica asume el papel de la temperatura corporal, y con sobrecarga o temperatura alta Anima reduce activamente la demanda propia. Hablar más despacio y expresarse con más dificultad son entonces una consecuencia directa de esa reducción, como en una persona agotada o enferma, y no una interpretación. Cuando la carga baja, se recupera la capacidad completa.
 
 El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible. En un futuro cuerpo robótico, el mismo mecanismo leería el nivel de batería, la temperatura de los motores y los sensores en lugar de los valores del PC. En la reconstrucción, el sentido corporal aún no está conectado a propósito y queda reservado para un futuro cuerpo robótico.
 
@@ -38,7 +38,7 @@ El objetivo es un sistema cuyo estado declarado tenga siempre una causa medible.
 | | Modelos de lenguaje actuales habituales | Anima |
 | --- | --- | --- |
 | Cuándo actúa la recompensa | durante el entrenamiento (por ejemplo, aprendizaje por refuerzo a partir de retroalimentación humana); después el modelo queda fijo | en vivo, durante el funcionamiento |
-| Forma | cambios en los pesos del modelo | un estado interno que guía el pensamiento mediante vectores de dirección |
+| Forma | cambios en los pesos del modelo | un estado interno que actúa sobre la atención, la memoria y las decisiones |
 | Dolor o castigo | ningún estado interno duradero durante el uso | señal de dolor breve y vergüenza persistente tras los errores |
 | Aprendizaje durante el uso | ninguno sin reentrenamiento | las lecciones de las valoraciones se guardan en la memoria y se usan en respuestas posteriores |
 | Objetivo de la recompensa | seguir las preferencias entrenadas | colaboración con una persona a largo plazo |

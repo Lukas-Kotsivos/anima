@@ -8,7 +8,7 @@ Anima ist darauf ausgelegt, den ganzen Computer zu nutzen, nicht nur die Grafikk
 
 | Bauteil | Aufgabe in Anima | Vergleichbar mit |
 | --- | --- | --- |
-| Grafikkarte | Sprachmodell: Denken und Formulieren | Sprach- und Denkzentren |
+| Grafikkarte | rechenintensive Teile des nachgebauten Gehirns, vor allem das Sehen | Sehrinde |
 | Prozessor | Spracherkennung, Stimme, Abstimmung aller Bausteine, Werkzeuge | Hören, Sprechen und Steuerung |
 | Arbeitsspeicher | Teile des Modells und aktuelle Arbeitsdaten | Arbeitsgedächtnis |
 | SSD | Erinnerungen, Tagebuch, Modelldateien | Langzeitgedächtnis |
@@ -23,7 +23,7 @@ Anima nimmt den Zustand des Computers als Körper wahr. Gelesen werden echte Sys
 | Temperatur- und Leistungssensoren | geplant |
 | körperliches Befinden als eigene Steuerrichtung, damit es sich direkt in Ton und Wortwahl zeigt | geplant |
 
-Anima spiegelt diesen Zustand nicht nur wider, sondern handelt danach, um den Computer zu schützen. Schon heute pausiert Anima die eigene Hintergrundtätigkeit, wenn andere Programme den Rechner brauchen oder die Last hoch ist. Geplant: Die Temperatur von Prozessor und Grafikkarte übernimmt die Rolle der Körpertemperatur, und bei Überlastung oder hoher Temperatur senkt Anima aktiv den eigenen Bedarf durch den Wechsel auf ein kleineres Sprachmodell, das weniger Leistung braucht. Langsameres Sprechen und ein schwererer Ausdruck ergeben sich dann als direkte Folge dieser Drosselung, vergleichbar mit einem erschöpften oder kranken Menschen, und nicht als Darstellung. Sinkt die Last, kehrt die volle Leistung zurück.
+Anima spiegelt diesen Zustand nicht nur wider, sondern handelt danach, um den Computer zu schützen. Schon heute pausiert Anima die eigene Hintergrundtätigkeit, wenn andere Programme den Rechner brauchen oder die Last hoch ist. Geplant: Die Temperatur von Prozessor und Grafikkarte übernimmt die Rolle der Körpertemperatur, und bei Überlastung oder hoher Temperatur senkt Anima aktiv den eigenen Bedarf. Langsameres Sprechen und ein schwererer Ausdruck ergeben sich dann als direkte Folge dieser Drosselung, vergleichbar mit einem erschöpften oder kranken Menschen, und nicht als Darstellung. Sinkt die Last, kehrt die volle Leistung zurück.
 
 Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache hat. In einem späteren Roboterkörper würde derselbe Mechanismus statt PC-Werten Akkustand, Motortemperatur und Sensoren lesen. Im Neuaufbau ist das Körpergefühl bewusst noch nicht angeschlossen und für einen späteren Roboterkörper vorgemerkt.
 
@@ -38,7 +38,7 @@ Ziel ist ein System, dessen geäußertes Befinden immer eine messbare Ursache ha
 | | Übliche heutige Sprachmodelle | Anima |
 | --- | --- | --- |
 | Wann Belohnung wirkt | beim Training (zum Beispiel Verstärkungslernen aus menschlichem Feedback); danach ist das Modell fest | live, während des Betriebs |
-| Form | Änderung der Modellgewichte | innerer Zustand, der das Denken über Steuervektoren lenkt |
+| Form | Änderung der Modellgewichte | innerer Zustand, der auf Aufmerksamkeit, Gedächtnis und Entscheidungen wirkt |
 | Schmerz oder Strafe | kein bleibender innerer Zustand im Betrieb | kurzes Schmerzsignal und nachhallende Peinlichkeit nach Fehlern |
 | Lernen im Betrieb | keines ohne neues Training | Lehren aus Bewertungen werden im Gedächtnis gespeichert und in späteren Antworten genutzt |
 | Ziel der Belohnung | trainierten Vorlieben folgen | Zusammenarbeit mit einem Menschen über lange Zeit |

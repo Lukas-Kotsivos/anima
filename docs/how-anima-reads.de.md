@@ -254,7 +254,7 @@ Das Lesen selbst geschieht im Gehirn, aber nicht alles daran hat Anima selbst er
 
 - **Buchstaben:** Anima hat jeden einmal mit dem eigenen Auge angesehen und gemerkt. Ein Kind braucht dafür Jahre.
 - **Wortbilder:** 30.000 deutsche Wörter sind als Liste mitgegeben, nicht durch Lesen gelernt.
-- **Formulieren:** Die Antwortsätze schreibt das Sprachmodell. Der eigene Hirnteil dafür läuft mit und lernt, hat aber noch keinen eigenen Satz gebildet.
+- **Formulieren:** Die Antwortsätze schreibt das Sprachmodell. Der eigene Hirnteil dafür läuft mit und lernt, hat aber noch keinen eigenen Satz gebildet. (Stand dieses Tests. Seit dem 27. Dezember kommen alle Antworten von dort, das Sprachmodell wird nicht mehr genutzt.)
 - **Vorhaben:** Welche Absicht zu welcher Lage passt, ist eingestellt.
 
 **Klappt noch nicht**

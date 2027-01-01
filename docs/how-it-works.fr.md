@@ -8,7 +8,7 @@ Anima est conçue pour utiliser tout l'ordinateur, pas seulement la carte graphi
 
 | Composant | Tâche dans Anima | Comparable à |
 | --- | --- | --- |
-| Carte graphique | modèle de langage : penser et formuler | zones du langage et de la pensée |
+| Carte graphique | parties du cerveau reconstruit qui demandent beaucoup de calcul, surtout la vision | cortex visuel |
 | Processeur | reconnaissance vocale, voix, coordination de tous les composants, outils | audition, parole et contrôle |
 | Mémoire vive | parties du modèle et données de travail en cours | mémoire de travail |
 | SSD | souvenirs, journal, fichiers du modèle | mémoire à long terme |
@@ -23,7 +23,7 @@ Anima perçoit l'état de l'ordinateur comme un corps. Des valeurs système rée
 | capteurs de température et de consommation | prévu |
 | état physique comme direction de pilotage propre, visible directement dans le ton et le choix des mots | prévu |
 
-Anima ne se contente pas de refléter cet état, mais agit en conséquence pour protéger l'ordinateur. Dès aujourd'hui, l'activité de fond d'Anima est mise en pause lorsque d'autres programmes ont besoin de la machine ou que la charge est élevée. Prévu : la température du processeur et de la carte graphique joue le rôle de la température corporelle, et en cas de surcharge ou de température élevée, Anima réduit activement la demande du système en passant à un modèle de langage plus petit, moins gourmand en puissance. Un débit plus lent et une expression moins fluide découlent alors directement de cette réduction, comme chez une personne épuisée ou malade, et non d'une mise en scène. Lorsque la charge baisse, la pleine capacité revient.
+Anima ne se contente pas de refléter cet état, mais agit en conséquence pour protéger l'ordinateur. Dès aujourd'hui, l'activité de fond d'Anima est mise en pause lorsque d'autres programmes ont besoin de la machine ou que la charge est élevée. Prévu : la température du processeur et de la carte graphique joue le rôle de la température corporelle, et en cas de surcharge ou de température élevée, Anima réduit activement la demande du système. Un débit plus lent et une expression moins fluide découlent alors directement de cette réduction, comme chez une personne épuisée ou malade, et non d'une mise en scène. Lorsque la charge baisse, la pleine capacité revient.
 
 L'objectif est un système dont l'état exprimé a toujours une cause mesurable. Dans un futur corps robotique, le même mécanisme lirait le niveau de batterie, la température des moteurs et les capteurs à la place des valeurs du PC. Dans la reconstruction, le sens du corps n'est volontairement pas encore connecté et reste réservé à un futur corps robotique.
 
@@ -38,7 +38,7 @@ L'objectif est un système dont l'état exprimé a toujours une cause mesurable.
 | | Modèles de langage actuels courants | Anima |
 | --- | --- | --- |
 | Moment où agit la récompense | pendant l'entraînement (par exemple apprentissage par renforcement à partir de retours humains) ; le modèle est ensuite figé | en direct, pendant le fonctionnement |
-| Forme | modification des poids du modèle | un état interne qui oriente la pensée via des vecteurs de pilotage |
+| Forme | modification des poids du modèle | un état interne qui agit sur l'attention, la mémoire et les décisions |
 | Douleur ou punition | aucun état interne durable pendant l'utilisation | bref signal de douleur et gêne persistante après une erreur |
 | Apprentissage en usage | aucun sans réentraînement | les leçons tirées des évaluations sont stockées en mémoire et utilisées dans les réponses suivantes |
 | But de la récompense | suivre les préférences apprises | coopération avec une personne sur la durée |

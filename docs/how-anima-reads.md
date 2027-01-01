@@ -254,7 +254,7 @@ The reading itself happens in the simulated brain, but not everything involved w
 
 - **Letters:** Each one was shown to Anima’s eye once and stored. A child needs years for this.
 - **Word forms:** 30,000 German words were supplied as a list, not learned by reading.
-- **Forming sentences:** The language model writes the replies. Anima’s own brain area for this runs along and learns, but has not formed a sentence of its own yet.
+- **Forming sentences:** The language model writes the replies. Anima’s own brain area for this runs along and learns, but has not formed a sentence of its own yet. (State of this test. Since 27 December every reply comes from this area, and the language model is no longer used.)
 - **Intentions:** Which intention fits which situation is preset.
 
 **Does not work yet**

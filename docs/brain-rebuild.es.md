@@ -33,7 +33,7 @@
 
 ## Primer banco de pruebas (14 a 16 de diciembre de 2026)
 
-Lo siguiente describe el primer paso de la reconstrucción, antes de modelar todo el cerebro.
+Lo siguiente describe el primer paso de la reconstrucción, antes de modelar todo el cerebro. Entonces un modelo de lenguaje ya hecho todavía formulaba las respuestas; desde el 27 de diciembre de 2026 lo hace el centro del habla propio de Anima y ya no se usa ningún modelo de lenguaje.
 
 **Punto de partida.** En diciembre de 2026 se analizó por completo el sistema existente: qué componente llama a cuál y qué tuvo efecto real en 18 conversaciones de prueba. Muchas partes habían crecido una tras otra y no encajaban bien. Había cinco almacenes separados para las emociones, una vía de razonamiento antigua ya no se llamaba, y un componente de aprendizaje inspirado en el cerebelo predecía peor que una suposición neutra fija (error medio 0,27 frente a 0,17).
 
